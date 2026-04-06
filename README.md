@@ -1,2 +1,0 @@
-# ambiguity-aware-factchecking
-
