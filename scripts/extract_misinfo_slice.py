@@ -19,6 +19,7 @@ from langdetect import LangDetectException, detect
 
 
 VALID_VERACITY = {"true", "false"}
+UNKNOWN_VERACITY = {"unknown"}
 INVALID_TEXT = {"na", "n/a", "none", "null", ""}
 FACT_BASED_DATASETS = {"liar_new", "verite", "coaid"}
 
@@ -36,6 +37,11 @@ EMOJI_PATTERN = re.compile(
     flags=re.UNICODE,
 )
 QUOTE_CHARS = '"\'“”‘’`'
+IMAGE_KEYWORD_PATTERN = re.compile(
+    r"\b(?:photograph|photographs|photo|image|picture|video|screenshot|clip|poster|meme|diagram|illustration|map|chart|graph)\b",
+    flags=re.IGNORECASE,
+)
+INCOMPLETE_CLAIM_PATTERN = re.compile(r"\[\s*\.\.\.\s*\]|\.\.\.|…")
 
 
 def normalize_string(value: Any) -> str | None:
@@ -83,7 +89,7 @@ def is_fact_based_dataset(dataset_name: str | None) -> bool:
     return dataset_name is not None and dataset_name.lower() in FACT_BASED_DATASETS
 
 
-def row_is_valid(example: dict[str, Any]) -> bool:
+def row_is_valid(example: dict[str, Any], dataset_config: str | None = None, allow_unknown: bool = False) -> bool:
     claim_raw = normalize_string(example.get("claim"))
     veracity = normalize_string(example.get("veracity"))
     label = normalize_string(example.get("label"))
@@ -92,14 +98,26 @@ def row_is_valid(example: dict[str, Any]) -> bool:
 
     if claim_raw is None or veracity is None:
         return False
-    if veracity.lower() not in VALID_VERACITY:
-        return False
+    if allow_unknown:
+        if veracity.lower() not in VALID_VERACITY | UNKNOWN_VERACITY:
+            return False
+    else:
+        if veracity.lower() not in VALID_VERACITY:
+            return False
     if label is None:
         return False
-    if not is_fact_based_dataset(dataset_name):
-        return False
+    if dataset_config is None or dataset_config == "default":
+        if not is_fact_based_dataset(dataset_name):
+            return False
+    else:
+        if dataset_name is None or dataset_name.lower() != dataset_config.lower():
+            return False
     claim_clean = clean_claim(claim_raw)
     if len(claim_clean) < 20:
+        return False
+    if IMAGE_KEYWORD_PATTERN.search(claim_clean):
+        return False
+    if INCOMPLETE_CLAIM_PATTERN.search(claim_clean):
         return False
     if not is_english_claim(claim_clean, language):
         return False
@@ -108,16 +126,19 @@ def row_is_valid(example: dict[str, Any]) -> bool:
     return True
 
 
-def extract_slice(size: int, output_path: Path, seed: int) -> None:
+def extract_slice(size: int, output_path: Path, seed: int, dataset_config: str = "default", allow_unknown: bool = False) -> None:
     split_names = ["train", "validation", "test"]
     selected: list[dict[str, Any]] = []
 
     for split_name in split_names:
         if len(selected) >= size:
             break
-        ds = load_dataset("ComplexDataLab/Misinfo_Datasets", split=split_name, streaming=True)
+        if dataset_config == "default":
+            ds = load_dataset("ComplexDataLab/Misinfo_Datasets", split=split_name, streaming=True)
+        else:
+            ds = load_dataset("ComplexDataLab/Misinfo_Datasets", name=dataset_config, split=split_name, streaming=True)
         for example in ds:
-            if row_is_valid(example):
+            if row_is_valid(example, dataset_config=dataset_config, allow_unknown=allow_unknown):
                 claim_raw = normalize_string(example.get("claim"))
                 selected.append(
                     {
@@ -157,9 +178,20 @@ def main() -> None:
         help="Output JSONL file path.",
     )
     parser.add_argument("--seed", type=int, default=42, help="Random seed for stable sampling.")
+    parser.add_argument(
+        "--dataset-config",
+        type=str,
+        default="default",
+        help="Hugging Face dataset config for ComplexDataLab/Misinfo_Datasets, e.g. fever.",
+    )
+    parser.add_argument(
+        "--allow-unknown",
+        action="store_true",
+        help="Include examples with unknown veracity labels (for datasets such as FEVER).",
+    )
     args = parser.parse_args()
 
-    extract_slice(args.size, args.output, args.seed)
+    extract_slice(args.size, args.output, args.seed, dataset_config=args.dataset_config, allow_unknown=args.allow_unknown)
 
 
 if __name__ == "__main__":
