@@ -1,0 +1,166 @@
+#!/usr/bin/env python3
+"""Create a 100-claim English subset of ComplexDataLab/Misinfo_Datasets.
+
+The slice includes entries with non-empty `claim`, a resolved `veracity` label
+(only `true` or `false`), and optional `label` metadata. It writes the output as
+JSON lines to `data/misinfo_dataset_slice.jsonl` by default.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+from pathlib import Path
+from typing import Any
+
+from datasets import load_dataset
+from langdetect import LangDetectException, detect
+
+
+VALID_VERACITY = {"true", "false"}
+INVALID_TEXT = {"na", "n/a", "none", "null", ""}
+FACT_BASED_DATASETS = {"liar_new", "verite", "coaid"}
+
+URL_OR_HANDLE_PATTERN = re.compile(r"https?://\S+|www\.\S+|@\w+|#\w+|\burl\b", flags=re.IGNORECASE)
+HTML_TAG_PATTERN = re.compile(r"<[^>]+>")
+EMOJI_PATTERN = re.compile(
+    "["
+    "\U0001F600-\U0001F64F"
+    "\U0001F300-\U0001F5FF"
+    "\U0001F680-\U0001F6FF"
+    "\U0001F1E0-\U0001F1FF"
+    "\U00002700-\U000027BF"
+    "\U000024C2-\U0001F251"
+    "]+",
+    flags=re.UNICODE,
+)
+QUOTE_CHARS = '"\'“”‘’`'
+
+
+def normalize_string(value: Any) -> str | None:
+    if value is None:
+        return None
+    text = str(value).strip()
+    if not text or text.lower() in INVALID_TEXT:
+        return None
+    return text
+
+
+def clean_claim(text: str) -> str:
+    text = HTML_TAG_PATTERN.sub("", text)
+    text = URL_OR_HANDLE_PATTERN.sub("", text)
+    text = EMOJI_PATTERN.sub("", text)
+    text = text.replace("\n", " ").replace("\r", " ")
+    text = re.sub(r"[\s]+", " ", text)
+    text = text.strip(QUOTE_CHARS + " \t\n\r")
+    return text
+
+
+def is_english_claim(claim: str, language: str | None) -> bool:
+    if language is not None:
+        language = language.lower()
+        if language in {"english", "en", "eng"}:
+            return True
+        return False
+
+    cleaned = clean_claim(claim)
+    if len(cleaned) < 15:
+        return False
+    if any(tok.startswith("@") or tok.startswith("#") for tok in cleaned.split()):
+        return False
+    if "http" in cleaned.lower() or "www." in cleaned.lower():
+        return False
+    if not re.search(r"[A-Za-z]", cleaned):
+        return False
+    try:
+        return detect(cleaned) == "en"
+    except LangDetectException:
+        return False
+
+
+def is_fact_based_dataset(dataset_name: str | None) -> bool:
+    return dataset_name is not None and dataset_name.lower() in FACT_BASED_DATASETS
+
+
+def row_is_valid(example: dict[str, Any]) -> bool:
+    claim_raw = normalize_string(example.get("claim"))
+    veracity = normalize_string(example.get("veracity"))
+    label = normalize_string(example.get("label"))
+    language = normalize_string(example.get("language"))
+    dataset_name = normalize_string(example.get("dataset"))
+
+    if claim_raw is None or veracity is None:
+        return False
+    if veracity.lower() not in VALID_VERACITY:
+        return False
+    if label is None:
+        return False
+    if not is_fact_based_dataset(dataset_name):
+        return False
+    claim_clean = clean_claim(claim_raw)
+    if len(claim_clean) < 20:
+        return False
+    if not is_english_claim(claim_clean, language):
+        return False
+    if any(ch in claim_clean for ch in "<>\n\r"):
+        return False
+    return True
+
+
+def extract_slice(size: int, output_path: Path, seed: int) -> None:
+    split_names = ["train", "validation", "test"]
+    selected: list[dict[str, Any]] = []
+
+    for split_name in split_names:
+        if len(selected) >= size:
+            break
+        ds = load_dataset("ComplexDataLab/Misinfo_Datasets", split=split_name, streaming=True)
+        for example in ds:
+            if row_is_valid(example):
+                claim_raw = normalize_string(example.get("claim"))
+                selected.append(
+                    {
+                        "claim": clean_claim(claim_raw or ""),
+                        "veracity": normalize_string(example.get("veracity")),
+                        "label": normalize_string(example.get("label")),
+                        "dataset": normalize_string(example.get("dataset")),
+                        "language": normalize_string(example.get("language")),
+                        "source_url": normalize_string(example.get("source_url")),
+                        "fact_check_url": normalize_string(example.get("fact_check_url")),
+                        "split": normalize_string(example.get("split")),
+                    }
+                )
+            if len(selected) >= size:
+                break
+
+    if len(selected) < size:
+        raise SystemExit(
+            f"Only found {len(selected)} valid examples; consider relaxing the filters or using a larger dataset split."
+        )
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    with output_path.open("w", encoding="utf-8") as fout:
+        for row in selected:
+            fout.write(json.dumps(row, ensure_ascii=False) + "\n")
+
+    print(f"Saved {len(selected)} claims to {output_path}")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Extract a small English slice from Misinfo_Datasets.")
+    parser.add_argument("--size", type=int, default=100, help="Number of claims to save.")
+    parser.add_argument(
+        "--output",
+        type=Path,
+        default=Path("data/misinfo_dataset_slice.jsonl"),
+        help="Output JSONL file path.",
+    )
+    parser.add_argument("--seed", type=int, default=42, help="Random seed for stable sampling.")
+    args = parser.parse_args()
+
+    extract_slice(args.size, args.output, args.seed)
+
+
+if __name__ == "__main__":
+    main()
