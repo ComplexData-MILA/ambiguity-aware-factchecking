@@ -9,17 +9,14 @@ Pipeline:
 
 """
 
-from __future__ import annotations
-
 import json
 import logging
 import re
 import time
 import urllib.error
 import urllib.request
-from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import Any
+from typing import Any, Literal
 
 _WORD_RE = re.compile(r"[A-Za-z]+(?:'[A-Za-z]+)?")
 
@@ -51,67 +48,23 @@ def lexical_polysemy_count_to_level(num_ambiguous_words: int) -> str:
     return "high"
 
 
-@dataclass(frozen=True)
-class SenseCandidate:
-    sense_id: str
-    label: str
-    definition: str
-    source: str
-    plausibility_score: float
+CandidateTermDict = dict[str, Any]
+SenseCandidateDict = dict[str, Any]
+AmbiguousTermResultDict = dict[str, Any]
+LexicalAmbiguityResultDict = dict[str, Any]
+PosTag = Literal["NOUN", "PROPN", "VERB", "ADJ", "CONTENT"]
 
 
-@dataclass(frozen=True)
-class AmbiguousTermResult:
-    term: str
-    lemma: str
-    pos: str
-    char_span: tuple[int, int] | None
-    sense_candidates: list[SenseCandidate]
-    num_plausible_senses: int
-    ambiguity_score: float
-    notes: str | None = None
 
 
-@dataclass(frozen=True)
-class LexicalAmbiguityResult:
-    ambiguous_terms: list[AmbiguousTermResult]
-    claim_level_score: float
-    method_metadata: dict
-
-
-@dataclass(frozen=True)
-class LexicalPolysemyConfig:
-    use_spacy_if_available: bool = True
-    spacy_model: str = "en_core_web_sm"
-    keep_pos: tuple[str, ...] = ("NOUN", "PROPN", "VERB", "ADJ")
-    min_word_len: int = 3
-    llm_chat_timeout_s: float = OLLAMA_TIMEOUT_S
-
-
-@dataclass(frozen=True)
-class OllamaConfig:
-    ollama_model: str = OLLAMA_MODEL
-    ollama_base_url: str = OLLAMA_BASE_URL
-
-
-# ---------------------------------------------------------------------------
-# Candidate extraction (aligned to LLM lemmas)
-# ---------------------------------------------------------------------------
-
-
-@dataclass(frozen=True)
-class CandidateTerm:
-    """
-    One content-word slot extracted from the claim.
-
-    ``term`` / ``lemma`` are used to match Ollama JSON ``lemma`` keys; ``pos`` and ``char_span``
-    come from spaCy when available.
-    """
-
-    term: str
-    lemma: str
-    pos: str
-    char_span: tuple[int, int] | None
+def make_candidate_term(
+    *,
+    term: str,
+    lemma: str,
+    pos: PosTag,
+    char_span: tuple[int, int] | None,
+) -> CandidateTermDict:
+    return {"term": term, "lemma": lemma, "pos": pos, "char_span": char_span}
 
 
 def _strip_json_fence(text: str) -> str:
@@ -243,7 +196,14 @@ def _llm_ambiguous_lemmas(parsed: dict[str, Any]) -> dict[str, list[str]]:
     return out
 
 
-def extract_candidate_terms(claim: str, cfg: LexicalPolysemyConfig) -> list[CandidateTerm]:
+def extract_candidate_terms(
+    claim: str,
+    *,
+    use_spacy_if_available: bool = True,
+    spacy_model: str = "en_core_web_sm",
+    keep_pos: tuple[str, ...] = ("NOUN", "PROPN", "VERB", "ADJ"),
+    min_word_len: int = 3,
+) -> list[CandidateTermDict]:
     """
     Extract candidate content-word terms.
 
@@ -251,33 +211,33 @@ def extract_candidate_terms(claim: str, cfg: LexicalPolysemyConfig) -> list[Cand
     plus a small stopword list and naive plural stripping.
     """
 
-    if cfg.use_spacy_if_available:
+    if use_spacy_if_available:
         try:
             import spacy  # type: ignore
 
             try:
-                nlp = spacy.load(cfg.spacy_model)
+                nlp = spacy.load(spacy_model)
             except Exception:  # pragma: no cover
                 nlp = None
             if nlp is not None:
                 doc = nlp(claim)
-                out: list[CandidateTerm] = []
+                out: list[CandidateTermDict] = []
                 for t in doc:
                     if t.is_space or t.is_punct:
                         continue
                     if t.is_stop:
                         continue
-                    if len(t.text) < cfg.min_word_len:
+                    if len(t.text) < min_word_len:
                         continue
-                    if t.pos_ not in cfg.keep_pos:
+                    if t.pos_ not in keep_pos:
                         continue
                     out.append(
-                        CandidateTerm(
+                        make_candidate_term(
                             term=t.text,
                             lemma=t.lemma_.lower() if t.lemma_ else t.text.lower(),
-                            pos=t.pos_,
+                            pos=t.pos_,  # type: ignore[arg-type]
                             char_span=(int(t.idx), int(t.idx + len(t.text))),
-                        )
+                        ),
                     )
                 return out
         except Exception as e:  # pragma: no cover
@@ -285,15 +245,15 @@ def extract_candidate_terms(claim: str, cfg: LexicalPolysemyConfig) -> list[Cand
 
     # Fallback: regex words, drop stopwords and short strings.
     surface_words = words_in_text(claim)
-    out2: list[CandidateTerm] = []
+    out2: list[CandidateTermDict] = []
     for w in surface_words:
-        if len(w) < cfg.min_word_len:
+        if len(w) < min_word_len:
             continue
         low = w.lower()
         if low in _FALLBACK_STOPWORDS:
             continue
         lemma = low[:-1] if low.endswith("s") and len(low) > 3 else low
-        out2.append(CandidateTerm(term=w, lemma=lemma, pos="CONTENT", char_span=None))
+        out2.append(make_candidate_term(term=w, lemma=lemma, pos="CONTENT", char_span=None))
     return out2
 
 
@@ -326,14 +286,14 @@ _FALLBACK_STOPWORDS = {
 }
 
 
-def _candidate_matches_llm_lemma(c: CandidateTerm, lemma_key: str) -> bool:
+def _candidate_matches_llm_lemma(c: CandidateTermDict, lemma_key: str) -> bool:
     """True if this candidate is the same word as ``lemma_key`` (lemma, surface, or single-word term)."""
 
-    if c.lemma.lower() == lemma_key:
+    if str(c.get("lemma", "")).lower() == lemma_key:
         return True
-    if c.term.lower() == lemma_key:
+    if str(c.get("term", "")).lower() == lemma_key:
         return True
-    parts = words_in_text(c.term)
+    parts = words_in_text(str(c.get("term", "")))
     if len(parts) == 1 and parts[0].lower() == lemma_key:
         return True
     return False
@@ -354,12 +314,12 @@ def _polysemous_from_llm_glosses(glosses: list[str]) -> bool:
 
 def build_llm_ratio_result(
     claim: str,
-    candidates: list[CandidateTerm],
+    candidates: list[CandidateTermDict],
     lemma_to_glosses: dict[str, list[str]],
     *,
     elapsed_ms: int,
     llm_ok: bool,
-) -> LexicalAmbiguityResult:
+) -> LexicalAmbiguityResultDict:
     """
     Build per-term rows and aggregate score.
 
@@ -367,7 +327,7 @@ def build_llm_ratio_result(
     ``llm_ok`` indicates whether the Ollama call succeeded (if False, ``lemma_to_glosses`` is typically empty).
     """
 
-    term_results: list[AmbiguousTermResult] = []
+    term_results: list[AmbiguousTermResultDict] = []
     ambiguous_hits = 0
     num_claim_words = count_words_in_claim(claim)
 
@@ -388,26 +348,26 @@ def build_llm_ratio_result(
             ambiguous_hits += 1
 
         # Surface sense rows for interpretability (from LLM glosses).
-        sense_candidates: list[SenseCandidate] = []
+        sense_candidates: list[SenseCandidateDict] = []
         for i, g in enumerate(glosses[:12] if glosses else []):
             sense_candidates.append(
-                SenseCandidate(
-                    sense_id=f"llm:{matched_lemma}:{i}",
-                    label=f"sense{i+1}",
-                    definition=g,
-                    source="llm",
-                    plausibility_score=1.0,
-                )
+                {
+                    "sense_id": f"llm:{matched_lemma}:{i}",
+                    "label": f"sense{i+1}",
+                    "definition": g,
+                    "source": "llm",
+                    "plausibility_score": 1.0,
+                },
             )
         if poly and not sense_candidates:
             sense_candidates.append(
-                SenseCandidate(
-                    sense_id=f"llm:{matched_lemma}:0",
-                    label="ambiguous",
-                    definition="(LLM flagged multiple senses; no glosses returned)",
-                    source="llm",
-                    plausibility_score=1.0,
-                )
+                {
+                    "sense_id": f"llm:{matched_lemma}:0",
+                    "label": "ambiguous",
+                    "definition": "(LLM flagged multiple senses; no glosses returned)",
+                    "source": "llm",
+                    "plausibility_score": 1.0,
+                },
             )
 
         if poly:
@@ -415,25 +375,25 @@ def build_llm_ratio_result(
         else:
             n_plausible = 0
 
-        tr = AmbiguousTermResult(
-            term=c.term,
-            lemma=c.lemma,
-            pos=c.pos,
-            char_span=c.char_span,
-            sense_candidates=sense_candidates,
-            num_plausible_senses=n_plausible if poly else 0,
-            ambiguity_score=1.0 if poly else 0.0,
-            notes=None if poly else ("not flagged polysemous by LLM" if llm_ok else None),
-        )
+        tr = {
+            "term": str(c.get("term", "")),
+            "lemma": str(c.get("lemma", "")),
+            "pos": str(c.get("pos", "")),
+            "char_span": c.get("char_span"),
+            "sense_candidates": sense_candidates,
+            "num_plausible_senses": n_plausible if poly else 0,
+            "ambiguity_score": 1.0 if poly else 0.0,
+            "notes": None if poly else ("not flagged polysemous by LLM" if llm_ok else None),
+        }
         term_results.append(tr)
 
     n_candidates = len(candidates)
     ratio = (ambiguous_hits / num_claim_words) if num_claim_words else 0.0
 
-    return LexicalAmbiguityResult(
-        ambiguous_terms=term_results,
-        claim_level_score=float(ratio),
-        method_metadata={
+    return {
+        "ambiguous_terms": term_results,
+        "claim_level_score": float(ratio),
+        "method_metadata": {
             "mode": "llm_only",
             "polysemy_ratio": float(ratio),
             "num_ambiguous_terms": ambiguous_hits,
@@ -442,60 +402,73 @@ def build_llm_ratio_result(
             "llm_ok": llm_ok,
             "elapsed_ms": elapsed_ms,
         },
-    )
+    }
 
 
-# ---------------------------------------------------------------------------
-# Public scorer
-# ---------------------------------------------------------------------------
-
-
-class LexicalPolysemyScorer:
+def analyze_lexical_polysemy(
+    claim: str,
+    *,
+    use_spacy_if_available: bool = True,
+    spacy_model: str = "en_core_web_sm",
+    keep_pos: tuple[str, ...] = ("NOUN", "PROPN", "VERB", "ADJ"),
+    min_word_len: int = 3,
+    ollama_base_url: str = OLLAMA_BASE_URL,
+    ollama_model: str = OLLAMA_MODEL,
+    llm_chat_timeout_s: float = OLLAMA_TIMEOUT_S,
+) -> LexicalAmbiguityResultDict:
     """
     End-to-end lexical polysemy: candidates → Ollama JSON → ratio result.
 
-    On LLM failure, returns zeros with ``method_metadata["llm_ok"] == False``.
+    On LLM failure, returns zeros with `method_metadata["llm_ok"] == False`.
     """
 
-    def __init__(
-        self,
-        config: LexicalPolysemyConfig | None = None,
-        ollama_config: OllamaConfig | None = None,
-    ) -> None:
-        self.config = config or LexicalPolysemyConfig()
-        self.ollama_config = ollama_config or OllamaConfig()
+    t0 = time.time()
+    candidates = extract_candidate_terms(
+        claim,
+        use_spacy_if_available=use_spacy_if_available,
+        spacy_model=spacy_model,
+        keep_pos=keep_pos,
+        min_word_len=min_word_len,
+    )
 
-    def analyze(self, claim: str) -> LexicalAmbiguityResult:
-        """Run extraction + Ollama + alignment; see :func:`build_llm_ratio_result`."""
+    parsed = ollama_chat_polysemy(
+        claim,
+        base_url=ollama_base_url,
+        model=ollama_model,
+        timeout_s=llm_chat_timeout_s,
+    )
+    elapsed_ms = int((time.time() - t0) * 1000.0)
 
-        t0 = time.time()
-        candidates = extract_candidate_terms(claim, self.config)
-
-        parsed = ollama_chat_polysemy(
-            claim,
-            base_url=self.ollama_config.ollama_base_url,
-            model=self.ollama_config.ollama_model,
-            timeout_s=self.config.llm_chat_timeout_s,
-        )
-        elapsed_ms = int((time.time() - t0) * 1000.0)
-
-        if parsed is not None:
-            lemma_to_glosses = _llm_ambiguous_lemmas(parsed)
-            return build_llm_ratio_result(
-                claim,
-                candidates,
-                lemma_to_glosses,
-                elapsed_ms=elapsed_ms,
-                llm_ok=True,
-            )
-
+    if parsed is not None:
+        lemma_to_glosses = _llm_ambiguous_lemmas(parsed)
         return build_llm_ratio_result(
             claim,
             candidates,
-            {},
+            lemma_to_glosses,
             elapsed_ms=elapsed_ms,
-            llm_ok=False,
+            llm_ok=True,
         )
+
+    return build_llm_ratio_result(
+        claim,
+        candidates,
+        {},
+        elapsed_ms=elapsed_ms,
+        llm_ok=False,
+    )
+
+
+__all__ = [
+    "OLLAMA_BASE_URL",
+    "OLLAMA_MODEL",
+    "OLLAMA_TIMEOUT_S",
+    "analyze_lexical_polysemy",
+    "count_words_in_claim",
+    "extract_candidate_terms",
+    "lexical_polysemy_count_to_level",
+    "ollama_chat_polysemy",
+    "words_in_text",
+]
 
 
 def _load_toy_claims() -> list[dict]:
@@ -512,10 +485,6 @@ def _default_results_path() -> Path:
 
 
 if __name__ == "__main__":
-    scorer = LexicalPolysemyScorer()
-
-    # Hard-coded toy claims for quick manual testing (no CLI args).
-    # Requires Ollama running; otherwise llm_ok will be false and score will be 0.
     toy_claims = [
         "There are bats everywhere.",
         "The bank is near the river.",
@@ -525,21 +494,22 @@ if __name__ == "__main__":
 
     out_rows: list[dict] = []
     for claim in toy_claims:
-        r = scorer.analyze(claim)
-        num_amb = int(r.method_metadata.get("num_ambiguous_terms", 0))
+        r = analyze_lexical_polysemy(claim)
+        num_amb = int(r["method_metadata"].get("num_ambiguous_terms", 0))
         level = lexical_polysemy_count_to_level(num_amb)
-        top_terms = sorted(r.ambiguous_terms, key=lambda t: t.ambiguity_score, reverse=True)[:5]
+        top_terms = sorted(r["ambiguous_terms"], key=lambda t: float(t["ambiguity_score"]), reverse=True)[:5]
         top_summary = ", ".join(
-            f"{t.term} (senses={t.num_plausible_senses}, score={t.ambiguity_score:.2f})" for t in top_terms
+            f"{t['term']} (senses={t['num_plausible_senses']}, score={float(t['ambiguity_score']):.2f})"
+            for t in top_terms
         ) or "none"
 
         print("=" * 80)
         print(f"Claim: {claim}")
-        print(f"Lexical polysemy score: {r.claim_level_score:.3f} ({level}) | top terms: {top_summary}")
-        if not bool(r.method_metadata.get("llm_ok", False)):
+        print(f"Lexical polysemy score: {r['claim_level_score']:.3f} ({level}) | top terms: {top_summary}")
+        if not bool(r["method_metadata"].get("llm_ok", False)):
             print("Warning: llm_ok is false (is Ollama running / model pulled?).")
 
-        out_rows.append({"claim": claim, "result": asdict(r), "lexical_level": level})
+        out_rows.append({"claim": claim, "result": r, "lexical_level": level})
 
    
-    print(f"\nresults to:",out_rows)
+    print("\nresults to:", out_rows)

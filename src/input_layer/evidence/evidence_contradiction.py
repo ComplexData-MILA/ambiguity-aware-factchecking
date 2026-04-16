@@ -12,39 +12,25 @@ Why it matters:
 
 """
 
-from __future__ import annotations
-
 import json
 import os
 import re
 import time
 import urllib.error
 import urllib.request
-from dataclasses import dataclass
-from enum import Enum
 from typing import Any
 
 
-class RelationLabel(str, Enum):
-    SUPPORT = "SUPPORT"
-    CONTRADICT = "CONTRADICT"
-    UNRELATED = "UNRELATED"
+LABEL_SUPPORT = "SUPPORT"
+LABEL_CONTRADICT = "CONTRADICT"
+LABEL_UNRELATED = "UNRELATED"
+ALLOWED_LABELS = (LABEL_SUPPORT, LABEL_CONTRADICT, LABEL_UNRELATED)
+
+UnlabeledEvidenceItem = dict[str, str]
+LabeledEvidenceItem = dict[str, str]
 
 
-@dataclass(frozen=True)
-class LabeledEvidenceItem:
-    id: str
-    text: str
-    label: RelationLabel
-
-
-@dataclass(frozen=True)
-class UnlabeledEvidenceItem:
-    id: str
-    text: str
-
-
-def judge_relation(claim: str, evidence_text: str) -> RelationLabel:
+def judge_relation(claim: str, evidence_text: str) -> str:
     """
     Placeholder stub for a future relation judge.
 
@@ -63,7 +49,7 @@ def judge_relation_with_ollama(
     ollama_base_url: str | None = None,
     ollama_model: str = "llama3.1:8b",
     timeout_s: float = 60.0,
-) -> RelationLabel:
+) -> str:
     """
     Label one evidence chunk with a local Ollama model.
 
@@ -133,11 +119,13 @@ def judge_relation_with_ollama(
     try:
         inner = json.loads(content)
         label_str = str(inner["label"]).strip().upper()
-        return RelationLabel(label_str)
+        if label_str not in ALLOWED_LABELS:
+            raise ValueError(f"Unknown label: {label_str}")
+        return label_str
     except Exception:
         m = re.search(r"\b(SUPPORT|CONTRADICT|UNRELATED)\b", content.upper())
         if m:
-            return RelationLabel(m.group(1))
+            return m.group(1)
         raise ValueError(f"Ollama did not return a usable label. Got: {content!r}")
 
 
@@ -160,12 +148,12 @@ def label_evidence_with_ollama(
     for item in evidence:
         label = judge_relation_with_ollama(
             claim=claim,
-            evidence_text=item.text,
+            evidence_text=str(item.get("text", "")),
             ollama_base_url=ollama_base_url,
             ollama_model=ollama_model,
             timeout_s=timeout_s,
         )
-        out.append(LabeledEvidenceItem(id=item.id, text=item.text, label=label))
+        out.append({"id": str(item.get("id", "")), "text": str(item.get("text", "")), "label": label})
         if sleep_s > 0:
             time.sleep(sleep_s)
     return out
@@ -193,7 +181,10 @@ def compute_evidence_contradiction_with_ollama(
         sleep_s=sleep_s,
     )
     result = compute_evidence_contradiction(claim, labeled)
-    result["labeled_evidence"] = [{"id": e.id, "label": e.label.value, "text": e.text} for e in labeled]
+    result["labeled_evidence"] = [
+        {"id": str(e.get("id", "")), "label": str(e.get("label", "")), "text": str(e.get("text", ""))}
+        for e in labeled
+    ]
     result["judge_metadata"] = {"judge": "ollama", "model": ollama_model, "base_url": ollama_base_url}
     return result
 
@@ -209,7 +200,7 @@ def compute_pairwise_conflict_ratio(evidence: list[LabeledEvidenceItem]) -> floa
     Returns None if fewer than 2 relevant items exist.
     """
 
-    relevant = [e for e in evidence if e.label in (RelationLabel.SUPPORT, RelationLabel.CONTRADICT)]
+    relevant = [e for e in evidence if str(e.get("label")) in (LABEL_SUPPORT, LABEL_CONTRADICT)]
     n = len(relevant)
     if n < 2:
         return None
@@ -218,10 +209,10 @@ def compute_pairwise_conflict_ratio(evidence: list[LabeledEvidenceItem]) -> floa
     conflicting = 0
     for i in range(n):
         for j in range(i + 1, n):
-            li = relevant[i].label
-            lj = relevant[j].label
-            if (li == RelationLabel.SUPPORT and lj == RelationLabel.CONTRADICT) or (
-                li == RelationLabel.CONTRADICT and lj == RelationLabel.SUPPORT
+            li = str(relevant[i].get("label"))
+            lj = str(relevant[j].get("label"))
+            if (li == LABEL_SUPPORT and lj == LABEL_CONTRADICT) or (
+                li == LABEL_CONTRADICT and lj == LABEL_SUPPORT
             ):
                 conflicting += 1
 
@@ -248,9 +239,9 @@ def compute_evidence_contradiction(claim: str, evidence: list[LabeledEvidenceIte
     EC is None if there are no relevant items (support+contradict == 0).
     """
 
-    support_count = sum(1 for e in evidence if e.label == RelationLabel.SUPPORT)
-    contradict_count = sum(1 for e in evidence if e.label == RelationLabel.CONTRADICT)
-    unrelated_count = sum(1 for e in evidence if e.label == RelationLabel.UNRELATED)
+    support_count = sum(1 for e in evidence if str(e.get("label")) == LABEL_SUPPORT)
+    contradict_count = sum(1 for e in evidence if str(e.get("label")) == LABEL_CONTRADICT)
+    unrelated_count = sum(1 for e in evidence if str(e.get("label")) == LABEL_UNRELATED)
     relevant_count = support_count + contradict_count
 
     if relevant_count == 0:
@@ -284,25 +275,25 @@ if __name__ == "__main__":
             "all_support",
             "Paris is the capital of France.",
             [
-                UnlabeledEvidenceItem("e1", "Paris is the capital and most populous city of France."),
-                UnlabeledEvidenceItem("e2", "France's capital city is Paris."),
+                {"id": "e1", "text": "Paris is the capital and most populous city of France."},
+                {"id": "e2", "text": "France's capital city is Paris."},
             ],
         ),
         (
             "mixed_support_contradict",
             "The city of X has banned cars downtown.",
             [
-                UnlabeledEvidenceItem("e1", "City council passed a car ban ordinance for the downtown area."),
-                UnlabeledEvidenceItem("e2", "Local paper reports the car ban was repealed last month."),
-                UnlabeledEvidenceItem("e3", "Tourist guide describes downtown attractions."),
+                {"id": "e1", "text": "City council passed a car ban ordinance for the downtown area."},
+                {"id": "e2", "text": "Local paper reports the car ban was repealed last month."},
+                {"id": "e3", "text": "Tourist guide describes downtown attractions."},
             ],
         ),
         (
             "no_relevant",
             "Mount Everest is in Italy.",
             [
-                UnlabeledEvidenceItem("e1", "Pasta is a staple food of Italian cuisine."),
-                UnlabeledEvidenceItem("e2", "Italy is a country in Southern Europe."),
+                {"id": "e1", "text": "Pasta is a staple food of Italian cuisine."},
+                {"id": "e2", "text": "Italy is a country in Southern Europe."},
             ],
         ),
     ]

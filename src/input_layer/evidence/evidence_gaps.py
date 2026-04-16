@@ -9,8 +9,6 @@ Why it matters:
   or hedge, leading to low-confidence outcomes.
 """
 
-from __future__ import annotations
-
 from typing import Any
 
 

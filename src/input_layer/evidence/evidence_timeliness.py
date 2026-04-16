@@ -17,35 +17,13 @@ Temporal specificity matters:
   from that period is not incorrectly flagged as stale.
 """
 
-from __future__ import annotations
-
-from dataclasses import dataclass
 from datetime import date
 from statistics import mean
+from typing import Any
 
-
-@dataclass(frozen=True)
-class EvidenceItem:
-    """A single retrieved evidence chunk with a known publication/last-updated date."""
-
-    id: str
-    text: str
-    evidence_date: date
-
-
-@dataclass(frozen=True)
-class TimelinessInput:
-    """
-    Input for evidence timeliness scoring.
-
-    - reference_date: optional override for historically-scoped questions.
-    """
-
-    claim: str
-    query_date: date
-    evidence: list[EvidenceItem]
-    reference_date: date | None = None
-    stale_threshold_days: int = 365
+# Dict-based inputs (intentionally no classes / dataclasses).
+EvidenceItem = dict[str, Any]
+TimelinessInput = dict[str, Any]
 
 
 def _ambiguity_level_from_stale_fraction(stale_fraction: float) -> str:
@@ -56,28 +34,28 @@ def _ambiguity_level_from_stale_fraction(stale_fraction: float) -> str:
     return "high"
 
 
-def compute_evidence_timeliness(input_data: TimelinessInput) -> dict:
+def compute_evidence_timeliness(input_data: TimelinessInput) -> dict[str, Any]:
     """
     Compute evidence timeliness / staleness ambiguity.
 
     Returns a plain dict for easy logging/serialization.
     """
 
-    reference_date = input_data.reference_date or input_data.query_date
-    threshold_days = int(input_data.stale_threshold_days)
+    reference_date = input_data.get("reference_date") or input_data["query_date"]
+    threshold_days = int(input_data.get("stale_threshold_days", 365))
     if threshold_days < 0:
         threshold_days = 0
 
     per_item_gap_days: dict[str, int] = {}
     stale_items: list[str] = []
 
-    for item in input_data.evidence:
-        gap = (reference_date - item.evidence_date).days
-        per_item_gap_days[item.id] = gap
+    for item in input_data["evidence"]:
+        gap = (reference_date - item["evidence_date"]).days
+        per_item_gap_days[item["id"]] = gap
         if gap > threshold_days:
-            stale_items.append(item.id)
+            stale_items.append(item["id"])
 
-    n = len(input_data.evidence)
+    n = len(input_data["evidence"])
     stale_fraction = 0.0 if n == 0 else (len(stale_items) / n)
     mean_gap_days = 0.0 if n == 0 else float(mean(per_item_gap_days.values()))
 
@@ -94,12 +72,12 @@ def compute_evidence_timeliness(input_data: TimelinessInput) -> dict:
 
 if __name__ == "__main__":
     # Small demo using toy-like values (no external deps).
-    demo = TimelinessInput(
-        claim="Is Tehran in blackout now?",
-        query_date=date(2026, 4, 2),
-        evidence=[
-            EvidenceItem(id="e1", text="Recent update about power outages.", evidence_date=date(2026, 3, 30)),
-            EvidenceItem(id="e2", text="Old article about an unrelated blackout.", evidence_date=date(2020, 1, 1)),
+    demo: TimelinessInput = {
+        "claim": "Is Tehran in blackout now?",
+        "query_date": date(2026, 4, 2),
+        "evidence": [
+            {"id": "e1", "text": "Recent update about power outages.", "evidence_date": date(2026, 3, 30)},
+            {"id": "e2", "text": "Old article about an unrelated blackout.", "evidence_date": date(2020, 1, 1)},
         ],
-    )
+    }
     print(compute_evidence_timeliness(demo))
