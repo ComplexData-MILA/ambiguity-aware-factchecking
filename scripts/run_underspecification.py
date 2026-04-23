@@ -35,7 +35,7 @@ def main() -> None:
     parser.add_argument(
         "--model",
         type=str,
-        default=os.environ.get("OLLAMA_MODEL", "llama3.1:1b"),
+        default=os.environ.get("OLLAMA_MODEL", "llama3.1:8b"),
         help="Ollama model name to use for LLM scoring.",
     )
     group = parser.add_mutually_exclusive_group()
