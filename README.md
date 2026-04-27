@@ -7,20 +7,44 @@ This repository implements ambiguity-aware factchecking metrics: claim-side spec
 - **Specification (temporal and geographic underspecification):** colleagues — `src/input_layer/specification/`.
 - **Evidence, semantic ambiguity, output grounding, and reasoning failures (my work):** `src/input_layer/evidence/`, `src/input_layer/semantic/`, `src/output_layer/grounding/`, and `src/output_layer/reasoning/`.
 
+## Repository layout
+
+```
+data/                                # input slices and per-claim metric CSVs
+  fever_claims_slice.jsonl              # 100-claim FEVER slice (legacy)
+  fever_claims_slice_300.jsonl          # 300-claim FEVER slice (current)
+  experiments/                       # raw per-claim metric outputs (inputs to analysis)
+    fever_claims_slice_300_claim_ambiguity.csv
+    fever_claims_slice_300_evidence_ambiguity.csv
+    fever_claims_slice_300_grounding_ambiguity.csv
+    fever_claims_slice_300_reasoning_ambiguity.csv
+    fever_claims_slice_300_scores_evidence.csv
+results/                             # outputs of the two-axis stratified analysis
+  merged_per_claim.csv
+  intrinsic_ambiguity_summary.csv
+  accuracy_by_{claim,evidence}_stratum.csv
+  joint_stratum_grid.csv
+  output_failures_by_{claim,evidence}_stratum.csv
+  low_vs_high_tests_{claim,evidence}.csv
+  correlation_7x7.csv
+  summary_report.md                  # narrative rollup of every number used in the paper
+src/                                 # metric implementations
+  input_layer/{specification,semantic,evidence}/
+  output_layer/{grounding,reasoning}/
+scripts/                             # entry points
+  extract_misinfo_slice.py              # build a FEVER claim slice
+  claim_ambiguity.py                    # score claim-side ambiguity (4 dims) on a slice
+  experiments/analyze_ambiguity_with_evidence.py   # two-axis stratified analysis
+```
+
 ## Dataset slice
 
-The working slice is stored at `data/misinfo_dataset_slice.jsonl` and contains 100 cleaned English claims.
+The working slice is stored at `data/fever_claims_slice_300.jsonl` and contains 300 FEVER claims (162 SUPPORTS, 56 REFUTES, 82 NOT ENOUGH INFO). A smaller 100-claim slice is also kept at `data/fever_claims_slice.jsonl` for quick iteration.
 
-It was created from the master `ComplexDataLab/Misinfo_Datasets` collection using these filters:
+The slice extractor (`scripts/extract_misinfo_slice.py`) supports two configs:
 
-- dataset sources: `liar_new`, `verite`, `coaid`
-- veracity labels restricted to `true` or `false`
-- English-language claims only
-- claim text cleaned to remove HTML tags, URLs, emojis, and extra whitespace
-- claims that reference images, photos, video, screenshots, diagrams, maps, or charts are excluded
-- incomplete or placeholder claims containing ellipsis or bracketed placeholders are excluded
-
-A separate FEVER-based slice can be created with the `fever` config to produce standalone text claims. That slice can include `unknown` veracity examples if you want to support ambiguity/NEI analysis.
+- The default `misinfo` config draws from the master `ComplexDataLab/Misinfo_Datasets` collection (sources: `liar_new`, `verite`, `coaid`; English claims with `true`/`false` veracity; cleaned to remove HTML, URLs, emoji, image/chart references, and ellipsis/bracket placeholders).
+- The `fever` config produces standalone FEVER text claims and can include `unknown` veracity examples for ambiguity / NEI analysis.
 
 ## Metric definitions
 
@@ -86,35 +110,57 @@ Each file exposes Ollama judges that return binary failure indicators (and small
 
 ## How to run
 
-Run the temporal scorer:
+### End-to-end experimental pipeline
+
+The two-axis stratified analysis in the paper is reproduced in three steps:
+
+1. **Build a claim slice** (only needed if you want to regenerate from scratch; a 300-claim FEVER slice is already committed at `data/fever_claims_slice_300.jsonl`):
+
+   ```bash
+   python scripts/extract_misinfo_slice.py \
+     --dataset-config fever \
+     --allow-unknown \
+     --size 300 \
+     --output data/fever_claims_slice_300.jsonl
+   ```
+
+2. **Score per-claim ambiguity dimensions.** Claim-side metrics (polysemy, vagueness, temporal, geographic) are produced by `claim_ambiguity.py`; evidence-side and output-side metrics are produced by the per-metric modules under `src/input_layer/evidence/` and `src/output_layer/`. All write to `data/experiments/`:
+
+   ```bash
+   python scripts/claim_ambiguity.py \
+     --input data/fever_claims_slice_300.jsonl \
+     --output data/experiments/fever_claims_slice_300_claim_ambiguity.csv
+   ```
+
+   The repo ships with the resulting per-claim CSVs already populated.
+
+3. **Run the two-axis stratified analysis.** This consumes the per-claim CSVs and writes the full set of analysis artifacts (tables, joint grid, correlation matrix, summary report) into `results/`:
+
+   ```bash
+   python scripts/experiments/analyze_ambiguity_with_evidence.py
+   ```
+
+### Running individual scorers
+
+Run the temporal scorer directly:
 
 ```bash
 python src/input_layer/specification/temporal_underspecification.py \
-  --input data/misinfo_dataset_slice.jsonl \
-  --output data/misinfo_dataset_temporal_scores_llm.jsonl \
+  --input data/fever_claims_slice_300.jsonl \
+  --output data/fever_claims_slice_300_temporal_scores.jsonl \
   --use-llm
 ```
 
-Run the geographic scorer:
+Run the geographic scorer directly:
 
 ```bash
 python src/input_layer/specification/geographic_underspecification.py \
-  --input data/misinfo_dataset_slice.jsonl \
-  --output data/misinfo_dataset_geographic_scores_llm.jsonl \
+  --input data/fever_claims_slice_300.jsonl \
+  --output data/fever_claims_slice_300_geographic_scores.jsonl \
   --use-llm
 ```
 
-Extract a FEVER-only claim slice with clean standalone text claims:
-
-```bash
-python scripts/extract_misinfo_slice.py \
-  --dataset-config fever \
-  --allow-unknown \
-  --size 100 \
-  --output data/fever_claims_slice.jsonl
-```
-
-To disable Ollama judge and use heuristic scoring only, add `--no-llm`.
+To disable Ollama judges and use heuristic scoring only, add `--no-llm`.
 
 If your local Ollama deployment uses a different model name, set:
 
@@ -122,12 +168,12 @@ If your local Ollama deployment uses a different model name, set:
 export OLLAMA_MODEL=llama3.1:latest
 ```
 
-or run the scorer with:
+or pass it inline:
 
 ```bash
 OLLAMA_MODEL=llama3.1:latest python src/input_layer/specification/temporal_underspecification.py \
-  --input data/misinfo_dataset_slice.jsonl \
-  --output data/misinfo_dataset_temporal_scores_llm.jsonl \
+  --input data/fever_claims_slice_300.jsonl \
+  --output data/fever_claims_slice_300_temporal_scores.jsonl \
   --use-llm
 ```
 

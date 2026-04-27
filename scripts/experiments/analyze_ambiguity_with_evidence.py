@@ -1,10 +1,7 @@
 """Two-axis (claim + evidence) ambiguity-stratified analysis of FEVER 300-claim slice.
 
-Extends ``analyze_ambiguity_stratified.py``. The earlier script operationalised the
-two-stage evaluation protocol with intrinsic ambiguity computed only from claim-side
-dimensions and treated retrieved evidence as fixed. This script makes the
-claim / evidence split explicit in line with the framework's two-axis intrinsic
-profile:
+Implements the two-stage evaluation protocol from the position paper, with
+intrinsic ambiguity decomposed into a claim axis and an evidence axis:
 
   Claim-side intrinsic ambiguity  S_int^c  : mean of 4 claim dims
       (lexical polysemy, vagueness, temporal underspecification, geo underspecification).
@@ -20,7 +17,7 @@ Inputs (data/experiments/):
   - fever_claims_slice_300_grounding_ambiguity.csv
   - fever_claims_slice_300_reasoning_ambiguity.csv
 
-Outputs (data/experiments/analysis_with_evidence/):
+Outputs (results/):
   - merged_per_claim.csv
   - intrinsic_ambiguity_summary.csv
   - claim_dim_distributions.csv
@@ -46,7 +43,7 @@ import pandas as pd
 
 REPO = Path(__file__).resolve().parents[2]
 EXP_DIR = REPO / "data" / "experiments"
-OUT_DIR = EXP_DIR / "analysis_with_evidence"
+OUT_DIR = REPO / "results"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 CLAIM_DIMS = ["polysemy", "vagueness", "temporal_underspecification", "geo_underspecification"]
