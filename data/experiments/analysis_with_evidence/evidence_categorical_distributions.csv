@@ -1,0 +1,8 @@
+dimension,value,n,fraction
+evidence_gaps,low,296,0.9866666666666667
+evidence_gaps,missing,4,0.013333333333333334
+evidence_timlines,high,242,0.8066666666666666
+evidence_timlines,unknown,43,0.14333333333333334
+evidence_timlines,medium,9,0.03
+evidence_timlines,missing,4,0.013333333333333334
+evidence_timlines,low,2,0.006666666666666667
