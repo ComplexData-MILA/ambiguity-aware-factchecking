@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Run semantic + specification ambiguity scorers on a claim JSONL file.
 
 For each row, scores:
@@ -28,7 +27,6 @@ import time
 from pathlib import Path
 from typing import Any, Literal
 
-# Running `python scripts/claim_ambiguity.py` puts `scripts/` on sys.path, not the repo root.
 _REPO_ROOT = Path(__file__).resolve().parents[1]
 if str(_REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(_REPO_ROOT))
