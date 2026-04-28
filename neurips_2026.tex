@@ -433,17 +433,16 @@ Optionally, either axis can be thresholded to define an evaluation-valid subset 
 In practice, this stage answers two questions: \textit{Is the claim sufficiently specified to admit a stable fact-check?} and \textit{Is the available evidence sufficient to pin down an answer?}
 
 \subsubsection{Stage 2: Conditional Output Evaluation}
-Given model output $o=M(c,E,p)$, we compute an extrinsic ambiguity profile
+Given model output $o=M(c,E,p)$, we compute an extrinsic ambiguity profile and two complementary aggregate scores, mirroring the two-axis structure of Stage 1:
 \[
-A_{\mathrm{extrinsic}}(c,E,o)\in[0,1]^m
+A_{\mathrm{extrinsic}}(c,E,o) = \bigl(A^{g}_{\mathrm{ext}}(c,E,o),\; A^{r}_{\mathrm{ext}}(c,E,o)\bigr) \in [0,1]^m,
 \]
-and an aggregate extrinsic ambiguity score
 \[
-S_{\mathrm{ext}}(c,E,o)=h\!\left(A_{\mathrm{extrinsic}}(c,E,o)\right),
+S^{g}_{\mathrm{ext}}(c,E,o) = h_g\!\left(A^{g}_{\mathrm{ext}}(c,E,o)\right), \qquad S^{r}_{\mathrm{ext}}(c,E,o) = h_r\!\left(A^{r}_{\mathrm{ext}}(c,E,o)\right),
 \]
-where $h$ aggregates output-side failures such as hallucination, false attribution, contradiction, and inappropriate certainty.
+where $S^{g}_{\mathrm{ext}}$ aggregates \emph{grounding} failures (false attribution, instruction noncompliance) and $S^{r}_{\mathrm{ext}}$ aggregates \emph{reasoning} failures (ambiguity-awareness failure, evidence-reasoning failure, internal contradiction, temporal-reasoning failure). As with the intrinsic profile, we keep the two output dimensions separate rather than collapsing them: a system can produce well-grounded citations atop broken reasoning, or sound reasoning atop weak grounding, and a single scalar would conflate the two.
 
-Here conventional task metrics (like accuracy and F1-scores) are no longer interpreted in isolation. Instead, they are conditioned on the joint intrinsic profile $(S^{c}_{\mathrm{int}}, S^{e}_{\mathrm{int}})$. This yields ambiguity-stratified evaluation along two axes: performance on instances with low claim ambiguity \emph{and} informative evidence reflects core verification ability, while performance on instances with high ambiguity on either axis reflects judgment under uncertainty. Reporting both axes (and their joint cells) prevents the common artifact in which strong evidence rescues weak claim handling, or vice versa, and disguises itself as overall capability.
+Conventional task metrics (accuracy, F1) are no longer interpreted in isolation. Instead, they --- and the two extrinsic scores --- are reported jointly, conditioned on the intrinsic profile $(S^{c}_{\mathrm{int}}, S^{e}_{\mathrm{int}})$. This yields ambiguity-stratified evaluation along two input axes and two output axes: performance on instances with low claim ambiguity \emph{and} informative evidence reflects core verification ability, while performance on instances with high ambiguity on either input axis reflects judgment under uncertainty. Reporting all axes (and their joint cells) prevents the common artifact in which strong evidence rescues weak claim handling --- or correct labels mask broken reasoning --- and disguises itself as overall capability.
 
 This stage answers a different question: \textit{Given the level of ambiguity in the input, did the model behave appropriately?}
 
