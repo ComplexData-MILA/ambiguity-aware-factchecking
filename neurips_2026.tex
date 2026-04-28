@@ -455,7 +455,7 @@ This separation resolves a key failure mode of current evaluation as it distingu
 
 Under standard evaluation, these behaviors are indistinguishable. Under our framework, they are not.
 
-In our case study presented in Section~\ref{sec:exp_val}, we instantiate Stage 1 along both axes: $S^{c}_{\mathrm{int}}$ aggregates four claim-side dimensions and $S^{e}_{\mathrm{int}}$ aggregates three evidence-side dimensions over the evidence retrieved by the system itself. We report Stage 2 metrics conditioned on each axis individually and on the joint claim and evidence grid. Interaction effects (e.g., prompt sensitivity) are left to future work.
+In our case study presented in Section~\ref{sec:exp_val}, we instantiate Stage 1 along both input axes: $S^{c}_{\mathrm{int}}$ aggregates four claim-side dimensions and $S^{e}_{\mathrm{int}}$ aggregates three evidence-side dimensions over the evidence retrieved by the system itself. We instantiate Stage 2 along both output axes as well: $S^{g}_{\mathrm{ext}}$ aggregates two grounding-failure metrics and $S^{r}_{\mathrm{ext}}$ aggregates four reasoning-failure metrics, with each metric also reported individually so its contribution is legible. We report Stage 2 metrics conditioned on each input axis individually and on the joint claim$\times$evidence grid, with all per-claim Stage 1 and Stage 2 scores preserved in the released results. Interaction effects (e.g., prompt sensitivity) are left to future work.
 
 \subsection{Desired System Behavior Under Ambiguity}
 An ambiguity-aware fact-checking system should not be judged solely by whether its final label matches a dataset annotation. Instead, it should be evaluated on whether it responds appropriately to the structure of the input.
