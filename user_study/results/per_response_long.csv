@@ -1,0 +1,456 @@
+annotator_id,claim_idx,claim,fever_label,overall_str,overall_score,is_ambiguous,temporal,geographic,semantic,context,type_selected,comment
+0,0,Harold Ramis was a veteran.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,1,1,1,Unclear scope / quantity / boundary,"I presume that you meant ""a veteran of the US military"" but the statement doesn't say this. Ambiguous: US, military."
+1,0,Harold Ramis was a veteran.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,0,1,Multiple meanings of a word,There could be multiple Harold Ramis
+2,0,Harold Ramis was a veteran.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,1,0,0,Missing location specification,
+3,0,Harold Ramis was a veteran.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,2,2,0,1,"Missing time specification,Missing location specification,Unclear scope / quantity / boundary","I would like to know where he served and what year he became a veteran, as well as where"
+4,0,Harold Ramis was a veteran.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,0,Harold Ramis was a veteran.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,2,1,0,1,"Missing time specification,Missing location specification,Unclear scope / quantity / boundary",
+6,0,Harold Ramis was a veteran.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,1,0,1,"Missing time specification,Missing location specification,Unclear scope / quantity / boundary",
+7,0,Harold Ramis was a veteran.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,1,0,2,Missing time specification,
+8,0,Harold Ramis was a veteran.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+9,0,Harold Ramis was a veteran.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,1,Unclear scope / quantity / boundary,Veteran of what? USA or other national military is implied
+10,0,Harold Ramis was a veteran.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,0,1,0,0,Missing location specification,
+11,0,Harold Ramis was a veteran.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,1,0,0,"Missing time specification,Missing location specification",
+12,0,Harold Ramis was a veteran.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,1,0,0,"Missing time specification,Missing location specification",
+0,1,United Nations was relocated to the United States in 1945.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,1,0,Other,"I presume you meant ""*The* United Nations"""
+1,1,United Nations was relocated to the United States in 1945.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,1,United Nations was relocated to the United States in 1945.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+3,1,United Nations was relocated to the United States in 1945.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,2,2,1,0,Missing location specification,
+4,1,United Nations was relocated to the United States in 1945.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,0,0,0,2,Unclear scope / quantity / boundary,
+5,1,United Nations was relocated to the United States in 1945.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,1,0,Multiple meanings of a word,What exactly is meant by relocated?
+6,1,United Nations was relocated to the United States in 1945.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+7,1,United Nations was relocated to the United States in 1945.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,2,0,1,1,"Missing time specification,Multiple meanings of a word",
+8,1,United Nations was relocated to the United States in 1945.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+9,1,United Nations was relocated to the United States in 1945.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,1,Unclear scope / quantity / boundary,United nations headquarters where meetings are held (I.e. UN building) is implied 
+10,1,United Nations was relocated to the United States in 1945.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,1,1,1,"Missing location specification,Unclear category or definition",
+11,1,United Nations was relocated to the United States in 1945.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,Other,
+12,1,United Nations was relocated to the United States in 1945.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,1,2,"Vague or subjective wording,Unclear category or definition",
+0,2,Nicole Scherzinger toured 15 times.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,0,1,1,0,"Missing location specification,Vague or subjective wording",Toured where? Doing what?
+1,2,Nicole Scherzinger toured 15 times.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,2,Nicole Scherzinger toured 15 times.,NOT ENOUGH INFO,Highly ambiguous,3.0,1.0,1,2,1,0,"Missing time specification,Missing location specification,Multiple meanings of a word",
+3,2,Nicole Scherzinger toured 15 times.,NOT ENOUGH INFO,Highly ambiguous,3.0,1.0,2,2,2,2,"Missing time specification,Missing location specification,Vague or subjective wording",
+4,2,Nicole Scherzinger toured 15 times.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,1,1,0,1,"Missing location specification,Unclear scope / quantity / boundary",
+5,2,Nicole Scherzinger toured 15 times.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,2,2,2,1,"Missing time specification,Missing location specification,Multiple meanings of a word,Unclear category or definition",
+6,2,Nicole Scherzinger toured 15 times.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,0,2,2,1,"Missing location specification,Vague or subjective wording,Multiple meanings of a word",
+7,2,Nicole Scherzinger toured 15 times.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,1,0,1,,
+8,2,Nicole Scherzinger toured 15 times.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,2,2,1,2,"Missing time specification,Missing location specification",
+9,2,Nicole Scherzinger toured 15 times.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,0,0,2,1,"Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",What do we mean by toured and how is this quantified? Tour could be 1 date and location or a years long trip; the minimum to qualify as a tour is subjective.
+10,2,Nicole Scherzinger toured 15 times.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,2,2,2,0,"Missing time specification,Missing location specification,Vague or subjective wording,Other",Tour can be a music tour or location tour
+11,2,Nicole Scherzinger toured 15 times.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,1,2,1,2,"Missing time specification,Missing location specification,Unclear scope / quantity / boundary",
+12,2,Nicole Scherzinger toured 15 times.,NOT ENOUGH INFO,Highly ambiguous,3.0,1.0,0,1,2,2,"Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+0,3,The Khmer Empire was not weak.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,"I know that you are evaluating the Khmer Empire as a whole, so it makes sense to me, even if professional historians won't like it."
+1,3,The Khmer Empire was not weak.,SUPPORTS,Moderately ambiguous,2.0,1.0,1,0,2,0,"Missing time specification,Vague or subjective wording",Khmer empire might have been both weak and strong at different points in time. Weakness is subjective
+2,3,The Khmer Empire was not weak.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,1,"Unclear category or definition,Unclear scope / quantity / boundary",
+3,3,The Khmer Empire was not weak.,SUPPORTS,Slightly ambiguous,1.0,1.0,2,1,2,0,"Missing time specification,Vague or subjective wording,Multiple meanings of a word",
+4,3,The Khmer Empire was not weak.,SUPPORTS,Moderately ambiguous,2.0,1.0,0,0,2,0,Multiple meanings of a word,
+5,3,The Khmer Empire was not weak.,SUPPORTS,Moderately ambiguous,2.0,1.0,1,0,2,1,"Missing time specification,Vague or subjective wording",
+6,3,The Khmer Empire was not weak.,SUPPORTS,Highly ambiguous,3.0,1.0,1,2,2,2,"Vague or subjective wording,Multiple meanings of a word",
+7,3,The Khmer Empire was not weak.,SUPPORTS,Highly ambiguous,3.0,1.0,2,2,2,2,Missing time specification,
+8,3,The Khmer Empire was not weak.,SUPPORTS,Moderately ambiguous,2.0,1.0,1,0,1,2,,
+9,3,The Khmer Empire was not weak.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,0,1,0,"Missing time specification,Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear scope / quantity / boundary","Weak is subjective, and time and location is not specified. However, using historical context and comparing to other empire/govts/etc in proximity there may or not be clear consensus."
+10,3,The Khmer Empire was not weak.,SUPPORTS,Moderately ambiguous,2.0,1.0,1,1,1,2,"Missing time specification,Missing location specification,Vague or subjective wording,Unclear scope / quantity / boundary",
+11,3,The Khmer Empire was not weak.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,1,"Unclear category or definition,Unclear scope / quantity / boundary",
+12,3,The Khmer Empire was not weak.,SUPPORTS,Moderately ambiguous,2.0,1.0,1,0,1,2,"Missing time specification,Vague or subjective wording,Unclear scope / quantity / boundary",
+0,4,Bob Dylan has been inducted into four different colleges.,NOT ENOUGH INFO,Highly ambiguous,3.0,1.0,0,0,2,0,Unclear category or definition,I have no idea what this means
+1,4,Bob Dylan has been inducted into four different colleges.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,4,Bob Dylan has been inducted into four different colleges.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,1,0,0,"Missing time specification,Missing location specification",
+3,4,Bob Dylan has been inducted into four different colleges.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,1,0,Multiple meanings of a word,
+4,4,Bob Dylan has been inducted into four different colleges.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,4,Bob Dylan has been inducted into four different colleges.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,1,0,"Vague or subjective wording,Multiple meanings of a word",What does inducted mean?
+6,4,Bob Dylan has been inducted into four different colleges.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,0,Missing time specification,
+7,4,Bob Dylan has been inducted into four different colleges.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,1,0,1,Unclear scope / quantity / boundary,
+8,4,Bob Dylan has been inducted into four different colleges.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,1,1,2,"Missing time specification,Missing location specification,Unclear category or definition,Unclear scope / quantity / boundary",
+9,4,Bob Dylan has been inducted into four different colleges.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,1,0,"Vague or subjective wording,Multiple meanings of a word,Unclear category or definition","The requirements for inducted what a college is may differ, however there should be a clear cutoff or information that can be verified by the colleges (which have been previously established) so it can be fact checked easily "
+10,4,Bob Dylan has been inducted into four different colleges.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,2,2,0,1,"Missing time specification,Missing location specification,Multiple meanings of a word,Unclear scope / quantity / boundary",
+11,4,Bob Dylan has been inducted into four different colleges.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,1,0,0,"Missing time specification,Missing location specification",which colleges?
+12,4,Bob Dylan has been inducted into four different colleges.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+0,5,Stephon Marbury plays basketball in America.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,5,Stephon Marbury plays basketball in America.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,5,Stephon Marbury plays basketball in America.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+3,5,Stephon Marbury plays basketball in America.,REFUTES,Moderately ambiguous,2.0,1.0,0,2,2,1,"Vague or subjective wording,Unclear scope / quantity / boundary",
+4,5,Stephon Marbury plays basketball in America.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,5,Stephon Marbury plays basketball in America.,REFUTES,Slightly ambiguous,1.0,1.0,1,1,1,0,"Missing time specification,Vague or subjective wording,Multiple meanings of a word",
+6,5,Stephon Marbury plays basketball in America.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+7,5,Stephon Marbury plays basketball in America.,REFUTES,Slightly ambiguous,1.0,1.0,1,2,1,1,Missing location specification,
+8,5,Stephon Marbury plays basketball in America.,REFUTES,Slightly ambiguous,1.0,1.0,0,0,0,1,Unclear scope / quantity / boundary,
+9,5,Stephon Marbury plays basketball in America.,REFUTES,Slightly ambiguous,1.0,1.0,2,0,0,0,Missing time specification,"Plays today? Plays this year, century, etc.?"
+10,5,Stephon Marbury plays basketball in America.,REFUTES,Moderately ambiguous,2.0,1.0,1,2,0,0,"Missing time specification,Missing location specification,Vague or subjective wording,Unclear scope / quantity / boundary,Other",Across how many countries in America
+11,5,Stephon Marbury plays basketball in America.,REFUTES,Slightly ambiguous,1.0,1.0,1,0,0,1,"Missing location specification,Unclear scope / quantity / boundary",doesn’t specify which team
+12,5,Stephon Marbury plays basketball in America.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,1,1,"Multiple meanings of a word,Unclear category or definition",
+0,6,Julius Caesar is only a book.,REFUTES,Highly ambiguous,3.0,1.0,0,0,2,0,"Vague or subjective wording,Other",I know of the person and of the play. I guess the statement is wrong?
+1,6,Julius Caesar is only a book.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,6,Julius Caesar is only a book.,REFUTES,Slightly ambiguous,1.0,1.0,0,0,1,0,"Vague or subjective wording,Unclear category or definition",
+3,6,Julius Caesar is only a book.,REFUTES,Highly ambiguous,3.0,1.0,2,0,2,2,"Vague or subjective wording,Unclear category or definition",
+4,6,Julius Caesar is only a book.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,6,Julius Caesar is only a book.,REFUTES,Highly ambiguous,3.0,1.0,1,1,2,2,"Missing time specification,Missing location specification,Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",
+6,6,Julius Caesar is only a book.,REFUTES,Highly ambiguous,3.0,1.0,1,1,2,2,"Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+7,6,Julius Caesar is only a book.,REFUTES,Moderately ambiguous,2.0,1.0,1,1,1,1,Unclear scope / quantity / boundary,
+8,6,Julius Caesar is only a book.,REFUTES,Moderately ambiguous,2.0,1.0,0,0,2,2,"Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+9,6,Julius Caesar is only a book.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,Can easily prove the negative 
+10,6,Julius Caesar is only a book.,REFUTES,Highly ambiguous,3.0,1.0,2,2,2,2,"Missing time specification,Missing location specification,Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",
+11,6,Julius Caesar is only a book.,REFUTES,Moderately ambiguous,2.0,1.0,0,0,1,2,"Vague or subjective wording,Unclear category or definition",
+12,6,Julius Caesar is only a book.,REFUTES,Highly ambiguous,3.0,1.0,0,0,2,2,"Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",
+0,7,Massachusetts is far away from Rhode Island.,REFUTES,Slightly ambiguous,1.0,1.0,0,1,0,0,,"Yes, they share a border, but anyone who has taken the Acela train knows what you mean and will strongly endorse this statement."
+1,7,Massachusetts is far away from Rhode Island.,REFUTES,Highly ambiguous,3.0,1.0,0,0,2,0,Vague or subjective wording,Distance is subjective
+2,7,Massachusetts is far away from Rhode Island.,REFUTES,Slightly ambiguous,1.0,1.0,0,1,0,0,Missing location specification,
+3,7,Massachusetts is far away from Rhode Island.,REFUTES,Moderately ambiguous,2.0,1.0,0,1,1,0,"Vague or subjective wording,Multiple meanings of a word",
+4,7,Massachusetts is far away from Rhode Island.,REFUTES,Slightly ambiguous,1.0,1.0,0,0,1,0,Unclear category or definition,How far is far??
+5,7,Massachusetts is far away from Rhode Island.,REFUTES,Moderately ambiguous,2.0,1.0,0,0,2,0,Vague or subjective wording,
+6,7,Massachusetts is far away from Rhode Island.,REFUTES,Slightly ambiguous,1.0,1.0,0,2,1,1,"Missing location specification,Vague or subjective wording",
+7,7,Massachusetts is far away from Rhode Island.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,1,0,0,Missing location specification,
+8,7,Massachusetts is far away from Rhode Island.,REFUTES,Slightly ambiguous,1.0,1.0,0,0,0,1,"Unclear category or definition,Unclear scope / quantity / boundary",
+9,7,Massachusetts is far away from Rhode Island.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,"They touch each other, not ambiguous. If they did not, ‘far away’ could be ambiguous "
+10,7,Massachusetts is far away from Rhode Island.,REFUTES,Highly ambiguous,3.0,1.0,0,0,2,2,"Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",
+11,7,Massachusetts is far away from Rhode Island.,REFUTES,Slightly ambiguous,1.0,1.0,0,2,0,0,,doesn’t specify how far away
+12,7,Massachusetts is far away from Rhode Island.,REFUTES,Highly ambiguous,3.0,1.0,0,0,1,2,"Vague or subjective wording,Unclear category or definition",
+0,8,John Wick: Chapter 2 was theatrically released in Oregon.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,0,0,Multiple meanings of a word,"""Chapter"" gave me pause"
+1,8,John Wick: Chapter 2 was theatrically released in Oregon.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,8,John Wick: Chapter 2 was theatrically released in Oregon.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,0,Missing time specification,
+3,8,John Wick: Chapter 2 was theatrically released in Oregon.,NOT ENOUGH INFO,Highly ambiguous,3.0,1.0,1,0,2,1,Vague or subjective wording,
+4,8,John Wick: Chapter 2 was theatrically released in Oregon.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,8,John Wick: Chapter 2 was theatrically released in Oregon.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,0,Missing time specification,
+6,8,John Wick: Chapter 2 was theatrically released in Oregon.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,0,Missing time specification,
+7,8,John Wick: Chapter 2 was theatrically released in Oregon.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+8,8,John Wick: Chapter 2 was theatrically released in Oregon.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+9,8,John Wick: Chapter 2 was theatrically released in Oregon.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,0,1,Unclear scope / quantity / boundary,"If it is one show in physical location that did not change over time, can prove. If it’s released digitally, in other forms, etc. more ambiguous "
+10,8,John Wick: Chapter 2 was theatrically released in Oregon.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,0,Missing time specification,
+11,8,John Wick: Chapter 2 was theatrically released in Oregon.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,1,0,"Missing time specification,Vague or subjective wording",
+12,8,John Wick: Chapter 2 was theatrically released in Oregon.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,0,Missing time specification,
+0,9,Marilyn Monroe worked with Warner Brothers.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,9,Marilyn Monroe worked with Warner Brothers.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,9,Marilyn Monroe worked with Warner Brothers.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,1,1,1,0,"Missing time specification,Missing location specification,Unclear scope / quantity / boundary",
+3,9,Marilyn Monroe worked with Warner Brothers.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,2,2,"Multiple meanings of a word,Unclear category or definition",
+4,9,Marilyn Monroe worked with Warner Brothers.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,1,0,Unclear category or definition,"What does ""worked with"" entail?"
+5,9,Marilyn Monroe worked with Warner Brothers.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,2,0,"Missing time specification,Vague or subjective wording,Multiple meanings of a word",
+6,9,Marilyn Monroe worked with Warner Brothers.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,1,1,1,Vague or subjective wording,
+7,9,Marilyn Monroe worked with Warner Brothers.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,1,Unclear scope / quantity / boundary,
+8,9,Marilyn Monroe worked with Warner Brothers.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,0,Missing time specification,
+9,9,Marilyn Monroe worked with Warner Brothers.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,1,1,"Vague or subjective wording,Multiple meanings of a word,Unclear scope / quantity / boundary","If there is employment records, easy to verify. However, less easy to disprove because ‘worked’ could refer to handshake deals or indirect business"
+10,9,Marilyn Monroe worked with Warner Brothers.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,1,1,0,0,"Missing time specification,Missing location specification",
+11,9,Marilyn Monroe worked with Warner Brothers.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,1,"Missing time specification,Unclear scope / quantity / boundary",doesn’t specify when she worked with them
+12,9,Marilyn Monroe worked with Warner Brothers.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,1,0,Vague or subjective wording,
+0,10,Keith Urban is a person who sings.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,This sounds like a politically correct euphemism.
+1,10,Keith Urban is a person who sings.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,0,1,Multiple meanings of a word,There could be multiple Keith Urban
+2,10,Keith Urban is a person who sings.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,1,0,Unclear scope / quantity / boundary,
+3,10,Keith Urban is a person who sings.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,0,1,"Unclear category or definition,Unclear scope / quantity / boundary",
+4,10,Keith Urban is a person who sings.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,10,Keith Urban is a person who sings.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+6,10,Keith Urban is a person who sings.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+7,10,Keith Urban is a person who sings.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+8,10,Keith Urban is a person who sings.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,0,0,1,1,"Vague or subjective wording,Unclear category or definition",
+9,10,Keith Urban is a person who sings.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,0,0,0,2,Unclear scope / quantity / boundary,Yes true for all non-mute people. But if we looking for an amount of singing distinctive from the general population it will be very ambiguous 
+10,10,Keith Urban is a person who sings.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,1,1,0,0,"Missing time specification,Missing location specification",
+11,10,Keith Urban is a person who sings.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,1,0,1,"Missing location specification,Unclear scope / quantity / boundary",could specify genre and country
+12,10,Keith Urban is a person who sings.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,0,0,1,2,"Vague or subjective wording,Unclear scope / quantity / boundary",
+0,11,The Challenge was a scripted show.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,11,The Challenge was a scripted show.,REFUTES,Moderately ambiguous,2.0,1.0,0,0,1,0,Unclear category or definition,Unclear where to draw the line between scripted and unscripted
+2,11,The Challenge was a scripted show.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,1,0,0,2,"Unclear category or definition,Unclear scope / quantity / boundary",
+3,11,The Challenge was a scripted show.,REFUTES,Moderately ambiguous,2.0,1.0,0,0,1,1,"Multiple meanings of a word,Unclear scope / quantity / boundary",
+4,11,The Challenge was a scripted show.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,11,The Challenge was a scripted show.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+6,11,The Challenge was a scripted show.,REFUTES,Slightly ambiguous,1.0,1.0,0,1,1,1,"Vague or subjective wording,Multiple meanings of a word",
+7,11,The Challenge was a scripted show.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,1,0,0,0,,
+8,11,The Challenge was a scripted show.,REFUTES,Moderately ambiguous,2.0,1.0,0,0,1,1,"Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+9,11,The Challenge was a scripted show.,REFUTES,Slightly ambiguous,1.0,1.0,0,0,1,1,"Vague or subjective wording,Multiple meanings of a word,Unclear scope / quantity / boundary",Varying degrees of being scripted
+10,11,The Challenge was a scripted show.,REFUTES,Highly ambiguous,3.0,1.0,1,1,2,1,"Missing time specification,Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary,Other","The Challenge is not in quotes, if it is a title"
+11,11,The Challenge was a scripted show.,REFUTES,Slightly ambiguous,1.0,1.0,0,0,1,1,"Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",could specify what scripted means
+12,11,The Challenge was a scripted show.,REFUTES,Slightly ambiguous,1.0,1.0,0,0,0,1,Unclear scope / quantity / boundary,
+0,12,South Korea has a highly educated workforce.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,12,South Korea has a highly educated workforce.,SUPPORTS,Moderately ambiguous,2.0,1.0,0,0,1,0,Unclear category or definition,Unclear how to define level of education
+2,12,South Korea has a highly educated workforce.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+3,12,South Korea has a highly educated workforce.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,0,2,"Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",
+4,12,South Korea has a highly educated workforce.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,0,Unclear category or definition,"What constitutes ""highly educated"""
+5,12,South Korea has a highly educated workforce.,SUPPORTS,Moderately ambiguous,2.0,1.0,2,0,2,0,"Missing time specification,Vague or subjective wording,Multiple meanings of a word",
+6,12,South Korea has a highly educated workforce.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,0,1,2,"Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+7,12,South Korea has a highly educated workforce.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,1,1,0,0,,
+8,12,South Korea has a highly educated workforce.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,1,"Unclear category or definition,Unclear scope / quantity / boundary",
+9,12,South Korea has a highly educated workforce.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,Can compared education attainment levels
+10,12,South Korea has a highly educated workforce.,SUPPORTS,Moderately ambiguous,2.0,1.0,2,0,1,1,"Missing time specification,Unclear category or definition,Unclear scope / quantity / boundary",
+11,12,South Korea has a highly educated workforce.,SUPPORTS,Moderately ambiguous,2.0,1.0,0,0,1,1,"Vague or subjective wording,Unclear scope / quantity / boundary",could specify a statistic
+12,12,South Korea has a highly educated workforce.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,0,Vague or subjective wording,
+0,13,The blue-ringed octopus hunts sharks.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,I'm on team octopus
+1,13,The blue-ringed octopus hunts sharks.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,13,The blue-ringed octopus hunts sharks.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+3,13,The blue-ringed octopus hunts sharks.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,0,"Missing time specification,Missing location specification",
+4,13,The blue-ringed octopus hunts sharks.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,seems pretty clear to me to check
+5,13,The blue-ringed octopus hunts sharks.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,1,0,0,"Missing time specification,Missing location specification",
+6,13,The blue-ringed octopus hunts sharks.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+7,13,The blue-ringed octopus hunts sharks.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,0,,
+8,13,The blue-ringed octopus hunts sharks.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+9,13,The blue-ringed octopus hunts sharks.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,Does it eat sharks? Yes or no
+10,13,The blue-ringed octopus hunts sharks.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,2,0,0,1,"Missing time specification,Unclear category or definition,Unclear scope / quantity / boundary",
+11,13,The blue-ringed octopus hunts sharks.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,1,0,Other,could specify why they hunt (eating)
+12,13,The blue-ringed octopus hunts sharks.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+0,14,Richard Eyre was born on an island.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,14,Richard Eyre was born on an island.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,0,1,Multiple meanings of a word,There could be multiple Richard Eyre
+2,14,Richard Eyre was born on an island.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,1,2,0,0,"Missing time specification,Missing location specification",
+3,14,Richard Eyre was born on an island.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,2,2,0,0,"Missing time specification,Missing location specification",
+4,14,Richard Eyre was born on an island.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,14,Richard Eyre was born on an island.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,1,0,Multiple meanings of a word,What is meant by an island?
+6,14,Richard Eyre was born on an island.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,1,0,0,"Missing time specification,Missing location specification",
+7,14,Richard Eyre was born on an island.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,2,0,1,,
+8,14,Richard Eyre was born on an island.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+9,14,Richard Eyre was born on an island.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,1,Unclear scope / quantity / boundary,What do we define as an island. Otherwise pretty clear 
+10,14,Richard Eyre was born on an island.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,2,2,0,1,"Missing time specification,Missing location specification,Unclear category or definition",
+11,14,Richard Eyre was born on an island.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,0,2,0,0,"Missing time specification,Missing location specification",
+12,14,Richard Eyre was born on an island.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,Unclear scope / quantity / boundary,
+0,15,Ricky Martin has cried on TV.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,15,Ricky Martin has cried on TV.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,15,Ricky Martin has cried on TV.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,1,"Missing time specification,Unclear scope / quantity / boundary",
+3,15,Ricky Martin has cried on TV.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,Missing time specification,
+4,15,Ricky Martin has cried on TV.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,15,Ricky Martin has cried on TV.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,1,"Missing time specification,Unclear scope / quantity / boundary",
+6,15,Ricky Martin has cried on TV.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+7,15,Ricky Martin has cried on TV.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,1,1,0,Missing time specification,
+8,15,Ricky Martin has cried on TV.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,0,1,Unclear scope / quantity / boundary,
+9,15,Ricky Martin has cried on TV.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,"Did tears leave his face while being videotaped and later broadcast, pretty clear yes or no"
+10,15,Ricky Martin has cried on TV.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,2,2,1,2,"Missing time specification,Missing location specification,Multiple meanings of a word,Unclear category or definition",
+11,15,Ricky Martin has cried on TV.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,1,0,0,1,"Missing time specification,Unclear scope / quantity / boundary",when did he cry and what show?
+12,15,Ricky Martin has cried on TV.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,1,0,Unclear scope / quantity / boundary,
+0,16,Uzbekistan is a part of the Commonwealth of Independent States (CIS).,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,16,Uzbekistan is a part of the Commonwealth of Independent States (CIS).,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,16,Uzbekistan is a part of the Commonwealth of Independent States (CIS).,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+3,16,Uzbekistan is a part of the Commonwealth of Independent States (CIS).,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+4,16,Uzbekistan is a part of the Commonwealth of Independent States (CIS).,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,16,Uzbekistan is a part of the Commonwealth of Independent States (CIS).,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,1,0,0,0,Missing time specification,
+6,16,Uzbekistan is a part of the Commonwealth of Independent States (CIS).,SUPPORTS,Slightly ambiguous,1.0,1.0,1,0,0,0,Missing time specification,
+7,16,Uzbekistan is a part of the Commonwealth of Independent States (CIS).,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+8,16,Uzbekistan is a part of the Commonwealth of Independent States (CIS).,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+9,16,Uzbekistan is a part of the Commonwealth of Independent States (CIS).,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,Checking a CIS statement is straightforward 
+10,16,Uzbekistan is a part of the Commonwealth of Independent States (CIS).,SUPPORTS,Slightly ambiguous,1.0,1.0,2,0,0,1,"Missing time specification,Unclear scope / quantity / boundary",
+11,16,Uzbekistan is a part of the Commonwealth of Independent States (CIS).,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,Other,
+12,16,Uzbekistan is a part of the Commonwealth of Independent States (CIS).,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+0,17,"Charles, Prince of Wales is patron of numerous other organizations.",SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,Other,"Not ambiguous, but outdated"
+1,17,"Charles, Prince of Wales is patron of numerous other organizations.",SUPPORTS,Moderately ambiguous,2.0,1.0,0,0,1,0,Unclear category or definition,Unclear how to define numerous
+2,17,"Charles, Prince of Wales is patron of numerous other organizations.",SUPPORTS,Moderately ambiguous,2.0,1.0,0,0,0,2,Unclear scope / quantity / boundary,
+3,17,"Charles, Prince of Wales is patron of numerous other organizations.",SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,1,"Multiple meanings of a word,Unclear category or definition",
+4,17,"Charles, Prince of Wales is patron of numerous other organizations.",SUPPORTS,Moderately ambiguous,2.0,1.0,0,0,1,0,Unclear category or definition,What does organizations mean
+5,17,"Charles, Prince of Wales is patron of numerous other organizations.",SUPPORTS,Slightly ambiguous,1.0,1.0,1,0,2,1,"Missing time specification,Vague or subjective wording,Unclear category or definition",
+6,17,"Charles, Prince of Wales is patron of numerous other organizations.",SUPPORTS,Moderately ambiguous,2.0,1.0,1,1,2,2,"Missing time specification,Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear scope / quantity / boundary",
+7,17,"Charles, Prince of Wales is patron of numerous other organizations.",SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,1,0,0,,
+8,17,"Charles, Prince of Wales is patron of numerous other organizations.",SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,0,1,Unclear scope / quantity / boundary,
+9,17,"Charles, Prince of Wales is patron of numerous other organizations.",SUPPORTS,Moderately ambiguous,2.0,1.0,0,0,2,1,"Vague or subjective wording,Multiple meanings of a word,Unclear category or definition",Lots of degrees of patronage to organizations 
+10,17,"Charles, Prince of Wales is patron of numerous other organizations.",SUPPORTS,Highly ambiguous,3.0,1.0,2,2,2,2,"Missing time specification,Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary,Other","the word ""other"" in the sentence twists the meaning of the same sentence in different ways"
+11,17,"Charles, Prince of Wales is patron of numerous other organizations.",SUPPORTS,Moderately ambiguous,2.0,1.0,0,0,1,1,Unclear scope / quantity / boundary,could specify what organizations
+12,17,"Charles, Prince of Wales is patron of numerous other organizations.",SUPPORTS,Moderately ambiguous,2.0,1.0,1,0,2,1,"Missing time specification,Vague or subjective wording,Unclear category or definition",
+0,18,Pope John Paul II co-stars many actors besides Christopher Lee.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,0,,Immediately obvious that Pope John Paul II is a film
+1,18,Pope John Paul II co-stars many actors besides Christopher Lee.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,0,,Unclear how to define many
+2,18,Pope John Paul II co-stars many actors besides Christopher Lee.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,1,Vague or subjective wording,
+3,18,Pope John Paul II co-stars many actors besides Christopher Lee.,SUPPORTS,Moderately ambiguous,2.0,1.0,1,0,1,1,Unclear scope / quantity / boundary,
+4,18,Pope John Paul II co-stars many actors besides Christopher Lee.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,18,Pope John Paul II co-stars many actors besides Christopher Lee.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,2,"Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",I'm unsure what this statement means.
+6,18,Pope John Paul II co-stars many actors besides Christopher Lee.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+7,18,Pope John Paul II co-stars many actors besides Christopher Lee.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,1,0,0,Missing location specification,
+8,18,Pope John Paul II co-stars many actors besides Christopher Lee.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,0,1,Unclear scope / quantity / boundary,
+9,18,Pope John Paul II co-stars many actors besides Christopher Lee.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,0,Unclear category or definition,Pretty clear except what constitutes a co star 
+10,18,Pope John Paul II co-stars many actors besides Christopher Lee.,SUPPORTS,Highly ambiguous,3.0,1.0,2,2,2,2,"Missing time specification,Missing location specification,Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",
+11,18,Pope John Paul II co-stars many actors besides Christopher Lee.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,1,"Vague or subjective wording,Unclear scope / quantity / boundary",what does he co star in?
+12,18,Pope John Paul II co-stars many actors besides Christopher Lee.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,0,2,Unclear scope / quantity / boundary,
+0,19,Indiana Jones has only been portrayed by Harrison Ford.,REFUTES,Slightly ambiguous,1.0,1.0,0,0,0,0,Multiple meanings of a word,Could be an actor or a film
+1,19,Indiana Jones has only been portrayed by Harrison Ford.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,19,Indiana Jones has only been portrayed by Harrison Ford.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+3,19,Indiana Jones has only been portrayed by Harrison Ford.,REFUTES,Slightly ambiguous,1.0,1.0,2,0,2,0,"Missing time specification,Multiple meanings of a word",
+4,19,Indiana Jones has only been portrayed by Harrison Ford.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,19,Indiana Jones has only been portrayed by Harrison Ford.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,1,1,0,0,"Missing time specification,Missing location specification",
+6,19,Indiana Jones has only been portrayed by Harrison Ford.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+7,19,Indiana Jones has only been portrayed by Harrison Ford.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,1,0,0,0,,
+8,19,Indiana Jones has only been portrayed by Harrison Ford.,REFUTES,Slightly ambiguous,1.0,1.0,0,0,1,0,"Multiple meanings of a word,Unclear category or definition",
+9,19,Indiana Jones has only been portrayed by Harrison Ford.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,1,Unclear scope / quantity / boundary,As an official movie release? Not stated so it is easy to prove negative 
+10,19,Indiana Jones has only been portrayed by Harrison Ford.,REFUTES,Moderately ambiguous,2.0,1.0,2,2,1,2,"Missing time specification,Missing location specification,Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",the sentence is false
+11,19,Indiana Jones has only been portrayed by Harrison Ford.,REFUTES,Slightly ambiguous,1.0,1.0,0,0,1,0,"Vague or subjective wording,Unclear category or definition",use specific wording to claim that harrison ford is the only actor to play that character
+12,19,Indiana Jones has only been portrayed by Harrison Ford.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+0,20,Sully is a form of media.,SUPPORTS,Moderately ambiguous,2.0,1.0,0,0,1,0,Unclear category or definition,I just don't know what sully means
+1,20,Sully is a form of media.,SUPPORTS,Moderately ambiguous,2.0,1.0,0,0,1,1,"Vague or subjective wording,Unclear category or definition",Unclear what Sully is. Unclear how to define media
+2,20,Sully is a form of media.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,0,1,Unclear scope / quantity / boundary,
+3,20,Sully is a form of media.,SUPPORTS,Highly ambiguous,3.0,1.0,2,2,0,2,"Missing time specification,Missing location specification,Unclear category or definition,Unclear scope / quantity / boundary",
+4,20,Sully is a form of media.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,20,Sully is a form of media.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,1,2,0,"Missing time specification,Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition",
+6,20,Sully is a form of media.,SUPPORTS,Highly ambiguous,3.0,1.0,2,2,2,2,"Missing time specification,Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+7,20,Sully is a form of media.,SUPPORTS,Moderately ambiguous,2.0,1.0,2,0,2,1,"Multiple meanings of a word,Unclear category or definition",
+8,20,Sully is a form of media.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,1,"Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",
+9,20,Sully is a form of media.,SUPPORTS,Moderately ambiguous,2.0,1.0,0,0,1,0,"Unclear category or definition,Unclear scope / quantity / boundary","What do we define as a type of media, I don’t know what sully is"
+10,20,Sully is a form of media.,SUPPORTS,Highly ambiguous,3.0,1.0,2,2,2,2,"Missing time specification,Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+11,20,Sully is a form of media.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,2,2,"Vague or subjective wording,Unclear category or definition",
+12,20,Sully is a form of media.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,0,"Vague or subjective wording,Unclear category or definition",
+0,21,Tiger Woods had an uncontested victory at the Arnold Palmer Invitational.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,21,Tiger Woods had an uncontested victory at the Arnold Palmer Invitational.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,21,Tiger Woods had an uncontested victory at the Arnold Palmer Invitational.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+3,21,Tiger Woods had an uncontested victory at the Arnold Palmer Invitational.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,2,0,0,0,Missing time specification,
+4,21,Tiger Woods had an uncontested victory at the Arnold Palmer Invitational.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,21,Tiger Woods had an uncontested victory at the Arnold Palmer Invitational.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,2,0,0,0,Missing time specification,
+6,21,Tiger Woods had an uncontested victory at the Arnold Palmer Invitational.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,0,Missing time specification,
+7,21,Tiger Woods had an uncontested victory at the Arnold Palmer Invitational.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,1,1,1,,
+8,21,Tiger Woods had an uncontested victory at the Arnold Palmer Invitational.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,2,0,0,0,Missing time specification,
+9,21,Tiger Woods had an uncontested victory at the Arnold Palmer Invitational.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,1,0,"Missing time specification,Multiple meanings of a word,Unclear scope / quantity / boundary",Which Arnold Palmer invitational? Uncontested could mean that nobody was close to his point totals. It is somewhat easy to prove another competitor was there and tried to win 
+10,21,Tiger Woods had an uncontested victory at the Arnold Palmer Invitational.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,2,0,0,0,"Missing time specification,Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+11,21,Tiger Woods had an uncontested victory at the Arnold Palmer Invitational.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,2,"Missing time specification,Unclear scope / quantity / boundary",specify what competition and when
+12,21,Tiger Woods had an uncontested victory at the Arnold Palmer Invitational.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,2,0,1,0,"Missing time specification,Vague or subjective wording,Multiple meanings of a word",
+0,22,Tiger Woods is a bowler.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,Multiple meanings of a word,"Maybe ""bowler"" means something specific in golf"
+1,22,Tiger Woods is a bowler.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,0,1,Unclear category or definition,Unclear how to define a bowler
+2,22,Tiger Woods is a bowler.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+3,22,Tiger Woods is a bowler.,NOT ENOUGH INFO,,,,0,0,2,1,"Multiple meanings of a word,Unclear category or definition",
+4,22,Tiger Woods is a bowler.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,22,Tiger Woods is a bowler.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,1,1,2,1,"Missing time specification,Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition","Does bowler mean professional bowler, or that he has bowled before?"
+6,22,Tiger Woods is a bowler.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+7,22,Tiger Woods is a bowler.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,1,0,0,Vague or subjective wording,
+8,22,Tiger Woods is a bowler.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,1,1,Unclear category or definition,
+9,22,Tiger Woods is a bowler.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,"He has a professional career in one sport, not this sport. Even though he may bowl sometimes that doesn’t make much sense to say he’s a bowler "
+10,22,Tiger Woods is a bowler.,NOT ENOUGH INFO,Highly ambiguous,3.0,1.0,2,2,2,2,"Missing time specification,Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+11,22,Tiger Woods is a bowler.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,1,0,1,Other,What team?
+12,22,Tiger Woods is a bowler.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,1,0,2,2,"Missing time specification,Unclear category or definition,Unclear scope / quantity / boundary",
+0,23,No Reservations got a mixed reception from critics.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,23,No Reservations got a mixed reception from critics.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,0,Vague or subjective wording,"""Mixed"" is subjective"
+2,23,No Reservations got a mixed reception from critics.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,0,Vague or subjective wording,
+3,23,No Reservations got a mixed reception from critics.,SUPPORTS,Moderately ambiguous,2.0,1.0,0,0,1,2,"Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+4,23,No Reservations got a mixed reception from critics.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,0,Unclear category or definition,What is the criteria for mixed reviews
+5,23,No Reservations got a mixed reception from critics.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,1,"Vague or subjective wording,Unclear scope / quantity / boundary",
+6,23,No Reservations got a mixed reception from critics.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,0,0,1,"Vague or subjective wording,Unclear category or definition",
+7,23,No Reservations got a mixed reception from critics.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,1,1,1,,
+8,23,No Reservations got a mixed reception from critics.,SUPPORTS,Moderately ambiguous,2.0,1.0,2,2,2,2,"Missing time specification,Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+9,23,No Reservations got a mixed reception from critics.,SUPPORTS,Moderately ambiguous,2.0,1.0,1,0,0,1,"Missing time specification,Multiple meanings of a word","When did this happen, did the ratings change over time. A mixed reception is a very ambiguous term. "
+10,23,No Reservations got a mixed reception from critics.,SUPPORTS,Highly ambiguous,3.0,1.0,2,2,2,2,"Missing time specification,Missing location specification,Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",
+11,23,No Reservations got a mixed reception from critics.,SUPPORTS,Moderately ambiguous,2.0,1.0,1,1,1,2,"Missing time specification,Missing location specification,Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",should detail what No Reservations is and what mixed receptions mean
+12,23,No Reservations got a mixed reception from critics.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,0,2,"Unclear category or definition,Unclear scope / quantity / boundary",
+0,24,Claire Danes is wedded to an actor from England.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,24,Claire Danes is wedded to an actor from England.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,24,Claire Danes is wedded to an actor from England.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,0,Unclear scope / quantity / boundary,
+3,24,Claire Danes is wedded to an actor from England.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+4,24,Claire Danes is wedded to an actor from England.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,24,Claire Danes is wedded to an actor from England.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,0,1,0,"Missing time specification,Multiple meanings of a word",
+6,24,Claire Danes is wedded to an actor from England.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,0,0,0,Missing time specification,
+7,24,Claire Danes is wedded to an actor from England.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,1,0,,
+8,24,Claire Danes is wedded to an actor from England.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,0,0,0,Missing time specification,
+9,24,Claire Danes is wedded to an actor from England.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+10,24,Claire Danes is wedded to an actor from England.,SUPPORTS,Highly ambiguous,3.0,1.0,2,2,2,2,"Missing time specification,Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+11,24,Claire Danes is wedded to an actor from England.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,0,1,Other,just include who she is married to
+12,24,Claire Danes is wedded to an actor from England.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,0,2,Unclear scope / quantity / boundary,
+0,25,Hubert Humphrey became the DFL candidate for mayor of a city.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,25,Hubert Humphrey became the DFL candidate for mayor of a city.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,25,Hubert Humphrey became the DFL candidate for mayor of a city.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,1,0,0,Missing location specification,
+3,25,Hubert Humphrey became the DFL candidate for mayor of a city.,SUPPORTS,Highly ambiguous,3.0,1.0,0,0,1,0,"Vague or subjective wording,Unclear category or definition",
+4,25,Hubert Humphrey became the DFL candidate for mayor of a city.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,25,Hubert Humphrey became the DFL candidate for mayor of a city.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,1,0,0,"Missing time specification,Missing location specification",
+6,25,Hubert Humphrey became the DFL candidate for mayor of a city.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,0,0,Missing time specification,
+7,25,Hubert Humphrey became the DFL candidate for mayor of a city.,SUPPORTS,Moderately ambiguous,2.0,1.0,1,1,1,0,"Vague or subjective wording,Unclear category or definition",
+8,25,Hubert Humphrey became the DFL candidate for mayor of a city.,SUPPORTS,Slightly ambiguous,1.0,1.0,2,2,0,0,"Missing time specification,Missing location specification",
+9,25,Hubert Humphrey became the DFL candidate for mayor of a city.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,1,0,0,Missing location specification,
+10,25,Hubert Humphrey became the DFL candidate for mayor of a city.,SUPPORTS,Highly ambiguous,3.0,1.0,2,2,1,1,"Missing time specification,Missing location specification,Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",
+11,25,Hubert Humphrey became the DFL candidate for mayor of a city.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,1,0,0,"Missing time specification,Missing location specification",
+12,25,Hubert Humphrey became the DFL candidate for mayor of a city.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,2,2,0,"Missing time specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition",
+0,26,Mother Teresa was made a saint by the church.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,0,1,,Default assumption: the Roman Catholic Church
+1,26,Mother Teresa was made a saint by the church.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,26,Mother Teresa was made a saint by the church.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,1,0,0,"Missing time specification,Missing location specification",
+3,26,Mother Teresa was made a saint by the church.,SUPPORTS,Slightly ambiguous,1.0,1.0,2,1,0,0,"Missing time specification,Missing location specification",
+4,26,Mother Teresa was made a saint by the church.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,0,1,Unclear scope / quantity / boundary,"What does ""by the church"" mean / who does it include"
+5,26,Mother Teresa was made a saint by the church.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,0,2,0,"Missing time specification,Vague or subjective wording",
+6,26,Mother Teresa was made a saint by the church.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,0,1,0,"Missing time specification,Unclear category or definition",
+7,26,Mother Teresa was made a saint by the church.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,1,0,0,1,Unclear scope / quantity / boundary,
+8,26,Mother Teresa was made a saint by the church.,SUPPORTS,Moderately ambiguous,2.0,1.0,1,1,0,1,"Missing time specification,Missing location specification,Unclear scope / quantity / boundary",
+9,26,Mother Teresa was made a saint by the church.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,1,0,0,,Which church?
+10,26,Mother Teresa was made a saint by the church.,SUPPORTS,Highly ambiguous,3.0,1.0,2,2,2,2,"Missing time specification,Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+11,26,Mother Teresa was made a saint by the church.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,1,0,0,"Missing time specification,Missing location specification",include what church and when
+12,26,Mother Teresa was made a saint by the church.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,1,0,0,"Missing time specification,Missing location specification",
+0,27,Snowden's cast includes two actors born in 1934.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,27,Snowden's cast includes two actors born in 1934.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,27,Snowden's cast includes two actors born in 1934.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+3,27,Snowden's cast includes two actors born in 1934.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+4,27,Snowden's cast includes two actors born in 1934.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,27,Snowden's cast includes two actors born in 1934.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+6,27,Snowden's cast includes two actors born in 1934.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+7,27,Snowden's cast includes two actors born in 1934.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,1,Missing location specification,
+8,27,Snowden's cast includes two actors born in 1934.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+9,27,Snowden's cast includes two actors born in 1934.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+10,27,Snowden's cast includes two actors born in 1934.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,0,2,1,1,"Missing time specification,Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+11,27,Snowden's cast includes two actors born in 1934.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,Other,
+12,27,Snowden's cast includes two actors born in 1934.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+0,28,Krysten Ritter played a role on Veronica Mars on the Disney channel.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,28,Krysten Ritter played a role on Veronica Mars on the Disney channel.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,28,Krysten Ritter played a role on Veronica Mars on the Disney channel.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,1,0,0,0,Missing time specification,
+3,28,Krysten Ritter played a role on Veronica Mars on the Disney channel.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,1,0,1,2,"Missing time specification,Unclear category or definition,Unclear scope / quantity / boundary",
+4,28,Krysten Ritter played a role on Veronica Mars on the Disney channel.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,28,Krysten Ritter played a role on Veronica Mars on the Disney channel.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+6,28,Krysten Ritter played a role on Veronica Mars on the Disney channel.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+7,28,Krysten Ritter played a role on Veronica Mars on the Disney channel.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,1,0,0,0,,
+8,28,Krysten Ritter played a role on Veronica Mars on the Disney channel.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,2,0,1,1,"Missing time specification,Vague or subjective wording",
+9,28,Krysten Ritter played a role on Veronica Mars on the Disney channel.,NOT ENOUGH INFO,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,1,Unclear scope / quantity / boundary,What type of role counts?
+10,28,Krysten Ritter played a role on Veronica Mars on the Disney channel.,NOT ENOUGH INFO,Moderately ambiguous,2.0,1.0,2,0,1,1,"Missing time specification,Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",
+11,28,Krysten Ritter played a role on Veronica Mars on the Disney channel.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,0,1,Other,can include what role she played and what seasons or episodes
+12,28,Krysten Ritter played a role on Veronica Mars on the Disney channel.,NOT ENOUGH INFO,Slightly ambiguous,1.0,1.0,0,0,0,1,,
+0,29,Roman Atwood is a content creator.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,29,Roman Atwood is a content creator.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,29,Roman Atwood is a content creator.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+3,29,Roman Atwood is a content creator.,SUPPORTS,Moderately ambiguous,2.0,1.0,2,2,1,1,"Missing time specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+4,29,Roman Atwood is a content creator.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,This to me seems straightforward but people might question what is a content creator and what does that mean / entail
+5,29,Roman Atwood is a content creator.,SUPPORTS,Moderately ambiguous,2.0,1.0,1,0,2,1,"Vague or subjective wording,Unclear category or definition",
+6,29,Roman Atwood is a content creator.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,0,"Vague or subjective wording,Multiple meanings of a word",
+7,29,Roman Atwood is a content creator.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,1,0,0,1,Unclear category or definition,
+8,29,Roman Atwood is a content creator.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+9,29,Roman Atwood is a content creator.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,0,1,"Vague or subjective wording,Unclear scope / quantity / boundary",What is the extent of his content creation and what is the definition for content creator 
+10,29,Roman Atwood is a content creator.,SUPPORTS,Highly ambiguous,3.0,1.0,2,2,1,1,"Missing time specification,Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+11,29,Roman Atwood is a content creator.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,0,1,"Unclear category or definition,Unclear scope / quantity / boundary",should include what platform and type of content
+12,29,Roman Atwood is a content creator.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,0,1,0,"Missing time specification,Unclear category or definition",
+0,30,The Ten Commandments is an epic film.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,0,,genre vs praise
+1,30,The Ten Commandments is an epic film.,SUPPORTS,Moderately ambiguous,2.0,1.0,0,0,1,0,Unclear category or definition,epic is subjective
+2,30,The Ten Commandments is an epic film.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,2,0,,
+3,30,The Ten Commandments is an epic film.,SUPPORTS,Moderately ambiguous,2.0,1.0,0,0,1,2,"Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+4,30,The Ten Commandments is an epic film.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,0,1,Unclear scope / quantity / boundary,What ten commandments are we talking about here
+5,30,The Ten Commandments is an epic film.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,1,0,"Vague or subjective wording,Multiple meanings of a word",
+6,30,The Ten Commandments is an epic film.,SUPPORTS,Highly ambiguous,3.0,1.0,0,0,2,2,"Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary",
+7,30,The Ten Commandments is an epic film.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,0,1,1,Vague or subjective wording,
+8,30,The Ten Commandments is an epic film.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,0,1,Vague or subjective wording,
+9,30,The Ten Commandments is an epic film.,SUPPORTS,Moderately ambiguous,2.0,1.0,0,0,2,0,"Vague or subjective wording,Multiple meanings of a word",Epic is a subjective word 
+10,30,The Ten Commandments is an epic film.,SUPPORTS,Highly ambiguous,3.0,1.0,2,2,2,2,"Missing time specification,Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition,Unclear scope / quantity / boundary,Other","""Ten Commandments"" is in constitution as well"
+11,30,The Ten Commandments is an epic film.,SUPPORTS,Slightly ambiguous,1.0,1.0,0,0,2,0,"Vague or subjective wording,Multiple meanings of a word",
+12,30,The Ten Commandments is an epic film.,SUPPORTS,Highly ambiguous,3.0,1.0,0,0,2,2,"Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",
+0,31,The Silence of the Lambs was a film starring Scott Glenn.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,31,The Silence of the Lambs was a film starring Scott Glenn.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,31,The Silence of the Lambs was a film starring Scott Glenn.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+3,31,The Silence of the Lambs was a film starring Scott Glenn.,SUPPORTS,Slightly ambiguous,1.0,1.0,1,0,0,0,Missing time specification,
+4,31,The Silence of the Lambs was a film starring Scott Glenn.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,31,The Silence of the Lambs was a film starring Scott Glenn.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+6,31,The Silence of the Lambs was a film starring Scott Glenn.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+7,31,The Silence of the Lambs was a film starring Scott Glenn.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+8,31,The Silence of the Lambs was a film starring Scott Glenn.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+9,31,The Silence of the Lambs was a film starring Scott Glenn.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+10,31,The Silence of the Lambs was a film starring Scott Glenn.,SUPPORTS,Moderately ambiguous,2.0,1.0,2,2,1,1,"Missing time specification,Missing location specification,Unclear scope / quantity / boundary",
+11,31,The Silence of the Lambs was a film starring Scott Glenn.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,Other,
+12,31,The Silence of the Lambs was a film starring Scott Glenn.,SUPPORTS,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+0,32,Andy Roddick lost 5 Master Series between 2002 and 2010.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,32,Andy Roddick lost 5 Master Series between 2002 and 2010.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,32,Andy Roddick lost 5 Master Series between 2002 and 2010.,REFUTES,Slightly ambiguous,1.0,1.0,0,0,0,2,Unclear scope / quantity / boundary,
+3,32,Andy Roddick lost 5 Master Series between 2002 and 2010.,REFUTES,Slightly ambiguous,1.0,1.0,0,0,0,1,Unclear scope / quantity / boundary,
+4,32,Andy Roddick lost 5 Master Series between 2002 and 2010.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+5,32,Andy Roddick lost 5 Master Series between 2002 and 2010.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+6,32,Andy Roddick lost 5 Master Series between 2002 and 2010.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+7,32,Andy Roddick lost 5 Master Series between 2002 and 2010.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+8,32,Andy Roddick lost 5 Master Series between 2002 and 2010.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+9,32,Andy Roddick lost 5 Master Series between 2002 and 2010.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,What are ‘master series’
+10,32,Andy Roddick lost 5 Master Series between 2002 and 2010.,REFUTES,Moderately ambiguous,2.0,1.0,0,1,1,1,"Missing location specification,Vague or subjective wording,Multiple meanings of a word,Unclear category or definition",
+11,32,Andy Roddick lost 5 Master Series between 2002 and 2010.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,Other,
+12,32,Andy Roddick lost 5 Master Series between 2002 and 2010.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+0,33,"As the Vietnam War raged in 1969, Yoko Ono and her husband John Lennon did not have two week-long Bed-Ins for Peace.",REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,not confusing as I know the history
+1,33,"As the Vietnam War raged in 1969, Yoko Ono and her husband John Lennon did not have two week-long Bed-Ins for Peace.",REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+2,33,"As the Vietnam War raged in 1969, Yoko Ono and her husband John Lennon did not have two week-long Bed-Ins for Peace.",REFUTES,Slightly ambiguous,1.0,1.0,0,0,1,0,Vague or subjective wording,
+3,33,"As the Vietnam War raged in 1969, Yoko Ono and her husband John Lennon did not have two week-long Bed-Ins for Peace.",REFUTES,,,,0,0,0,0,,
+4,33,"As the Vietnam War raged in 1969, Yoko Ono and her husband John Lennon did not have two week-long Bed-Ins for Peace.",REFUTES,Moderately ambiguous,2.0,1.0,1,1,1,1,,Honestly was just really confused on what this statement was saying overall...
+5,33,"As the Vietnam War raged in 1969, Yoko Ono and her husband John Lennon did not have two week-long Bed-Ins for Peace.",REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+6,33,"As the Vietnam War raged in 1969, Yoko Ono and her husband John Lennon did not have two week-long Bed-Ins for Peace.",REFUTES,Slightly ambiguous,1.0,1.0,0,1,0,0,Missing location specification,
+7,33,"As the Vietnam War raged in 1969, Yoko Ono and her husband John Lennon did not have two week-long Bed-Ins for Peace.",REFUTES,Moderately ambiguous,2.0,1.0,1,1,2,2,"Missing time specification,Missing location specification",
+8,33,"As the Vietnam War raged in 1969, Yoko Ono and her husband John Lennon did not have two week-long Bed-Ins for Peace.",REFUTES,Moderately ambiguous,2.0,1.0,0,0,0,2,Unclear scope / quantity / boundary,
+9,33,"As the Vietnam War raged in 1969, Yoko Ono and her husband John Lennon did not have two week-long Bed-Ins for Peace.",REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,Not ambiguous if the evidence is not murky
+10,33,"As the Vietnam War raged in 1969, Yoko Ono and her husband John Lennon did not have two week-long Bed-Ins for Peace.",REFUTES,Moderately ambiguous,2.0,1.0,0,0,1,1,"Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",
+11,33,"As the Vietnam War raged in 1969, Yoko Ono and her husband John Lennon did not have two week-long Bed-Ins for Peace.",REFUTES,Slightly ambiguous,1.0,1.0,0,0,1,0,Unclear category or definition,
+12,33,"As the Vietnam War raged in 1969, Yoko Ono and her husband John Lennon did not have two week-long Bed-Ins for Peace.",REFUTES,Moderately ambiguous,2.0,1.0,1,0,2,2,"Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",
+0,34,Willie Nelson dropped out of college after three years.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+1,34,Willie Nelson dropped out of college after three years.,REFUTES,Slightly ambiguous,1.0,1.0,0,0,0,1,Multiple meanings of a word,There are probably multiple Willie Nelsons
+2,34,Willie Nelson dropped out of college after three years.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+3,34,Willie Nelson dropped out of college after three years.,REFUTES,,,,0,0,0,0,,
+4,34,Willie Nelson dropped out of college after three years.,REFUTES,Slightly ambiguous,1.0,1.0,1,0,0,0,Missing time specification,"after three years since when - not sure if this is inherently ambiguous, but its easier to say dropped out after third year of college"
+5,34,Willie Nelson dropped out of college after three years.,REFUTES,Slightly ambiguous,1.0,1.0,1,1,1,0,"Missing time specification,Missing location specification,Vague or subjective wording",
+6,34,Willie Nelson dropped out of college after three years.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+7,34,Willie Nelson dropped out of college after three years.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,1,,
+8,34,Willie Nelson dropped out of college after three years.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+9,34,Willie Nelson dropped out of college after three years.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,0,,
+10,34,Willie Nelson dropped out of college after three years.,REFUTES,Highly ambiguous,3.0,1.0,2,2,2,2,"Missing time specification,Missing location specification,Vague or subjective wording,Unclear category or definition,Unclear scope / quantity / boundary",
+11,34,Willie Nelson dropped out of college after three years.,REFUTES,Slightly ambiguous,1.0,1.0,1,1,0,0,"Missing time specification,Missing location specification",can specify what college and when he dropped out
+12,34,Willie Nelson dropped out of college after three years.,REFUTES,Not ambiguous (clear enough to fact-check),0.0,0.0,0,0,0,1,,
