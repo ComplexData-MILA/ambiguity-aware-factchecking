@@ -256,7 +256,7 @@ def main() -> None:
 
     # Dimension means by FEVER label
     dim_by_label = (
-        long_df.groupby("fever_label")[dim_cols].mean().reset_index()
+        valid_df.groupby("fever_label")[dim_cols].mean().reset_index()
     )
     dim_by_label.to_csv(OUT / "dimension_by_fever_label.csv", index=False)
 
@@ -264,7 +264,7 @@ def main() -> None:
     # Type-selection counts (split semicolon-separated multi-selects)
     # ------------------------------------------------------------------
     type_counter: Counter[str] = Counter()
-    for val in long_df["type_selected"].dropna():
+    for val in valid_df["type_selected"].dropna():
         for piece in str(val).split(","):
             piece = piece.strip()
             if piece:
