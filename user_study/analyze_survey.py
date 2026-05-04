@@ -360,10 +360,10 @@ def main() -> None:
     lines.append("|---|---|---|---|---|")
     for _, row in label_summary.sort_values("fever_label").iterrows():
         lines.append(
-            f"| {row['fever_label']} | {int(row['n_claims_x'])} | "
+            f"| {row['fever_label']} | {int(row['n_claims'])} | "
             f"{row['item_level_ambiguity_rate']:.1%} | "
-            f"{int(row['n_majority_ambiguous'])}/{int(row['n_claims_x'])} | "
-            f"{int(row['n_supermajority_ambiguous'])}/{int(row['n_claims_x'])} |"
+            f"{int(row['n_majority_ambiguous'])}/{int(row['n_claims'])} | "
+            f"{int(row['n_supermajority_ambiguous'])}/{int(row['n_claims'])} |"
         )
     lines.append("")
 
