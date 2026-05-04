@@ -831,10 +831,11 @@ For each claim, we compute the proportion of annotators who marked the claim as 
 For each ambiguity dimension, we compute the mean Likert score across all responses to identify which types of ambiguity are most prevalent.
 
 \subsection{Results}
-Across all responses, 61.5\% of item-level judgments rated claims as at least slightly ambiguous. At the claim level, 25 out of 35 claims (71.4\%) were labeled ambiguous by a majority of annotators, and 17 out of 35 claims (48.6\%) were labeled ambiguous by a supermajority (at least two-thirds of annotators).
+
+Of the 455 presented item-level judgments (13 annotators $\times$ 35 claims), 452 received an overall ambiguity rating. Across all collected responses, 61.5\% (278/452) rated the claim as at least slightly ambiguous. At the claim level, 25 out of 35 claims (71.4\%) were labeled ambiguous by a majority of annotators, and 17 out of 35 claims (48.6\%) were labeled ambiguous by a supermajority (at least two-thirds of annotators). The full distribution of overall judgments was 38.5\% \texttt{Not ambiguous}, 35.2\% \texttt{Slightly ambiguous}, 19.0\% \texttt{Moderately ambiguous}, and 7.3\% \texttt{Highly ambiguous}.
 
 \subsubsection{Ambiguity dimensions}
-The most prominent sources of ambiguity were:
+On a 0--2 Likert scale (\texttt{None}=0, \texttt{Somewhat}=1, \texttt{Strong}=2), the most prominent sources of ambiguity were:
 \begin{itemize}
     \item Semantic/wording ambiguity (mean score $\approx 0.52$),
     \item Context/scope ambiguity (mean score $\approx 0.52$),
@@ -846,23 +847,47 @@ followed by:
 \end{itemize}
 
 \subsubsection{Ambiguity types}
-The most frequently selected ambiguity sources were:
-\begin{itemize}
-    \item Missing time specification,
-    \item Unclear scope or boundary,
-    \item Vague or subjective wording,
-    \item Unclear category or definition.
-\end{itemize}
+Selection frequencies for the predefined ambiguity sources (each annotator could select multiple sources per claim) were as follows: missing time specification (27.2\% of responses), unclear scope/quantity/boundary (26.5\%), vague or subjective wording (24.1\%), unclear category or definition (23.0\%), missing location specification (18.8\%), and multiple meanings of a word (15.9\%). The dominant selections concentrate on \emph{wording}, \emph{scope}, and \emph{definitional} sources rather than missing facts, indicating that perceived ambiguity arises largely from how the claim is formulated rather than from absent evidence.
+
+\subsubsection{Ambiguity by FEVER label}\label{app:user_study_label_breakdown}
+
+A central question for our position is whether perceived ambiguity is just a re-labeling of \texttt{NOT ENOUGH INFO} (NEI) cases or whether it is independently present even in claims that the benchmark assigns definitive labels. To assess this, we matched each of the 35 surveyed claims to its FEVER label, yielding 13 \texttt{SUPPORTS}, 8 \texttt{REFUTES}, and 14 \texttt{NEI} claims. Table~\ref{tab:user_study_label_breakdown} reports ambiguity rates conditional on label.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lcccc}
+\toprule
+\textbf{FEVER label} & \textbf{\# claims} & \textbf{Item-level amb.\ rate} & \textbf{Majority-amb.\ claims} & \textbf{Supermaj.-amb.\ claims} \\
+\midrule
+\texttt{SUPPORTS} & 13 & 68.6\% & 11/13 (84.6\%) & 9/13 (69.2\%) \\
+\texttt{REFUTES}  &  8 & 55.9\% &  5/8  (62.5\%) & 3/8  (37.5\%) \\
+\texttt{NEI}      & 14 & 58.0\% &  9/14 (64.3\%) & 5/14 (35.7\%) \\
+\midrule
+All               & 35 & 61.5\% & 25/35 (71.4\%) & 17/35 (48.6\%) \\
+\bottomrule
+\end{tabular}
+\caption{Ambiguity rates by FEVER gold label. Item-level amb.\ rate is the fraction of annotator judgments rating the claim at least slightly ambiguous. Majority-amb.\ requires $>$50\% of annotators; supermajority-amb.\ requires $\geq 2/3$.}
+\label{tab:user_study_label_breakdown}
+\end{table}
+
+Two findings stand out. First, ambiguity is \emph{not} concentrated in \texttt{NEI}: claims labeled \texttt{SUPPORTS} were judged ambiguous \emph{more} often than \texttt{NEI} claims at every aggregation level (item-level 68.6\% vs.\ 58.0\%; majority-ambiguous 84.6\% vs.\ 64.3\%; supermajority-ambiguous 69.2\% vs.\ 35.7\%). Second, the \emph{kind} of ambiguity differs by label: \texttt{NEI} claims show their highest dimension means on temporal underspecification (0.49), consistent with missing-evidence framing, whereas \texttt{SUPPORTS} and \texttt{REFUTES} claims are dominated by semantic/wording ambiguity (means 0.68 and 0.56) and context/scope ambiguity (means 0.59 and 0.54). In other words, claims that the benchmark treats as having a single, defensible truth value are precisely the claims where annotators most frequently flag the \emph{formulation} of the claim itself as the source of interpretive instability. This is exactly the failure mode that label-based accuracy hides and that our position argues must be evaluated explicitly.
 
 \subsubsection{Annotator agreement}
 
-Inter-annotator agreement was moderate (Fleiss' $\kappa \approx 0.1$--$0.2$ depending on binarization), indicating variability in how annotators interpret claims. Rather than treating this variability as noise, we interpret it as further evidence that many claims do not admit a single stable interpretation.
+Inter-annotator agreement was moderate (Fleiss' $\kappa \approx 0.1$--$0.2$ depending on binarization), indicating substantial variability in how annotators interpret the same claim. Rather than treating this variability as noise, we interpret it as further evidence in favor of our position: when annotators themselves do not converge on a single reading of a benchmark claim, treating the benchmark's gold label as the unique correct answer cannot distinguish intrinsic ambiguity from model error.
 
 \subsection{Interpretation}
 
-These results provide preliminary empirical support for the central premise of this paper. First, ambiguity is common in benchmark-style claims. Second, it is multi-dimensional, with semantic and contextual ambiguity playing a particularly large role. Third, ambiguity is not reducible to evidence insufficiency: claims may be ambiguous even when they could, under a fixed interpretation, be assigned a definitive label.
+These results provide preliminary empirical support for the central premise of this paper: \emph{ambiguity is prevalent, structured, and perceptible in benchmark-style fact-checking claims, and it is not absorbed by the existing \texttt{NEI} category}. Three observations directly support our position:
 
-Finally, the observed variability in human judgments highlights a key limitation of current evaluation paradigms. When annotators themselves do not converge on a single interpretation of a claim, forcing models to match a single ground-truth label may conflate intrinsic ambiguity with model error.
+\begin{enumerate}
+    \item \textbf{Prevalence.} A majority of presented judgments (61.5\%) and a majority of claims (71.4\%) were rated ambiguous, with nearly half (48.6\%) ambiguous by a supermajority of annotators. Ambiguity is the common case, not the exception.
+    \item \textbf{Structure.} Ambiguity is multi-dimensional and concentrates in semantic/wording and context/scope, with secondary contributions from temporal and geographic underspecification. The most frequently selected sources are wording-, scope-, and definition-related, indicating that ambiguity is a property of how claims are formulated rather than of how much evidence is available.
+    \item \textbf{Irreducibility to NEI.} Claims with definitive FEVER labels (\texttt{SUPPORTS}, \texttt{REFUTES}) were judged ambiguous at rates comparable to or higher than \texttt{NEI} claims; in fact, \texttt{SUPPORTS} claims had the highest ambiguity rates in the sample. Ambiguity therefore cannot be addressed simply by routing uncertain inputs to an \texttt{NEI} prediction; it must be evaluated as a first-class property of the claim itself.
+\end{enumerate}
+
+Together, these findings motivate the ambiguity-aware evaluation framework proposed in the main paper: a benchmark that scores systems against a single gold label per claim will reward label matching even when the underlying verification task is not well-posed, while penalizing exactly the systems that respond appropriately (by abstaining, hedging, or requesting clarification). Reporting ambiguity-conditioned metrics alongside accuracy makes this failure mode legible.
 
 \subsection{Limitations}
 
