@@ -1,12 +1,14 @@
 {
   "n_annotators": 13,
   "n_claims": 35,
-  "n_responses": 455,
-  "item_level_ambiguity_rate": 0.611,
+  "n_presented": 455,
+  "n_responses": 452,
+  "n_ambiguous_responses": 278,
+  "item_level_ambiguity_rate": 0.615,
   "n_majority_ambiguous_claims": 25,
-  "n_supermajority_ambiguous_claims": 16,
+  "n_supermajority_ambiguous_claims": 17,
   "majority_ambiguous_rate": 0.7143,
-  "supermajority_ambiguous_rate": 0.4571,
+  "supermajority_ambiguous_rate": 0.4857,
   "overall_rating_distribution": {
     "Not ambiguous (clear enough to fact-check)": 174,
     "Slightly ambiguous": 159,
@@ -15,10 +17,10 @@
     "NaN": 3
   },
   "dimension_means": {
-    "temporal": 0.444,
-    "geographic": 0.3385,
-    "semantic": 0.5209,
-    "context": 0.5143
+    "temporal": 0.4469,
+    "geographic": 0.3407,
+    "semantic": 0.5199,
+    "context": 0.5155
   },
   "claims_per_fever_label": {
     "NOT ENOUGH INFO": 14,
@@ -26,8 +28,8 @@
     "REFUTES": 8
   },
   "item_level_ambiguity_rate_by_label": {
-    "NOT ENOUGH INFO": 0.5769,
-    "REFUTES": 0.5481,
+    "NOT ENOUGH INFO": 0.5801,
+    "REFUTES": 0.5588,
     "SUPPORTS": 0.6864
   },
   "majority_ambiguous_rate_by_label": {
@@ -39,37 +41,37 @@
     {
       "type": "Missing time specification",
       "count": 123,
-      "frac_of_responses": 0.2703296703296703
+      "frac_of_responses": 0.2721238938053097
     },
     {
       "type": "Unclear scope / quantity / boundary",
       "count": 120,
-      "frac_of_responses": 0.26373626373626374
+      "frac_of_responses": 0.26548672566371684
     },
     {
       "type": "Vague or subjective wording",
       "count": 109,
-      "frac_of_responses": 0.23956043956043957
+      "frac_of_responses": 0.2411504424778761
     },
     {
       "type": "Unclear category or definition",
-      "count": 105,
-      "frac_of_responses": 0.23076923076923078
+      "count": 104,
+      "frac_of_responses": 0.23008849557522124
     },
     {
       "type": "Missing location specification",
       "count": 85,
-      "frac_of_responses": 0.18681318681318682
+      "frac_of_responses": 0.18805309734513273
     },
     {
       "type": "Multiple meanings of a word",
-      "count": 73,
-      "frac_of_responses": 0.16043956043956045
+      "count": 72,
+      "frac_of_responses": 0.1592920353982301
     },
     {
       "type": "Other",
       "count": 17,
-      "frac_of_responses": 0.03736263736263736
+      "frac_of_responses": 0.03761061946902655
     }
   ]
 }
