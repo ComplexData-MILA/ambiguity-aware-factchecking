@@ -168,11 +168,16 @@ def main() -> None:
     unknown = sorted(set(long_df.loc[long_df.fever_label == "UNKNOWN", "claim"]))
     assert not unknown, f"Unmapped claims: {unknown}"
 
+    # Annotator 3 left 3 cells blank; treat ambiguity rates over *valid* (non-null)
+    # responses so denominators reflect actual judgments rather than presented items.
+    valid_df = long_df.dropna(subset=["overall_str"]).copy()
+
     # ------------------------------------------------------------------
     # Item-level (per response) aggregate
     # ------------------------------------------------------------------
-    n_responses = len(long_df)  # 13 * 35 = 455
-    n_amb_responses = int(long_df["is_ambiguous"].sum())
+    n_presented = len(long_df)  # 13 * 35 = 455
+    n_responses = len(valid_df)
+    n_amb_responses = int(valid_df["is_ambiguous"].sum())
     item_level_amb_rate = n_amb_responses / n_responses
 
     # Distribution of overall ratings
