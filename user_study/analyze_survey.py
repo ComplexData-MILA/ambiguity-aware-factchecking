@@ -251,7 +251,9 @@ def main() -> None:
         claim_label_amb["n_majority_ambiguous"] / claim_label_amb["n_claims"]
     )
 
-    label_summary = label_summary.merge(claim_label_amb, on="fever_label")
+    label_summary = label_summary.merge(
+        claim_label_amb.drop(columns=["n_claims"]), on="fever_label"
+    )
     label_summary.to_csv(OUT / "ambiguity_by_fever_label.csv", index=False)
 
     # Dimension means by FEVER label
