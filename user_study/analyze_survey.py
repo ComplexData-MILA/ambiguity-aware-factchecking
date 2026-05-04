@@ -284,7 +284,9 @@ def main() -> None:
     summary = {
         "n_annotators": n_annotators,
         "n_claims": len(CLAIMS),
+        "n_presented": int(n_presented),
         "n_responses": int(n_responses),
+        "n_ambiguous_responses": int(n_amb_responses),
         "item_level_ambiguity_rate": round(item_level_amb_rate, 4),
         "n_majority_ambiguous_claims": n_majority,
         "n_supermajority_ambiguous_claims": n_supermajority,
@@ -292,7 +294,7 @@ def main() -> None:
         "supermajority_ambiguous_rate": round(n_supermajority / len(CLAIMS), 4),
         "overall_rating_distribution": overall_dist,
         "dimension_means": {
-            d: round(float(long_df[d].mean()), 4) for d in dim_cols
+            d: round(float(valid_df[d].mean()), 4) for d in dim_cols
         },
         "claims_per_fever_label": (
             per_claim.fever_label.value_counts().to_dict()
