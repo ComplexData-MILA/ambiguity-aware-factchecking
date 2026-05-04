@@ -214,7 +214,7 @@ def main() -> None:
     # Dimension means (overall)
     # ------------------------------------------------------------------
     dim_cols = ["temporal", "geographic", "semantic", "context"]
-    dim_overall = long_df[dim_cols].mean().to_frame("mean_score")
+    dim_overall = valid_df[dim_cols].mean().to_frame("mean_score")
     dim_overall["dimension"] = dim_overall.index
     dim_overall = dim_overall[["dimension", "mean_score"]].reset_index(drop=True)
     dim_overall.to_csv(OUT / "dimension_scores.csv", index=False)
@@ -223,7 +223,7 @@ def main() -> None:
     # Breakdown by FEVER label
     # ------------------------------------------------------------------
     label_summary = (
-        long_df.groupby("fever_label")
+        valid_df.groupby("fever_label")
         .agg(
             n_responses=("annotator_id", "count"),
             n_claims=("claim_idx", "nunique"),
