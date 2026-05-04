@@ -187,7 +187,7 @@ def main() -> None:
     # Per-claim summary
     # ------------------------------------------------------------------
     per_claim = (
-        long_df.groupby(["claim_idx", "claim", "fever_label"])
+        valid_df.groupby(["claim_idx", "claim", "fever_label"])
         .agg(
             n_annotators=("annotator_id", "count"),
             n_ambiguous=("is_ambiguous", "sum"),
