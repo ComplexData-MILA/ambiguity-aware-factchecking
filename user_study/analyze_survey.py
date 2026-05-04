@@ -319,7 +319,10 @@ def main() -> None:
     lines.append("# Pilot user study — ambiguity perception in FEVER claims\n")
     lines.append(f"- Annotators: **{n_annotators}**")
     lines.append(f"- Claims sampled from FEVER: **{len(CLAIMS)}**")
-    lines.append(f"- Total item-level judgments: **{n_responses}**\n")
+    lines.append(
+        f"- Total item-level judgments collected: **{n_responses}** "
+        f"(out of {n_presented} presented; {n_presented - n_responses} blank)\n"
+    )
 
     lines.append("## Headline numbers\n")
     lines.append(
@@ -344,7 +347,7 @@ def main() -> None:
 
     lines.append("## Mean Likert scores by ambiguity dimension (0=None, 1=Somewhat, 2=Strong)\n")
     for d in dim_cols:
-        lines.append(f"- {d.title()}: **{long_df[d].mean():.3f}**")
+        lines.append(f"- {d.title()}: **{valid_df[d].mean():.3f}**")
     lines.append("")
 
     lines.append("## Ambiguity by FEVER label\n")
