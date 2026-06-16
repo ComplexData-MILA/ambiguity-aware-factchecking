@@ -126,12 +126,26 @@ def row_is_valid(example: dict[str, Any], dataset_config: str | None = None, all
     return True
 
 
-def extract_slice(size: int, output_path: Path, seed: int, dataset_config: str = "default", allow_unknown: bool = False) -> None:
+def extract_slice(
+    size: int | None,
+    output_path: Path,
+    seed: int,
+    dataset_config: str = "default",
+    allow_unknown: bool = False,
+    dedupe: bool = True,
+) -> None:
+    """Extract valid claims into a JSONL slice.
+
+    If ``size`` is ``None`` the full set of valid examples across all splits is
+    written (no cap, no shortfall error); otherwise at most ``size`` rows are kept.
+    """
+    take_all = size is None
     split_names = ["train", "validation", "test"]
     selected: list[dict[str, Any]] = []
+    seen_claims: set[str] = set()
 
     for split_name in split_names:
-        if len(selected) >= size:
+        if not take_all and len(selected) >= size:
             break
         if dataset_config == "default":
             ds = load_dataset("ComplexDataLab/Misinfo_Datasets", split=split_name, streaming=True)
@@ -140,9 +154,15 @@ def extract_slice(size: int, output_path: Path, seed: int, dataset_config: str =
         for example in ds:
             if row_is_valid(example, dataset_config=dataset_config, allow_unknown=allow_unknown):
                 claim_raw = normalize_string(example.get("claim"))
+                claim_clean = clean_claim(claim_raw or "")
+                if dedupe:
+                    key = claim_clean.lower()
+                    if key in seen_claims:
+                        continue
+                    seen_claims.add(key)
                 selected.append(
                     {
-                        "claim": clean_claim(claim_raw or ""),
+                        "claim": claim_clean,
                         "veracity": normalize_string(example.get("veracity")),
                         "label": normalize_string(example.get("label")),
                         "dataset": normalize_string(example.get("dataset")),
@@ -152,10 +172,10 @@ def extract_slice(size: int, output_path: Path, seed: int, dataset_config: str =
                         "split": normalize_string(example.get("split")),
                     }
                 )
-            if len(selected) >= size:
+            if not take_all and len(selected) >= size:
                 break
 
-    if len(selected) < size:
+    if not take_all and len(selected) < size:
         raise SystemExit(
             f"Only found {len(selected)} valid examples; consider relaxing the filters or using a larger dataset split."
         )
@@ -170,7 +190,17 @@ def extract_slice(size: int, output_path: Path, seed: int, dataset_config: str =
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Extract a small English slice from Misinfo_Datasets.")
-    parser.add_argument("--size", type=int, default=100, help="Number of claims to save.")
+    parser.add_argument(
+        "--size",
+        type=str,
+        default="100",
+        help='Number of claims to save, or "all" to extract every valid example across all splits.',
+    )
+    parser.add_argument(
+        "--no-dedupe",
+        action="store_true",
+        help="Keep claims that are exact (case-insensitive) duplicates of one already saved.",
+    )
     parser.add_argument(
         "--output",
         type=Path,
