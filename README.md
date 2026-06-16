@@ -37,14 +37,36 @@ scripts/                             # entry points
   experiments/analyze_ambiguity_with_evidence.py   # two-axis stratified analysis
 ```
 
-## Dataset slice
+## Dataset slices
 
-The working slice is stored at `data/fever_claims_slice_300.jsonl` and contains 300 FEVER claims (162 SUPPORTS, 56 REFUTES, 82 NOT ENOUGH INFO). A smaller 100-claim slice is also kept at `data/fever_claims_slice.jsonl` for quick iteration.
+All slices share one JSONL schema (one claim per line):
 
-The slice extractor (`scripts/extract_misinfo_slice.py`) supports two configs:
+```json
+{"claim": "...", "veracity": "true|false|unknown", "label": "SUPPORTS|REFUTES|...",
+ "dataset": "...", "language": null, "source_url": null, "fact_check_url": null, "split": "train"}
+```
 
-- The default `misinfo` config draws from the master `ComplexDataLab/Misinfo_Datasets` collection (sources: `liar_new`, `verite`, `coaid`; English claims with `true`/`false` veracity; cleaned to remove HTML, URLs, emoji, image/chart references, and ellipsis/bracket placeholders).
-- The `fever` config produces standalone FEVER text claims and can include `unknown` veracity examples for ambiguity / NEI analysis.
+The original working slice is `data/fever_claims_slice_300.jsonl` (300 FEVER claims: 162 SUPPORTS, 56 REFUTES, 82 NOT ENOUGH INFO); a 100-claim `data/fever_claims_slice.jsonl` is kept for quick iteration.
+
+**Full per-dataset slices** (all valid claims across train/validation/test, deduped by claim text), all drawn from the master `ComplexDataLab/Misinfo_Datasets` collection:
+
+- `data/fever_claims_full.jsonl` — full FEVER (`fever` config, `unknown`/NEI claims included).
+- `data/covidfact_claims_full.jsonl` — COVID-Fact biomedical/scientific claims (`covidfact` config; SUPPORTED/REFUTED), the SciFact-style scientific set.
+- `data/faviq_claims_full.jsonl` — FaVIQ claims derived from ambiguous questions (`faviq` config), directly relevant to the ambiguity-aware theme.
+
+The slice extractor (`scripts/extract_misinfo_slice.py`) selects any config in the collection:
+
+- The default `misinfo` config draws from `liar_new`, `verite`, `coaid` (English claims with `true`/`false` veracity; cleaned to remove HTML, URLs, emoji, image/chart references, and ellipsis/bracket placeholders).
+- Any named config (`fever`, `covidfact`, `faviq`, `climate_fever`, `feverous`, …) produces standalone text claims for that source; `--allow-unknown` keeps `unknown`/NEI veracity examples for ambiguity analysis.
+- `--size all` extracts every valid example (no cap); pass an integer for a fixed-size slice. Exact-duplicate claims are dropped unless `--no-dedupe` is set.
+
+Build commands for the full slices:
+
+```bash
+python scripts/extract_misinfo_slice.py --dataset-config fever     --allow-unknown --size all --output data/fever_claims_full.jsonl
+python scripts/extract_misinfo_slice.py --dataset-config covidfact                 --size all --output data/covidfact_claims_full.jsonl
+python scripts/extract_misinfo_slice.py --dataset-config faviq                     --size all --output data/faviq_claims_full.jsonl
+```
 
 ## Metric definitions
 
