@@ -221,7 +221,20 @@ def main() -> None:
     )
     args = parser.parse_args()
 
-    extract_slice(args.size, args.output, args.seed, dataset_config=args.dataset_config, allow_unknown=args.allow_unknown)
+    size: int | None
+    if str(args.size).strip().lower() == "all":
+        size = None
+    else:
+        size = int(args.size)
+
+    extract_slice(
+        size,
+        args.output,
+        args.seed,
+        dataset_config=args.dataset_config,
+        allow_unknown=args.allow_unknown,
+        dedupe=not args.no_dedupe,
+    )
 
 
 if __name__ == "__main__":
