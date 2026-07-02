@@ -156,6 +156,111 @@ The two-axis stratified analysis in the paper is reproduced in three steps:
 
    The repo ships with the resulting per-claim CSVs already populated.
 
+   For larger FEVER runs, `claim_ambiguity.py` now supports:
+
+   - `--sample N` to work on a subset before committing to the full dataset
+   - `--sample-strategy nested` so a 15k sample is a true subset of a later 30k sample when you keep the same seed
+   - `--save-every N` for periodic in-place checkpointing to the same CSV
+   - `--reuse-from old.csv` to seed a new larger output file from an older smaller run without recomputing overlapping claims
+   - `--jobs N` to score multiple claims concurrently against a running local Ollama server
+   - `--polysemy-max-attempts N` to retry transient/invalid Ollama polysemy responses before treating them as true errors
+
+   Example: run and save a resumable 15k FEVER subset:
+
+   ```bash
+   python scripts/claim_ambiguity.py \
+     --input data/fever_claims_full.jsonl \
+     --output data/experiments/fever_full/claim_ambiguity_15k.csv \
+     --sample 15000 \
+     --seed 42 \
+     --sample-strategy nested \
+     --jobs 2 \
+     --polysemy-max-attempts 3 \
+     --save-every 25 \
+     --log-every 100
+   ```
+
+   Re-running the same command resumes from the existing CSV.
+
+   Example: grow from the completed 15k run into a separate 30k file:
+
+   ```bash
+   python scripts/claim_ambiguity.py \
+     --input data/fever_claims_full.jsonl \
+     --output data/experiments/fever_full/claim_ambiguity_30k.csv \
+     --sample 30000 \
+     --seed 42 \
+     --sample-strategy nested \
+     --reuse-from data/experiments/fever_full/claim_ambiguity_15k.csv \
+     --jobs 2 \
+     --polysemy-max-attempts 3 \
+     --save-every 25 \
+     --log-every 100
+   ```
+
+   `--jobs 2` is a conservative starting point for a local `llama3.1:8b` Ollama setup; if your machine and Ollama server are keeping up comfortably, you can try `--jobs 4`.
+
+   After a run finishes, you can patch only selected rows and selected fields in the existing CSV with `--repair-output`. This is useful when you want to rerun only `polysemy`, only `temporal`, or a small list of claims instead of recomputing the whole file again.
+
+   During normal CSV runs, the script also records LLM/fallback problem rows in a single sidecar file next to the output, for example:
+
+   ```text
+   data/experiments/fever_full/claim_ambiguity_15k_invalid_claims.jsonl
+   ```
+
+   Each sidecar entry includes the exact CSV `row_number` when available, so repair mode can target the real failing rows instead of broad warning windows. Polysemy calls are also retried automatically first; a row is logged here only if all retry attempts still fail, and the sidecar preserves compact failure details such as the failure stage and a response/content preview for debugging.
+
+   If you want to rerun all invalid cases for a field, you can use that sidecar directly.
+
+   Example: rerun `polysemy` for every claim that was recorded as invalid in the sidecar:
+
+   ```bash
+   python scripts/claim_ambiguity.py \
+     --output data/experiments/fever_full/claim_ambiguity_15k.csv \
+     --repair-output \
+     --repair-invalid \
+     --rerun-fields polysemy \
+     --jobs 1 \
+     --log-every 25
+   ```
+
+   Example: rerun only `polysemy` for a list of claims saved one-per-line in `rerun_claims.txt`:
+
+   ```bash
+   python scripts/claim_ambiguity.py \
+     --output data/experiments/fever_full/claim_ambiguity_15k.csv \
+     --repair-output \
+     --rerun-fields polysemy \
+     --claims-file rerun_claims.txt \
+     --jobs 1 \
+     --log-every 25
+   ```
+
+   Example: rerun both `temporal` and `geo` for one specific claim:
+
+   ```bash
+   python scripts/claim_ambiguity.py \
+     --output data/experiments/fever_full/claim_ambiguity_15k.csv \
+     --repair-output \
+     --rerun-fields temporal geo \
+     --claim "Hong Kong keeps up its independent executive, legislative, and judiciary powers." \
+     --jobs 1
+   ```
+
+   Example: rerun `polysemy` for two specific CSV rows (1-based, excluding the header row):
+
+   ```bash
+   python scripts/claim_ambiguity.py \
+     --output data/experiments/fever_full/claim_ambiguity_15k.csv \
+     --repair-output \
+     --rerun-fields polysemy \
+     --row-number 3142 \
+     --row-number 8821 \
+     --jobs 1
+   ```
+
+   The repair mode rewrites the CSV atomically at the end to patch those rows in place, but it recomputes only the selected claims and selected fields.
+
 3. **Run the two-axis stratified analysis.** This consumes the per-claim CSVs and writes the full set of analysis artifacts (tables, joint grid, correlation matrix, summary report) into `results/`:
 
    ```bash
@@ -216,4 +321,3 @@ python src/output_layer/reasoning/ambuguity_awarness_failure.py
 python src/output_layer/reasoning/internal_contradiction.py
 python src/output_layer/reasoning/temporal_reasonoing_failure.py
 ```
-

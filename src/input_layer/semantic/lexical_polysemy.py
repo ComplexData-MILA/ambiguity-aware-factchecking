@@ -77,6 +77,119 @@ def _strip_json_fence(text: str) -> str:
     return t.strip()
 
 
+def _text_preview(text: str | None, *, max_len: int = 240) -> str | None:
+    if text is None:
+        return None
+    preview = text.replace("\n", "\\n").replace("\r", "\\r").strip()
+    if len(preview) > max_len:
+        preview = preview[: max_len - 3] + "..."
+    return preview or None
+
+
+def _sanitize_json_text(text: str) -> str:
+    return text.replace("\ufeff", "").replace("\x00", "").strip()
+
+
+def _extract_first_json_value(text: str) -> str | None:
+    start = -1
+    for idx, ch in enumerate(text):
+        if ch in "{[":
+            start = idx
+            break
+    if start < 0:
+        return None
+
+    stack: list[str] = []
+    in_string = False
+    escape = False
+    for idx in range(start, len(text)):
+        ch = text[idx]
+        if in_string:
+            if escape:
+                escape = False
+            elif ch == "\\":
+                escape = True
+            elif ch == '"':
+                in_string = False
+            continue
+
+        if ch == '"':
+            in_string = True
+            continue
+        if ch == "{":
+            stack.append("}")
+            continue
+        if ch == "[":
+            stack.append("]")
+            continue
+        if ch in "}]":
+            if not stack or ch != stack[-1]:
+                return None
+            stack.pop()
+            if not stack:
+                return text[start : idx + 1]
+    return None
+
+
+def _remove_trailing_commas(text: str) -> str:
+    return re.sub(r",\s*([}\]])", r"\1", text)
+
+
+def _parse_json_content(content: str) -> tuple[dict[str, Any] | None, dict[str, Any]]:
+    cleaned = _sanitize_json_text(_strip_json_fence(content))
+    candidates: list[tuple[str, str]] = [("raw", cleaned)]
+
+    extracted = _extract_first_json_value(cleaned)
+    if extracted and extracted != cleaned:
+        candidates.append(("extracted", extracted))
+
+    last_error = "invalid JSON"
+    last_stage = "content_json_decode"
+    for label, candidate in candidates:
+        try:
+            parsed = json.loads(candidate)
+        except json.JSONDecodeError as e:
+            last_error = f"{label}: {e}"
+        else:
+            if isinstance(parsed, dict):
+                return parsed, {
+                    "json_repair_applied": label != "raw",
+                    "json_repair_kind": None if label == "raw" else label,
+                    "content_preview": _text_preview(candidate),
+                    "failure_stage": None,
+                    "failure_error": None,
+                }
+            last_stage = "content_not_object"
+            last_error = f"{label}: parsed {type(parsed).__name__}, expected object"
+
+        repaired = _remove_trailing_commas(candidate)
+        if repaired == candidate:
+            continue
+        try:
+            parsed = json.loads(repaired)
+        except json.JSONDecodeError as e:
+            last_error = f"{label}+trailing_commas: {e}"
+        else:
+            if isinstance(parsed, dict):
+                return parsed, {
+                    "json_repair_applied": True,
+                    "json_repair_kind": f"{label}+trailing_commas",
+                    "content_preview": _text_preview(repaired),
+                    "failure_stage": None,
+                    "failure_error": None,
+                }
+            last_stage = "content_not_object"
+            last_error = f"{label}+trailing_commas: parsed {type(parsed).__name__}, expected object"
+
+    return None, {
+        "json_repair_applied": False,
+        "json_repair_kind": None,
+        "content_preview": _text_preview(cleaned),
+        "failure_stage": last_stage,
+        "failure_error": last_error,
+    }
+
+
 # System + few-shot user prefix for Ollama (edit these constants to tune behavior).
 _POLYSEMY_SYSTEM_PROMPT = """You annotate lexical polysemy for  English factual claims.
 
@@ -127,18 +240,49 @@ Claim:
 """
 
 
+_POLYSEMY_JSON_SCHEMA: dict[str, Any] = {
+    "type": "object",
+    "properties": {
+        "ambiguous": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "lemma": {"type": "string"},
+                    "sense_examples": {
+                        "type": "array",
+                        "items": {"type": "string"},
+                    },
+                },
+                "required": ["lemma", "sense_examples"],
+                "additionalProperties": False,
+            },
+        }
+    },
+    "required": ["ambiguous"],
+    "additionalProperties": False,
+}
+
+
 def ollama_chat_polysemy(
     claim: str,
     *,
     base_url: str,
     model: str,
     timeout_s: float,
-) -> dict[str, Any] | None:
+    max_attempts: int = 3,
+    retry_backoff_s: float = 1.0,
+) -> tuple[dict[str, Any] | None, dict[str, Any]]:
     """
     POST to Ollama ``/api/chat`` with JSON mode; parse the assistant message body as JSON.
 
-    Returns ``None`` on network errors, empty content, or invalid JSON.
+    Returns ``(parsed_json, metadata)``. The parsed JSON is ``None`` only if every
+    attempt fails because of a request error, empty content, or invalid JSON.
     """
+
+    claim_preview = claim.replace("\n", " ").strip()
+    if len(claim_preview) > 96:
+        claim_preview = claim_preview[:93] + "..."
 
     url = f"{base_url.rstrip('/')}/api/chat"
     # json.dumps(claim) safely escapes quotes/newlines in the user tail.
@@ -151,27 +295,101 @@ def ollama_chat_polysemy(
                 {"role": "user", "content": user},
             ],
             "stream": False,
-            "format": "json",
+            "format": _POLYSEMY_JSON_SCHEMA,
+            "options": {
+                "temperature": 0,
+            },
         }
     ).encode("utf-8")
     req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
-    try:
-        with urllib.request.urlopen(req, timeout=timeout_s) as resp:  # nosec B310
-            body = json.loads(resp.read().decode("utf-8"))
-    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, OSError) as e:
-        logger.warning("Ollama chat polysemy failed: %s", e)
-        return None
+    attempts = max(1, int(max_attempts))
+    last_error = "unknown error"
+    last_failure_stage = "request"
+    last_response_preview: str | None = None
+    last_content_preview: str | None = None
+    last_json_repair_applied = False
+    last_json_repair_kind: str | None = None
 
-    msg = body.get("message") or {}
-    content = msg.get("content") if isinstance(msg, dict) else None
-    if not isinstance(content, str) or not content.strip():
-        logger.warning("Ollama chat polysemy: empty message content")
-        return None
-    try:
-        return json.loads(_strip_json_fence(content))
-    except json.JSONDecodeError as e:
-        logger.warning("Ollama chat polysemy: invalid JSON in content: %s", e)
-        return None
+    for attempt in range(1, attempts + 1):
+        raw_response_text: str | None = None
+        try:
+            with urllib.request.urlopen(req, timeout=timeout_s) as resp:  # nosec B310
+                raw_response_text = resp.read().decode("utf-8", errors="replace")
+                body = json.loads(raw_response_text)
+        except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, OSError) as e:
+            last_error = str(e)
+            last_failure_stage = "api_response_json_decode" if isinstance(e, json.JSONDecodeError) else "request"
+            last_response_preview = _text_preview(raw_response_text)
+        else:
+            msg = body.get("message") or {}
+            content = msg.get("content") if isinstance(msg, dict) else None
+            if not isinstance(content, str) or not content.strip():
+                last_failure_stage = "empty_message_content"
+                last_error = "empty message content"
+                last_content_preview = _text_preview(content if isinstance(content, str) else None)
+            else:
+                parsed, parse_meta = _parse_json_content(content)
+                last_content_preview = parse_meta.get("content_preview")
+                last_json_repair_applied = bool(parse_meta.get("json_repair_applied", False))
+                last_json_repair_kind = parse_meta.get("json_repair_kind")
+                if parsed is not None:
+                    if last_json_repair_applied:
+                        logger.info(
+                            "Ollama chat polysemy repaired JSON (%s) for claim %r",
+                            last_json_repair_kind,
+                            claim_preview,
+                        )
+                    if attempt > 1:
+                        logger.info(
+                            "Ollama chat polysemy recovered on attempt %d/%d for claim %r",
+                            attempt,
+                            attempts,
+                            claim_preview,
+                        )
+                    return parsed, {
+                        "attempts_used": attempt,
+                        "recovered_after_retry": attempt > 1,
+                        "json_repair_applied": last_json_repair_applied,
+                        "json_repair_kind": last_json_repair_kind,
+                        "failure_stage": None,
+                        "failure_error": None,
+                        "response_preview": None,
+                        "content_preview": None,
+                    }
+                last_failure_stage = str(parse_meta.get("failure_stage") or "content_json_decode")
+                last_error = str(parse_meta.get("failure_error") or "invalid JSON")
+
+        if attempt < attempts:
+            logger.info(
+                "Ollama chat polysemy retrying (%d/%d) for claim %r after %s",
+                attempt + 1,
+                attempts,
+                claim_preview,
+                last_error,
+            )
+            delay_s = max(0.0, float(retry_backoff_s)) * (2 ** (attempt - 1))
+            if delay_s > 0:
+                time.sleep(delay_s)
+
+    logger.warning(
+        "Ollama chat polysemy failed after %d attempt(s) for claim %r [%s]: %s | content=%r | response=%r",
+        attempts,
+        claim_preview,
+        last_failure_stage,
+        last_error,
+        last_content_preview,
+        last_response_preview,
+    )
+    return None, {
+        "attempts_used": attempts,
+        "recovered_after_retry": False,
+        "json_repair_applied": last_json_repair_applied,
+        "json_repair_kind": last_json_repair_kind,
+        "failure_stage": last_failure_stage,
+        "failure_error": last_error,
+        "response_preview": last_response_preview,
+        "content_preview": last_content_preview,
+    }
 
 
 def _llm_ambiguous_lemmas(parsed: dict[str, Any]) -> dict[str, list[str]]:
@@ -415,6 +633,8 @@ def analyze_lexical_polysemy(
     ollama_base_url: str = OLLAMA_BASE_URL,
     ollama_model: str = OLLAMA_MODEL,
     llm_chat_timeout_s: float = OLLAMA_TIMEOUT_S,
+    llm_chat_max_attempts: int = 3,
+    llm_chat_retry_backoff_s: float = 1.0,
 ) -> LexicalAmbiguityResultDict:
     """
     End-to-end lexical polysemy: candidates → Ollama JSON → ratio result.
@@ -431,31 +651,47 @@ def analyze_lexical_polysemy(
         min_word_len=min_word_len,
     )
 
-    parsed = ollama_chat_polysemy(
+    parsed, llm_meta = ollama_chat_polysemy(
         claim,
         base_url=ollama_base_url,
         model=ollama_model,
         timeout_s=llm_chat_timeout_s,
+        max_attempts=llm_chat_max_attempts,
+        retry_backoff_s=llm_chat_retry_backoff_s,
     )
     elapsed_ms = int((time.time() - t0) * 1000.0)
 
     if parsed is not None:
         lemma_to_glosses = _llm_ambiguous_lemmas(parsed)
-        return build_llm_ratio_result(
+        result = build_llm_ratio_result(
             claim,
             candidates,
             lemma_to_glosses,
             elapsed_ms=elapsed_ms,
             llm_ok=True,
         )
+        result["method_metadata"]["llm_attempts"] = int(llm_meta.get("attempts_used", 1))
+        result["method_metadata"]["llm_recovered_after_retry"] = bool(llm_meta.get("recovered_after_retry", False))
+        result["method_metadata"]["llm_json_repair_applied"] = bool(llm_meta.get("json_repair_applied", False))
+        result["method_metadata"]["llm_json_repair_kind"] = llm_meta.get("json_repair_kind")
+        return result
 
-    return build_llm_ratio_result(
+    result = build_llm_ratio_result(
         claim,
         candidates,
         {},
         elapsed_ms=elapsed_ms,
         llm_ok=False,
     )
+    result["method_metadata"]["llm_attempts"] = int(llm_meta.get("attempts_used", 1))
+    result["method_metadata"]["llm_recovered_after_retry"] = bool(llm_meta.get("recovered_after_retry", False))
+    result["method_metadata"]["llm_json_repair_applied"] = bool(llm_meta.get("json_repair_applied", False))
+    result["method_metadata"]["llm_json_repair_kind"] = llm_meta.get("json_repair_kind")
+    result["method_metadata"]["llm_failure_stage"] = llm_meta.get("failure_stage")
+    result["method_metadata"]["llm_failure_error"] = llm_meta.get("failure_error")
+    result["method_metadata"]["llm_response_preview"] = llm_meta.get("response_preview")
+    result["method_metadata"]["llm_content_preview"] = llm_meta.get("content_preview")
+    return result
 
 
 __all__ = [

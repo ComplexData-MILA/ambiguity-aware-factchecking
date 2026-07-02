@@ -1,0 +1,7 @@
+{
+  "status": "promoted_clean",
+  "rows": 15000,
+  "candidate": "data/experiments/fever_full/claim_ambiguity_15k_full_polysemy_rerun_candidate.csv",
+  "final_csv": "data/experiments/fever_full/claim_ambiguity_15k.csv",
+  "remaining_invalid_rows": 0
+}

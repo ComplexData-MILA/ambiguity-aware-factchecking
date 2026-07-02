@@ -1,0 +1,6 @@
+claim,veracity,polysemy,vagueness,temporal_underspecification,geo_underspecification,label,dataset,split
+Tom Hardy has appeared in three Christopher Nolan movies.,true,0.2222222222222222,0.0,0.8,0.0,SUPPORTS,fever,train
+The final battle of the Wars of the Roses was a battle.,true,0.16666666666666666,0.4166666666666667,0.8,0.8,SUPPORTS,fever,train
+Marshall McLuhan was incapable of being a college student.,unknown,0.2222222222222222,0.5555555555555556,0.0,0.0,NOT ENOUGH INFO,fever,train
+Taylor Swift does not have five albums.,false,0.2857142857142857,0.7142857142857143,0.8,0.0,REFUTES,fever,train
+Baylor University is in the second largest league in the US by both area and population.,unknown,0.125,0.0,0.5,0.0,NOT ENOUGH INFO,fever,train
