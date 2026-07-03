@@ -130,6 +130,93 @@ def _strip_json_fence(text: str) -> str:
     return t.strip()
 
 
+def _text_preview(text: str | None, *, max_len: int = 240) -> str | None:
+    if text is None:
+        return None
+    preview = text.replace("\n", "\\n").replace("\r", "\\r").strip()
+    if len(preview) > max_len:
+        preview = preview[: max_len - 3] + "..."
+    return preview or None
+
+
+def _sanitize_json_text(text: str) -> str:
+    return text.replace("\ufeff", "").replace("\x00", "").strip()
+
+
+def _extract_first_json_value(text: str) -> str | None:
+    start = -1
+    for idx, ch in enumerate(text):
+        if ch in "{[":
+            start = idx
+            break
+    if start < 0:
+        return None
+
+    stack: list[str] = []
+    in_string = False
+    escape = False
+    for idx in range(start, len(text)):
+        ch = text[idx]
+        if in_string:
+            if escape:
+                escape = False
+            elif ch == "\\":
+                escape = True
+            elif ch == '"':
+                in_string = False
+            continue
+
+        if ch == '"':
+            in_string = True
+            continue
+        if ch == "{":
+            stack.append("}")
+            continue
+        if ch == "[":
+            stack.append("]")
+            continue
+        if ch in "}]":
+            if not stack or ch != stack[-1]:
+                return None
+            stack.pop()
+            if not stack:
+                return text[start : idx + 1]
+    return None
+
+
+def _remove_trailing_commas(text: str) -> str:
+    return re.sub(r",\s*([}\]])", r"\1", text)
+
+
+def _parse_json_content(content: str) -> tuple[dict[str, Any] | None, str | None]:
+    cleaned = _sanitize_json_text(_strip_json_fence(content))
+    candidates: list[str] = [cleaned]
+    extracted = _extract_first_json_value(cleaned)
+    if extracted and extracted != cleaned:
+        candidates.append(extracted)
+
+    for candidate in candidates:
+        for attempt in (candidate, _remove_trailing_commas(candidate)):
+            try:
+                parsed = json.loads(attempt)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(parsed, dict):
+                return parsed, _text_preview(attempt)
+    return None, _text_preview(cleaned)
+
+
+_TEMPORAL_JSON_SCHEMA: dict[str, Any] = {
+    "type": "object",
+    "properties": {
+        "D_time": {"type": "number"},
+        "M_time": {"type": "number"},
+    },
+    "required": ["D_time", "M_time"],
+    "additionalProperties": False,
+}
+
+
 def _find_ollama_cli() -> str | None:
     cli_path = os.environ.get("OLLAMA_CLI_PATH")
     if cli_path and Path(cli_path).exists():
@@ -185,6 +272,7 @@ def _ollama_chat_http(prompt_text: str, cfg: TemporalConfig) -> str | None:
             },
             {"role": "user", "content": prompt_text},
         ],
+        "format": _TEMPORAL_JSON_SCHEMA,
         "options": {"temperature": 0},
     }
     req = urllib.request.Request(
@@ -224,14 +312,35 @@ def _ollama_chat_temporal(claim: str, heuristics: dict[str, Any], cfg: TemporalC
         "Respond with JSON only."
     )
     full_prompt = prompt + "\n\n" + user
-    cli_response = _ollama_chat_http(full_prompt, cfg)
-    if cli_response is None:
-        cli_response = _ollama_run_cli(full_prompt, cfg)
-    if cli_response is not None:
-        try:
-            return json.loads(_strip_json_fence(cli_response))
-        except json.JSONDecodeError as e:
-            logger.warning("Ollama temporal judge: invalid JSON %s", e)
+    claim_preview = claim.replace("\n", " ").strip()
+    if len(claim_preview) > 96:
+        claim_preview = claim_preview[:93] + "..."
+
+    last_error = "no response"
+    for attempt in range(1, 4):
+        response_text = _ollama_chat_http(full_prompt, cfg)
+        if response_text is None:
+            response_text = _ollama_run_cli(full_prompt, cfg)
+        if response_text is not None:
+            parsed, preview = _parse_json_content(response_text)
+            if parsed is not None:
+                if attempt > 1:
+                    logger.info(
+                        "Ollama temporal judge recovered on attempt %d/3 for claim %r",
+                        attempt,
+                        claim_preview,
+                    )
+                return parsed
+            last_error = f"invalid JSON content={preview!r}"
+        if attempt < 3:
+            logger.info(
+                "Ollama temporal judge retrying (%d/3) for claim %r after %s",
+                attempt + 1,
+                claim_preview,
+                last_error,
+            )
+            time.sleep(1.0 * (2 ** (attempt - 1)))
+    logger.warning("Ollama temporal judge failed for claim %r: %s", claim_preview, last_error)
 
     return None
 

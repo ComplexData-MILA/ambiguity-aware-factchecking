@@ -164,6 +164,7 @@ The two-axis stratified analysis in the paper is reproduced in three steps:
    - `--reuse-from old.csv` to seed a new larger output file from an older smaller run without recomputing overlapping claims
    - `--jobs N` to score multiple claims concurrently against a running local Ollama server
    - `--polysemy-max-attempts N` to retry transient/invalid Ollama polysemy responses before treating them as true errors
+   - `--polysemy-timeout-s SECONDS` to give especially slow polysemy calls more time without changing the rest of the run
 
    Example: run and save a resumable 15k FEVER subset:
 
@@ -181,6 +182,18 @@ The two-axis stratified analysis in the paper is reproduced in three steps:
    ```
 
    Re-running the same command resumes from the existing CSV.
+
+   Example: run the full COVID-Fact slice with resumable checkpoints:
+
+   ```bash
+   python scripts/claim_ambiguity.py \
+     --input data/covidfact_claims_full.jsonl \
+     --output data/experiments/covidfact/claim_ambiguity_full.csv \
+     --jobs 4 \
+     --polysemy-max-attempts 3 \
+     --save-every 25 \
+     --log-every 100
+   ```
 
    Example: grow from the completed 15k run into a separate 30k file:
 
@@ -256,6 +269,18 @@ The two-axis stratified analysis in the paper is reproduced in three steps:
      --rerun-fields polysemy \
      --row-number 3142 \
      --row-number 8821 \
+     --jobs 1
+   ```
+
+   If one stubborn row needs a longer polysemy timeout, you can repair just that row without touching the rest of the CSV:
+
+   ```bash
+   python scripts/claim_ambiguity.py \
+     --output data/experiments/covidfact/claim_ambiguity_full.csv \
+     --repair-output \
+     --rerun-fields polysemy \
+     --row-number 2723 \
+     --polysemy-timeout-s 180 \
      --jobs 1
    ```
 

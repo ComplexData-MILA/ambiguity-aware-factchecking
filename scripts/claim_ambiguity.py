@@ -377,10 +377,18 @@ def _invalid_fields_for_scored(scored: dict[str, Any], *, use_llm_spec: bool) ->
         invalid_fields.add("polysemy")
     if use_llm_spec:
         temporal = scored.get("temporal")
-        if temporal is not None and not bool(getattr(temporal, "used_llm", False)):
+        if (
+            temporal is not None
+            and int(getattr(temporal, "num_words", 0)) >= 5
+            and not bool(getattr(temporal, "used_llm", False))
+        ):
             invalid_fields.add("temporal")
         geo = scored.get("geo")
-        if geo is not None and not bool(getattr(geo, "used_llm", False)):
+        if (
+            geo is not None
+            and int(getattr(geo, "num_words", 0)) >= 5
+            and not bool(getattr(geo, "used_llm", False))
+        ):
             invalid_fields.add("geo")
     return invalid_fields
 
@@ -430,10 +438,18 @@ def _invalid_details_for_scored(scored: dict[str, Any], *, use_llm_spec: bool) -
 
     if use_llm_spec:
         temporal = scored.get("temporal")
-        if temporal is not None and not bool(getattr(temporal, "used_llm", False)):
+        if (
+            temporal is not None
+            and int(getattr(temporal, "num_words", 0)) >= 5
+            and not bool(getattr(temporal, "used_llm", False))
+        ):
             details["temporal"] = {"used_llm": False}
         geo = scored.get("geo")
-        if geo is not None and not bool(getattr(geo, "used_llm", False)):
+        if (
+            geo is not None
+            and int(getattr(geo, "num_words", 0)) >= 5
+            and not bool(getattr(geo, "used_llm", False))
+        ):
             details["geo"] = {"used_llm": False}
 
     return details
@@ -553,6 +569,7 @@ def _score_claim_record(
     lexicon_arg: str | None,
     polysemy_base_url: str,
     polysemy_model: str,
+    polysemy_timeout_s: float,
     polysemy_max_attempts: int,
     polysemy_retry_backoff_s: float,
     full_lexical_terms: bool,
@@ -579,6 +596,7 @@ def _score_claim_record(
             claim,
             ollama_base_url=polysemy_base_url,
             ollama_model=polysemy_model,
+            llm_chat_timeout_s=polysemy_timeout_s,
             llm_chat_max_attempts=polysemy_max_attempts,
             llm_chat_retry_backoff_s=polysemy_retry_backoff_s,
         )
@@ -659,6 +677,7 @@ def _iter_scored_records(
     geographic_model: str,
     polysemy_model: str,
     polysemy_base_url: str,
+    polysemy_timeout_s: float,
     polysemy_max_attempts: int,
     polysemy_retry_backoff_s: float,
     lexicon_arg: str | None,
@@ -692,6 +711,7 @@ def _iter_scored_records(
                 lexicon_arg=lexicon_arg,
                 polysemy_base_url=polysemy_base_url,
                 polysemy_model=polysemy_model,
+                polysemy_timeout_s=polysemy_timeout_s,
                 polysemy_max_attempts=polysemy_max_attempts,
                 polysemy_retry_backoff_s=polysemy_retry_backoff_s,
                 full_lexical_terms=full_lexical_terms,
@@ -724,6 +744,7 @@ def _iter_scored_records(
             lexicon_arg=lexicon_arg,
             polysemy_base_url=polysemy_base_url,
             polysemy_model=polysemy_model,
+            polysemy_timeout_s=polysemy_timeout_s,
             polysemy_max_attempts=polysemy_max_attempts,
             polysemy_retry_backoff_s=polysemy_retry_backoff_s,
             full_lexical_terms=full_lexical_terms,
@@ -764,6 +785,7 @@ def run(
     geographic_model: str,
     polysemy_model: str,
     polysemy_base_url: str,
+    polysemy_timeout_s: float,
     polysemy_max_attempts: int,
     polysemy_retry_backoff_s: float,
     lexicon_path: Path | None,
@@ -848,7 +870,8 @@ def run(
     )
     logger.info("  Polysemy: model=%s  base_url=%s", polysemy_model, polysemy_base_url)
     logger.info(
-        "  Polysemy retries: up to %d attempt(s)  |  backoff=%.2fs",
+        "  Polysemy timeout: %.1fs  |  retries: up to %d attempt(s)  |  backoff=%.2fs",
+        polysemy_timeout_s,
         polysemy_max_attempts,
         polysemy_retry_backoff_s,
     )
@@ -897,6 +920,7 @@ def run(
                 geographic_model=geographic_model,
                 polysemy_model=polysemy_model,
                 polysemy_base_url=polysemy_base_url,
+                polysemy_timeout_s=polysemy_timeout_s,
                 polysemy_max_attempts=polysemy_max_attempts,
                 polysemy_retry_backoff_s=polysemy_retry_backoff_s,
                 lexicon_arg=lexicon_arg,
@@ -973,6 +997,7 @@ def repair_csv_output(
     geographic_model: str,
     polysemy_model: str,
     polysemy_base_url: str,
+    polysemy_timeout_s: float,
     polysemy_max_attempts: int,
     polysemy_retry_backoff_s: float,
     lexicon_path: Path | None,
@@ -1047,7 +1072,8 @@ def repair_csv_output(
     logger.info("  Fields:   %s", ", ".join(sorted(score_fields)))
     logger.info("  Workers:  %d", jobs)
     logger.info(
-        "  Polysemy retries: up to %d attempt(s)  |  backoff=%.2fs",
+        "  Polysemy timeout: %.1fs  |  retries: up to %d attempt(s)  |  backoff=%.2fs",
+        polysemy_timeout_s,
         polysemy_max_attempts,
         polysemy_retry_backoff_s,
     )
@@ -1081,6 +1107,7 @@ def repair_csv_output(
             geographic_model=geographic_model,
             polysemy_model=polysemy_model,
             polysemy_base_url=polysemy_base_url,
+            polysemy_timeout_s=polysemy_timeout_s,
             polysemy_max_attempts=polysemy_max_attempts,
             polysemy_retry_backoff_s=polysemy_retry_backoff_s,
             lexicon_arg=lexicon_arg,
@@ -1223,6 +1250,13 @@ def main() -> None:
         default=3,
         metavar="N",
         help="Retry a polysemy Ollama call up to N total attempts before counting it as invalid (default: 3).",
+    )
+    parser.add_argument(
+        "--polysemy-timeout-s",
+        type=float,
+        default=120.0,
+        metavar="SECONDS",
+        help="Timeout in seconds for each polysemy Ollama call attempt (default: 120.0).",
     )
     parser.add_argument(
         "--polysemy-retry-backoff",
@@ -1387,6 +1421,8 @@ def main() -> None:
         raise SystemExit("--jobs must be >= 1")
     if args.polysemy_max_attempts < 1:
         raise SystemExit("--polysemy-max-attempts must be >= 1")
+    if args.polysemy_timeout_s <= 0:
+        raise SystemExit("--polysemy-timeout-s must be > 0")
     if args.polysemy_retry_backoff < 0:
         raise SystemExit("--polysemy-retry-backoff must be >= 0")
     if args.sample is not None and args.sample < 1:
@@ -1435,6 +1471,7 @@ def main() -> None:
             geographic_model=args.geographic_model,
             polysemy_model=args.polysemy_model,
             polysemy_base_url=str(args.polysemy_base_url).rstrip("/"),
+            polysemy_timeout_s=args.polysemy_timeout_s,
             polysemy_max_attempts=args.polysemy_max_attempts,
             polysemy_retry_backoff_s=args.polysemy_retry_backoff,
             lexicon_path=lexicon,
@@ -1459,6 +1496,7 @@ def main() -> None:
         geographic_model=args.geographic_model,
         polysemy_model=args.polysemy_model,
         polysemy_base_url=str(args.polysemy_base_url).rstrip("/"),
+        polysemy_timeout_s=args.polysemy_timeout_s,
         polysemy_max_attempts=args.polysemy_max_attempts,
         polysemy_retry_backoff_s=args.polysemy_retry_backoff,
         lexicon_path=lexicon,

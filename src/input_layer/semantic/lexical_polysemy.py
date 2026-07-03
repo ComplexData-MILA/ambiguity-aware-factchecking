@@ -25,6 +25,7 @@ logger = logging.getLogger(__name__)
 OLLAMA_BASE_URL = "http://localhost:11434"
 OLLAMA_MODEL = "llama3.1:8b"
 OLLAMA_TIMEOUT_S = 120.0
+OLLAMA_NUM_PREDICT = 512
 
 
 def words_in_text(text: str) -> list[str]:
@@ -131,6 +132,83 @@ def _extract_first_json_value(text: str) -> str | None:
     return None
 
 
+def _extract_balanced_json_value(text: str, start: int) -> tuple[str | None, int]:
+    if start < 0 or start >= len(text) or text[start] not in "{[":
+        return None, start
+
+    stack: list[str] = []
+    in_string = False
+    escape = False
+    for idx in range(start, len(text)):
+        ch = text[idx]
+        if in_string:
+            if escape:
+                escape = False
+            elif ch == "\\":
+                escape = True
+            elif ch == '"':
+                in_string = False
+            continue
+
+        if ch == '"':
+            in_string = True
+            continue
+        if ch == "{":
+            stack.append("}")
+            continue
+        if ch == "[":
+            stack.append("]")
+            continue
+        if ch in "}]":
+            if not stack or ch != stack[-1]:
+                return None, idx
+            stack.pop()
+            if not stack:
+                return text[start : idx + 1], idx + 1
+    return None, len(text)
+
+
+def _recover_ambiguous_prefix_items(text: str) -> dict[str, Any] | None:
+    match = re.search(r'^\s*\{\s*"ambiguous"\s*:\s*\[', text)
+    if match is None:
+        return None
+
+    items: list[dict[str, Any]] = []
+    idx = match.end()
+    n = len(text)
+    while idx < n:
+        while idx < n and text[idx].isspace():
+            idx += 1
+        if idx >= n:
+            break
+        if text[idx] == "]":
+            return {"ambiguous": items}
+        if text[idx] == ",":
+            idx += 1
+            continue
+        if text[idx] != "{":
+            break
+
+        candidate, next_idx = _extract_balanced_json_value(text, idx)
+        if candidate is None:
+            break
+        try:
+            parsed_item = json.loads(candidate)
+        except json.JSONDecodeError:
+            break
+        if not isinstance(parsed_item, dict):
+            break
+
+        items.append(parsed_item)
+        idx = next_idx
+        while idx < n and text[idx].isspace():
+            idx += 1
+        if idx < n and text[idx] == ",":
+            idx += 1
+
+    return {"ambiguous": items} if items else None
+
+
 def _remove_trailing_commas(text: str) -> str:
     return re.sub(r",\s*([}\]])", r"\1", text)
 
@@ -163,23 +241,32 @@ def _parse_json_content(content: str) -> tuple[dict[str, Any] | None, dict[str, 
             last_error = f"{label}: parsed {type(parsed).__name__}, expected object"
 
         repaired = _remove_trailing_commas(candidate)
-        if repaired == candidate:
-            continue
-        try:
-            parsed = json.loads(repaired)
-        except json.JSONDecodeError as e:
-            last_error = f"{label}+trailing_commas: {e}"
-        else:
-            if isinstance(parsed, dict):
-                return parsed, {
-                    "json_repair_applied": True,
-                    "json_repair_kind": f"{label}+trailing_commas",
-                    "content_preview": _text_preview(repaired),
-                    "failure_stage": None,
-                    "failure_error": None,
-                }
-            last_stage = "content_not_object"
-            last_error = f"{label}+trailing_commas: parsed {type(parsed).__name__}, expected object"
+        if repaired != candidate:
+            try:
+                parsed = json.loads(repaired)
+            except json.JSONDecodeError as e:
+                last_error = f"{label}+trailing_commas: {e}"
+            else:
+                if isinstance(parsed, dict):
+                    return parsed, {
+                        "json_repair_applied": True,
+                        "json_repair_kind": f"{label}+trailing_commas",
+                        "content_preview": _text_preview(repaired),
+                        "failure_stage": None,
+                        "failure_error": None,
+                    }
+                last_stage = "content_not_object"
+                last_error = f"{label}+trailing_commas: parsed {type(parsed).__name__}, expected object"
+
+        recovered_prefix = _recover_ambiguous_prefix_items(candidate)
+        if recovered_prefix is not None:
+            return recovered_prefix, {
+                "json_repair_applied": True,
+                "json_repair_kind": f"{label}+ambiguous_prefix_items",
+                "content_preview": _text_preview(candidate),
+                "failure_stage": None,
+                "failure_error": None,
+            }
 
     return None, {
         "json_repair_applied": False,
@@ -202,6 +289,7 @@ Output rules:
 - Lemmas must be lowercase. Use the dictionary lemma (singular for nouns where appropriate).
 - Do NOT list vague hedges alone (e.g. "very", "roughly") unless they are genuinely lexically polysemous in context.
 - Do NOT list words with only one plausible reading in this sentence.
+- Do NOT add notes, caveats, spelling corrections, or commentary. If a term looks malformed or misspelled, omit it.
 - If nothing qualifies, return exactly: {"ambiguous": []}
 """
 
@@ -298,6 +386,8 @@ def ollama_chat_polysemy(
             "format": _POLYSEMY_JSON_SCHEMA,
             "options": {
                 "temperature": 0,
+                # Keep generations bounded; the expected output is a tiny JSON object.
+                "num_predict": OLLAMA_NUM_PREDICT,
             },
         }
     ).encode("utf-8")
@@ -697,6 +787,7 @@ def analyze_lexical_polysemy(
 __all__ = [
     "OLLAMA_BASE_URL",
     "OLLAMA_MODEL",
+    "OLLAMA_NUM_PREDICT",
     "OLLAMA_TIMEOUT_S",
     "analyze_lexical_polysemy",
     "count_words_in_claim",
