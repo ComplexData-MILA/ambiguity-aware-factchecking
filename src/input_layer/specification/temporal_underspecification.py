@@ -284,7 +284,7 @@ def _ollama_chat_http(prompt_text: str, cfg: TemporalConfig) -> str | None:
     try:
         with urllib.request.urlopen(req, timeout=cfg.ollama_timeout_s) as resp:
             raw = resp.read().decode("utf-8", errors="replace")
-    except urllib.error.URLError as e:
+    except (urllib.error.URLError, OSError, TimeoutError) as e:
         logger.warning("Ollama temporal HTTP judge failed: %s", e)
         return None
     try:
