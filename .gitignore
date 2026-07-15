@@ -19,3 +19,16 @@ __pycache__/
 *.lot
 *.lof
 %OUTDIR%/
+
+data/experiments/fever_full/veracity_run_4000/
+*.sqlite
+.DS_Store
+
+# Secrets / local env (contains API + Auth0 credentials)
+.env
+/env
+.env.*
+
+# FEVER-4000 run intermediates (kept on disk, not pushed)
+data/experiments/fever_full/_ambiguity_shards/
+data/experiments/fever_full/_ambiguity_logs/

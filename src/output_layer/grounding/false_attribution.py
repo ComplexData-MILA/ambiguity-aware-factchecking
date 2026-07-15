@@ -34,6 +34,34 @@ OLLAMA_TIMEOUT_S = 120.0
 DEFAULT_EPSILON = 1e-9
 
 
+class CitationExtractionError(ValueError):
+    """Raised when citation extraction output cannot be parsed into usable JSON."""
+
+
+# JSON-schema for grammar-constrained citation extraction. Guarantees the model
+# emits syntactically valid JSON *and* the right shape (citations = array of
+# {evidence_id, sentences}). Loose format:"json" was insufficient — on large
+# evidence prompts llama3.1 still emitted broken JSON (unescaped quotes, missing
+# commas) or bare strings inside the citations array.
+_CITATION_SCHEMA: dict[str, Any] = {
+    "type": "object",
+    "properties": {
+        "citations": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "evidence_id": {"type": "string"},
+                    "sentences": {"type": "array", "items": {"type": "string"}},
+                },
+                "required": ["evidence_id", "sentences"],
+            },
+        }
+    },
+    "required": ["citations"],
+}
+
+
 def _ollama_base_url(base_url: str | None) -> str:
     return (base_url or os.environ.get("OLLAMA_BASE_URL") or OLLAMA_BASE_URL).rstrip("/")
 
@@ -46,6 +74,7 @@ def _ollama_chat(
     user: str,
     timeout_s: float,
     temperature: float = 0.0,
+    response_format: str | dict[str, Any] | None = None,
 ) -> str:
     url = f"{base_url}/api/chat"
     payload: dict[str, Any] = {
@@ -57,6 +86,11 @@ def _ollama_chat(
         ],
         "options": {"temperature": temperature},
     }
+    # Grammar-constrained decoding: guarantees syntactically valid JSON output.
+    # llama3.1 otherwise emits unescaped double-quotes inside string values
+    # (evidence snippets contain quotes), which breaks json.loads.
+    if response_format is not None:
+        payload["format"] = response_format
     req = urllib.request.Request(
         url,
         data=json.dumps(payload).encode("utf-8"),
@@ -78,17 +112,89 @@ def _ollama_chat(
 def _parse_support_any_json(content: str) -> bool:
     content = content.strip()
     try:
-        inner = json.loads(content)
+        inner = _parse_json_object(content)
         if "supports_any" in inner:
             return bool(inner["supports_any"])
         if "phantom" in inner:
             return not bool(inner["phantom"])
-    except json.JSONDecodeError:
+    except ValueError:
         pass
     m = re.search(r"\b(true|false)\b", content.lower())
     if m:
         return m.group(1) == "true"
     raise ValueError(f"Ollama did not return usable supports_any / phantom JSON. Got: {content!r}")
+
+
+def _extract_balanced_json_object(text: str) -> str | None:
+    start = text.find("{")
+    if start == -1:
+        return None
+
+    depth = 0
+    in_string = False
+    escape = False
+    for index in range(start, len(text)):
+        char = text[index]
+        if in_string:
+            if escape:
+                escape = False
+            elif char == "\\":
+                escape = True
+            elif char == '"':
+                in_string = False
+            continue
+        if char == '"':
+            in_string = True
+        elif char == "{":
+            depth += 1
+        elif char == "}":
+            depth -= 1
+            if depth == 0:
+                return text[start : index + 1]
+    return None
+
+
+def _json_candidates(content: str) -> list[str]:
+    stripped = content.strip()
+    candidates: list[str] = []
+    if stripped:
+        candidates.append(stripped)
+
+    for match in re.finditer(r"```(?:json)?\s*(.*?)```", stripped, flags=re.IGNORECASE | re.DOTALL):
+        block = match.group(1).strip()
+        if block:
+            candidates.append(block)
+
+    balanced = _extract_balanced_json_object(stripped)
+    if balanced:
+        candidates.append(balanced.strip())
+
+    # Preserve order while dropping duplicates.
+    deduped: list[str] = []
+    seen: set[str] = set()
+    for candidate in candidates:
+        if candidate not in seen:
+            seen.add(candidate)
+            deduped.append(candidate)
+    return deduped
+
+
+def _parse_json_object(content: str) -> dict[str, Any]:
+    last_error: Exception | None = None
+    for candidate in _json_candidates(content):
+        try:
+            payload = json.loads(candidate)
+        except json.JSONDecodeError as exc:
+            last_error = exc
+            continue
+        if isinstance(payload, dict):
+            return payload
+        last_error = TypeError(f"Expected JSON object but received {type(payload).__name__}")
+
+    preview = re.sub(r"\s+", " ", content).strip()[:280]
+    if last_error is not None:
+        raise ValueError(f"Could not parse JSON object from Ollama output: {preview!r}") from last_error
+    raise ValueError(f"Ollama returned empty or non-JSON content: {preview!r}")
 
 
 def judge_citation_support_with_ollama(
@@ -165,12 +271,15 @@ def extract_citations_with_ollama(
         system=system,
         user=user,
         timeout_s=timeout_s,
+        response_format=_CITATION_SCHEMA,
     )
     try:
-        inner = json.loads(content.strip())
+        inner = _parse_json_object(content)
         raw_list = inner.get("citations", [])
         out: list[dict[str, Any]] = []
         for row in raw_list:
+            if not isinstance(row, dict):
+                continue
             eid = str(row.get("evidence_id", "")).strip()
             sents = row.get("sentences", [])
             if not eid or not isinstance(sents, list):
@@ -179,7 +288,7 @@ def extract_citations_with_ollama(
             if str_sents:
                 out.append({"evidence_id": eid, "sentences": str_sents})
         return out, content, True
-    except (json.JSONDecodeError, TypeError, ValueError) as e:
+    except (TypeError, ValueError) as e:
         logger.warning("Citation extraction JSON parse failed: %s", e)
         return [], content, False
 
@@ -227,6 +336,8 @@ def audit_phantom_citations_with_ollama(
             ollama_model=ollama_model,
             timeout_s=timeout_s,
         )
+        if not extraction_ok:
+            raise CitationExtractionError("Citation extraction returned non-JSON or unusable content")
         if sleep_s:
             time.sleep(sleep_s)
     else:

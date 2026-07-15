@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-07-15T13:43:24.513643+00:00",
+  "expected_count": 4000,
+  "stages": {
+    "raw_claims": {
+      "path": null,
+      "exists": true,
+      "expected_count": 4000,
+      "row_count": 4000,
+      "status": "complete",
+      "issues": [],
+      "details": {
+        "duplicate_claims": 0,
+        "duplicate_ids": 0,
+        "first_id": "fever_amb15k_0001",
+        "last_id": "fever_amb15k_4000"
+      }
+    },
+    "claim_ambiguity": {
+      "path": "data/experiments/fever_full/fever_claims_slice_4000_claim_ambiguity.csv",
+      "exists": true,
+      "expected_count": 4000,
+      "row_count": 4000,
+      "status": "complete",
+      "issues": [],
+      "details": {}
+    },
+    "veracity_sqlite": {
+      "path": "data/experiments/fever_full/veracity_run_4000/veracity_results.sqlite",
+      "exists": true,
+      "expected_count": 4000,
+      "row_count": 4000,
+      "status": "complete",
+      "issues": [],
+      "details": {
+        "claims_total": 4000,
+        "claims_completed": 4000,
+        "claims_failed": 0,
+        "claims_pending": 0,
+        "analyses_total": 4000,
+        "searches_total": 9477,
+        "sources_total": 46842,
+        "latest_completed": "2026-07-10T18:32:53+00:00"
+      }
+    },
+    "scores_evidence": {
+      "path": "data/experiments/fever_full/fever_claims_slice_4000_scores_evidence.csv",
+      "exists": true,
+      "expected_count": 4000,
+      "row_count": 4000,
+      "status": "complete",
+      "issues": [],
+      "details": {}
+    },
+    "evidence_ambiguity": {
+      "path": "data/experiments/fever_full/fever_claims_slice_4000_evidence_ambiguity.csv",
+      "exists": true,
+      "expected_count": 4000,
+      "row_count": 4000,
+      "status": "complete",
+      "issues": [],
+      "details": {
+        "undefined_evidence_contradiction": 622
+      }
+    },
+    "grounding_ambiguity": {
+      "path": "data/experiments/fever_full/fever_claims_slice_4000_grounding_ambiguity.csv",
+      "exists": true,
+      "expected_count": 4000,
+      "row_count": 4000,
+      "status": "complete",
+      "issues": [],
+      "details": {
+        "unknown_grounding_rows": 0,
+        "grounding_error_rows": 0
+      }
+    },
+    "reasoning_ambiguity": {
+      "path": "data/experiments/fever_full/fever_claims_slice_4000_reasoning_ambiguity.csv",
+      "exists": true,
+      "expected_count": 4000,
+      "row_count": 4000,
+      "status": "complete",
+      "issues": [],
+      "details": {}
+    }
+  },
+  "integrity_ok": true,
+  "all_complete": true,
+  "pending_stages": [],
+  "hard_failures": []
+}

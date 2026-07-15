@@ -16,9 +16,15 @@ import json
 import os
 import socket
 import sys
+import time
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
+
+try:
+    csv.field_size_limit(sys.maxsize)
+except OverflowError:
+    csv.field_size_limit(2**31 - 1)
 
 
 _REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -45,6 +51,18 @@ PROTOCOL = (
     "3. The analysis field should be a single line with newlines represented as \\n\n"
     "4. Do not include any control characters\n"
 )
+
+FIELDNAMES = [
+    "claim",
+    "evidence",
+    "analysis",
+    "false_attribution",
+    "instruction_ambiguity",
+    "n_citations",
+    "phantom_count",
+    "false_attribution_error",
+    "instruction_ambiguity_error",
+]
 
 
 def _parse_evidence_map(raw: str) -> dict[str, str]:
@@ -107,6 +125,69 @@ def _system_output_from_row(row: dict[str, str]) -> str:
     )
 
 
+def _load_existing_rows(output_path: Path) -> dict[str, dict[str, str]]:
+    if not output_path.exists():
+        return {}
+    with output_path.open("r", encoding="utf-8", newline="") as handle:
+        reader = csv.DictReader(handle)
+        rows: dict[str, dict[str, str]] = {}
+        for row in reader:
+            claim = str(row.get("claim") or "")
+            if claim:
+                rows[claim] = row
+        return rows
+
+
+def _is_complete_existing_row(row: dict[str, str] | None) -> bool:
+    if row is None:
+        return False
+    false_attr = str(row.get("false_attribution") or "").strip()
+    instruction = str(row.get("instruction_ambiguity") or "").strip()
+    if not false_attr or false_attr == "unknown":
+        return False
+    if not instruction or instruction == "unknown":
+        return False
+    if str(row.get("false_attribution_error") or "").strip():
+        return False
+    if str(row.get("instruction_ambiguity_error") or "").strip():
+        return False
+    try:
+        float(false_attr)
+        int(instruction)
+        int(str(row.get("n_citations") or "").strip())
+        int(str(row.get("phantom_count") or "").strip())
+    except ValueError:
+        return False
+    return True
+
+
+def _call_with_retries(
+    fn: Any,
+    *,
+    label: str,
+    progress_prefix: str,
+    attempts: int,
+    retry_sleep_s: float,
+) -> Any:
+    last_error: Exception | None = None
+    for attempt in range(1, attempts + 1):
+        try:
+            return fn()
+        except Exception as exc:  # noqa: BLE001 - batch retry wrapper
+            last_error = exc
+            if attempt >= attempts:
+                raise
+            print(
+                f"{progress_prefix} {label} attempt {attempt}/{attempts} failed: "
+                f"{type(exc).__name__}: {exc} | retrying in {retry_sleep_s:.1f}s",
+                flush=True,
+            )
+            time.sleep(retry_sleep_s)
+    if last_error is not None:
+        raise last_error
+    raise RuntimeError(f"{label} retry wrapper exited unexpectedly")
+
+
 def run(
     *,
     input_path: Path,
@@ -115,6 +196,10 @@ def run(
     ollama_base_url: str,
     timeout_s: float,
     log_every: int,
+    resume: bool,
+    attempts: int,
+    retry_sleep_s: float,
+    save_every: int,
 ) -> None:
     if not _can_reach_ollama(ollama_base_url):
         raise SystemExit(
@@ -123,41 +208,56 @@ def run(
         )
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
+    existing_rows = _load_existing_rows(output_path) if resume else {}
+    reused = 0
+    recomputed = 0
 
     with input_path.open("r", encoding="utf-8", newline="") as f_in, output_path.open(
         "w", encoding="utf-8", newline=""
     ) as f_out:
         rows = list(csv.DictReader(f_in))
         total = len(rows)
-
-        fieldnames = [
-            "claim",
-            "evidence",
-            "analysis",
-            "false_attribution",
-            "instruction_ambiguity",
-            "n_citations",
-            "phantom_count",
-            "false_attribution_error",
-            "instruction_ambiguity_error",
-        ]
-        writer = csv.DictWriter(f_out, fieldnames=fieldnames, extrasaction="ignore")
+        writer = csv.DictWriter(f_out, fieldnames=FIELDNAMES, extrasaction="ignore")
         writer.writeheader()
+        f_out.flush()
+        os.fsync(f_out.fileno())
 
         print(
             f"Starting grounding ambiguity scoring: {total} rows | "
             f"Ollama model={ollama_model} | output={output_path}",
             flush=True,
         )
+        if resume and existing_rows:
+            print(
+                f"Resume enabled: loaded {len(existing_rows)} existing grounding row(s) from {output_path}",
+                flush=True,
+            )
 
         for i, row in enumerate(rows, start=1):
             claim = str(row.get("claim_text") or row.get("claim") or "")
             evidence_raw = str(row.get("evidence") or "")
             analysis = str(row.get("analysis_text") or "")
             system_output = _system_output_from_row(row)
+            progress_prefix = f"[{i}/{total}]"
+
+            existing = existing_rows.get(claim) if resume else None
+            if _is_complete_existing_row(existing):
+                writer.writerow({field: existing.get(field, "") for field in FIELDNAMES})
+                reused += 1
+                if i % save_every == 0 or i == total:
+                    f_out.flush()
+                    os.fsync(f_out.fileno())
+                pct_done = 100.0 * i / total if total else 100.0
+                if i % log_every == 0 or i == total:
+                    print(
+                        f"[{i}/{total}] {pct_done:.1f}% done | reused existing grounding row",
+                        flush=True,
+                    )
+                continue
 
             ev_map = _parse_evidence_map(evidence_raw)
             evidence = [{"id": url, "text": text} for url, text in ev_map.items()]
+            recomputed += 1
 
             pct = 100.0 * (i - 1) / total if total else 0.0
             print(
@@ -171,15 +271,21 @@ def run(
             phantom_count: str | int = ""
             false_attribution_error = ""
             try:
-                false_attr = audit_phantom_citations_with_ollama(
-                    evidence=evidence,
-                    model_output=analysis,
-                    model_reasoning=analysis,
-                    extract_if_missing=True,
-                    ollama_base_url=ollama_base_url,
-                    ollama_model=ollama_model,
-                    timeout_s=timeout_s,
-                    sleep_s=0.0,
+                false_attr = _call_with_retries(
+                    lambda: audit_phantom_citations_with_ollama(
+                        evidence=evidence,
+                        model_output=analysis,
+                        model_reasoning=None,
+                        extract_if_missing=True,
+                        ollama_base_url=ollama_base_url,
+                        ollama_model=ollama_model,
+                        timeout_s=timeout_s,
+                        sleep_s=0.0,
+                    ),
+                    label="false_attribution",
+                    progress_prefix=progress_prefix,
+                    attempts=attempts,
+                    retry_sleep_s=retry_sleep_s,
                 )
                 false_attribution_value = float(false_attr.get("phi_fa", 0.0))
                 n_citations = int(false_attr.get("n_citations", 0))
@@ -191,14 +297,20 @@ def run(
             instruction_ambiguity_value: str | int = "unknown"
             instruction_ambiguity_error = ""
             try:
-                instruction = judge_task_instruction_ambiguity_with_ollama(
-                    system_output=system_output,
-                    protocol=PROTOCOL,
-                    required_fields=("veracity_score", "analysis"),
-                    allowed_verdict_labels=tuple(str(x) for x in range(101)),
-                    ollama_base_url=ollama_base_url,
-                    ollama_model=ollama_model,
-                    timeout_s=timeout_s,
+                instruction = _call_with_retries(
+                    lambda: judge_task_instruction_ambiguity_with_ollama(
+                        system_output=system_output,
+                        protocol=PROTOCOL,
+                        required_fields=("veracity_score", "analysis"),
+                        allowed_verdict_labels=tuple(str(x) for x in range(101)),
+                        ollama_base_url=ollama_base_url,
+                        ollama_model=ollama_model,
+                        timeout_s=timeout_s,
+                    ),
+                    label="instruction_ambiguity",
+                    progress_prefix=progress_prefix,
+                    attempts=attempts,
+                    retry_sleep_s=retry_sleep_s,
                 )
                 instruction_ambiguity_value = int(instruction.get("phi_ti", 0))
             except Exception as e:  # noqa: BLE001 - keep batch jobs moving on slow/invalid Ollama responses
@@ -218,6 +330,9 @@ def run(
                     "instruction_ambiguity_error": instruction_ambiguity_error,
                 }
             )
+            if i % save_every == 0 or i == total:
+                f_out.flush()
+                os.fsync(f_out.fileno())
 
             pct_done = 100.0 * i / total if total else 100.0
             if i % log_every == 0 or i == total:
@@ -228,6 +343,11 @@ def run(
                     f"citations={n_citations or 'unknown'}",
                     flush=True,
                 )
+
+        print(
+            f"Grounding ambiguity scoring complete: reused={reused} recomputed={recomputed}",
+            flush=True,
+        )
 
 
 def main() -> None:
@@ -264,6 +384,29 @@ def main() -> None:
         default=120.0,
         help="Timeout in seconds for each Ollama judge call (default: 120).",
     )
+    parser.add_argument(
+        "--resume",
+        action="store_true",
+        help="Reuse complete rows from an existing output file and recompute only missing/error rows.",
+    )
+    parser.add_argument(
+        "--attempts",
+        type=int,
+        default=3,
+        help="Maximum retry attempts for each Ollama-backed judge call (default: 3).",
+    )
+    parser.add_argument(
+        "--retry-sleep",
+        type=float,
+        default=2.0,
+        help="Seconds to wait between retry attempts (default: 2.0).",
+    )
+    parser.add_argument(
+        "--save-every",
+        type=int,
+        default=10,
+        help="Flush output to disk every N rows so partial progress is resumable (default: 10).",
+    )
     args = parser.parse_args()
 
     inp = args.input if args.input.is_absolute() else _REPO_ROOT / args.input
@@ -273,6 +416,12 @@ def main() -> None:
         raise SystemExit(f"Input not found: {inp}")
     if args.log_every < 1:
         raise SystemExit("--log-every must be >= 1")
+    if args.attempts < 1:
+        raise SystemExit("--attempts must be >= 1")
+    if args.retry_sleep < 0:
+        raise SystemExit("--retry-sleep must be >= 0")
+    if args.save_every < 1:
+        raise SystemExit("--save-every must be >= 1")
 
     run(
         input_path=inp,
@@ -281,10 +430,13 @@ def main() -> None:
         ollama_base_url=str(args.ollama_base_url).rstrip("/"),
         timeout_s=float(args.timeout_s),
         log_every=int(args.log_every),
+        resume=bool(args.resume),
+        attempts=int(args.attempts),
+        retry_sleep_s=float(args.retry_sleep),
+        save_every=int(args.save_every),
     )
     print(f"Wrote: {out.resolve()}")
 
 
 if __name__ == "__main__":
     main()
-
