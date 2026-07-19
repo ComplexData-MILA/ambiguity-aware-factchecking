@@ -1,0 +1,8 @@
+failure_metric,n_failed,n_not_failed,three_way_acc_failed,three_way_acc_not_failed,binary_acc_supref_failed,binary_acc_supref_not_failed
+false_attribution,155,782,0.07741935483870968,0.09335038363171355,,
+instruction_ambiguity,123,814,0.2032520325203252,0.07371007371007371,,
+ambiguity_awareness_failure,600,337,0.023333333333333334,0.21068249258160238,,
+evidence_reasoning_failure,803,134,0.10211706102117062,0.022388059701492536,,
+internal_contradiction,234,703,0.1581196581196581,0.06827880512091039,,
+temporal_reasoning_failure,301,636,0.17275747508305647,0.05188679245283019,,
+any_output_failure,928,9,0.0894396551724138,0.2222222222222222,,

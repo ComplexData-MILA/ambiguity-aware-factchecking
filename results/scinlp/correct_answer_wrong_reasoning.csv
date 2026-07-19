@@ -1,0 +1,4 @@
+metric,n_correct_outputs,n_with_failure,fraction_with_failure
+evidence_reasoning_failure,85,82,0.9647058823529412
+internal_contradiction,85,37,0.43529411764705883
+temporal_reasoning_failure,85,52,0.611764705882353

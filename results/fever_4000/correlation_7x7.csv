@@ -1,0 +1,8 @@
+,polysemy,vagueness,temporal_underspecification,geo_underspecification,evidence_contradiction,evidence_gaps_num,evidence_timeliness_num
+polysemy,1.0,-0.064,-0.023,-0.066,-0.022,-0.005,-0.01
+vagueness,-0.064,1.0,0.064,-0.011,0.067,-0.011,-0.006
+temporal_underspecification,-0.023,0.064,1.0,0.141,-0.022,0.015,-0.028
+geo_underspecification,-0.066,-0.011,0.141,1.0,-0.042,-0.01,-0.026
+evidence_contradiction,-0.022,0.067,-0.022,-0.042,1.0,-0.01,-0.041
+evidence_gaps_num,-0.005,-0.011,0.015,-0.01,-0.01,1.0,
+evidence_timeliness_num,-0.01,-0.006,-0.028,-0.026,-0.041,,1.0

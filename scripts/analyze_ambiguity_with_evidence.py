@@ -35,6 +35,7 @@ Outputs (results/):
 
 from __future__ import annotations
 
+import argparse
 import math
 from pathlib import Path
 
@@ -43,8 +44,37 @@ import pandas as pd
 
 REPO = Path(__file__).resolve().parents[1]
 EXP_DIR = REPO / "data" / "experiments"
+
+# Per-dataset input files (relative to EXP_DIR) and output subdir under results/.
+# The four ambiguity CSVs share a "claim" merge key across datasets; only the
+# file naming/location differs. Add a new dataset by adding an entry here.
+DATASETS: dict[str, dict[str, object]] = {
+    "covidfact": {
+        "out": "covidfact",
+        "files": {d: f"covidfact/covidfact_claims_full_{d}_ambiguity.csv"
+                  for d in ("claim", "evidence", "grounding", "reasoning")},
+    },
+    "fever_slice_300": {
+        "out": "fever_slice_300",
+        "files": {d: f"fever_slice_300/fever_claims_slice_300_{d}_ambiguity.csv"
+                  for d in ("claim", "evidence", "grounding", "reasoning")},
+    },
+    "fever_4000": {
+        "out": "fever_4000",
+        "files": {d: f"fever_4000/fever_claims_slice_4000_{d}_ambiguity.csv"
+                  for d in ("claim", "evidence", "grounding", "reasoning")},
+    },
+    # SciNLP: the combined (deduped, all-splits) 937-claim relation set.
+    "scinlp": {
+        "out": "scinlp",
+        "files": {d: f"scinlp/combined/scinlp_{d}_ambiguity_all.csv"
+                  for d in ("claim", "evidence", "grounding", "reasoning")},
+    },
+}
+
+# Output dir; set per-dataset in main(). Defaults to results/ root for
+# backward compatibility with direct/legacy invocations.
 OUT_DIR = REPO / "results"
-OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 CLAIM_DIMS = ["polysemy", "vagueness", "temporal_underspecification", "geo_underspecification"]
 
@@ -67,14 +97,24 @@ PRED_HIGH_CUT = 0.7
 
 # ---------- I/O ---------- #
 
-def load_inputs() -> dict[str, pd.DataFrame]:
-    covidfact_dir = EXP_DIR / "covidfact"
-    return {
-        "claim": pd.read_csv(covidfact_dir / "covidfact_claims_full_claim_ambiguity.csv"),
-        "evidence": pd.read_csv(covidfact_dir / "covidfact_claims_full_evidence_ambiguity.csv"),
-        "grounding": pd.read_csv(covidfact_dir / "covidfact_claims_full_grounding_ambiguity.csv"),
-        "reasoning": pd.read_csv(covidfact_dir / "covidfact_claims_full_reasoning_ambiguity.csv"),
-    }
+def _read_dedup(path: Path) -> pd.DataFrame:
+    """Read a CSV, dropping duplicate columns (SciNLP combined files carry a
+    prepended dataset/split alongside the original per-split dataset/split)."""
+    df = pd.read_csv(path)
+    return df.loc[:, ~df.columns.duplicated()]
+
+
+def load_inputs(dataset: str = "covidfact") -> dict[str, pd.DataFrame]:
+    if dataset not in DATASETS:
+        raise SystemExit(f"Unknown dataset {dataset!r}. Choices: {', '.join(DATASETS)}")
+    files = DATASETS[dataset]["files"]  # type: ignore[index]
+    out: dict[str, pd.DataFrame] = {}
+    for stage, rel in files.items():  # type: ignore[union-attr]
+        path = EXP_DIR / rel
+        if not path.exists():
+            raise SystemExit(f"Missing input for {dataset}/{stage}: {path}")
+        out[stage] = _read_dedup(path)
+    return out
 
 
 def normalize_label(label: object) -> str:
@@ -643,7 +683,20 @@ def write_report(
 # ---------- Main ---------- #
 
 def main() -> None:
-    data = load_inputs()
+    global OUT_DIR
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--dataset",
+        default="covidfact",
+        choices=sorted(DATASETS),
+        help="Which dataset's ambiguity outputs to analyze (writes to results/<dataset>/).",
+    )
+    args = parser.parse_args()
+
+    OUT_DIR = REPO / "results" / str(DATASETS[args.dataset]["out"])
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+
+    data = load_inputs(args.dataset)
     ev = numeric_evidence(data["evidence"])
     intrinsic = aggregate_intrinsic(data["claim"], ev)
     df = merge_outputs(intrinsic, data["grounding"], data["reasoning"])
