@@ -1,0 +1,93 @@
+{
+  "generated_at": "2026-07-17T00:18:28.591076+00:00",
+  "expected_count": 690,
+  "stages": {
+    "raw_claims": {
+      "path": null,
+      "exists": true,
+      "expected_count": 690,
+      "row_count": 690,
+      "status": "complete",
+      "issues": [],
+      "details": {
+        "duplicate_claims": 4,
+        "duplicate_ids": 0,
+        "first_id": "scinlp_train_000001",
+        "last_id": "scinlp_train_000690",
+        "duplicate_claims_warning": "4 duplicate raw claim text entries (allowed; ids are unique)"
+      }
+    },
+    "claim_ambiguity": {
+      "path": "data/experiments/scinlp/claim_ambiguity_train.csv",
+      "exists": true,
+      "expected_count": 690,
+      "row_count": 690,
+      "status": "complete",
+      "issues": [],
+      "details": {}
+    },
+    "veracity_sqlite": {
+      "path": "data/experiments/scinlp/veracity_train/veracity_results.sqlite",
+      "exists": true,
+      "expected_count": 690,
+      "row_count": 690,
+      "status": "complete",
+      "issues": [],
+      "details": {
+        "claims_total": 690,
+        "claims_completed": 690,
+        "claims_failed": 0,
+        "claims_pending": 0,
+        "analyses_total": 690,
+        "searches_total": 2079,
+        "sources_total": 10318,
+        "latest_completed": "2026-07-15T18:58:34+00:00"
+      }
+    },
+    "scores_evidence": {
+      "path": "data/experiments/scinlp/scinlp_train_scores_evidence.csv",
+      "exists": true,
+      "expected_count": 690,
+      "row_count": 690,
+      "status": "complete",
+      "issues": [],
+      "details": {}
+    },
+    "evidence_ambiguity": {
+      "path": "data/experiments/scinlp/scinlp_train_evidence_ambiguity.csv",
+      "exists": true,
+      "expected_count": 690,
+      "row_count": 690,
+      "status": "complete",
+      "issues": [],
+      "details": {
+        "undefined_evidence_contradiction": 130
+      }
+    },
+    "grounding_ambiguity": {
+      "path": "data/experiments/scinlp/scinlp_train_grounding_ambiguity.csv",
+      "exists": true,
+      "expected_count": 690,
+      "row_count": 690,
+      "status": "complete",
+      "issues": [],
+      "details": {
+        "unknown_grounding_rows": 0,
+        "grounding_error_rows": 0
+      }
+    },
+    "reasoning_ambiguity": {
+      "path": "data/experiments/scinlp/scinlp_train_reasoning_ambiguity.csv",
+      "exists": true,
+      "expected_count": 690,
+      "row_count": 690,
+      "status": "complete",
+      "issues": [],
+      "details": {}
+    }
+  },
+  "integrity_ok": true,
+  "all_complete": true,
+  "pending_stages": [],
+  "hard_failures": []
+}

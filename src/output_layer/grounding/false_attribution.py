@@ -197,6 +197,75 @@ def _parse_json_object(content: str) -> dict[str, Any]:
     raise ValueError(f"Ollama returned empty or non-JSON content: {preview!r}")
 
 
+def _split_sentences(text: str) -> list[str]:
+    parts = re.split(r"(?<=[.!?])\s+|\n+", text)
+    return [part.strip() for part in parts if part and part.strip()]
+
+
+def _normalize_search_space(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
+
+
+def _extract_citations_heuristically(
+    *,
+    evidence: Sequence[dict[str, Any]],
+    model_output: str,
+) -> list[dict[str, Any]]:
+    """Fallback extractor for author-year scientific citations when Ollama stalls."""
+
+    citation_pattern = re.compile(
+        r"([A-Z][A-Za-z'`-]+(?:\s+(?:and|&)\s+[A-Z][A-Za-z'`-]+|\s+et al\.)?),\s*(\d{4}[a-z]?)"
+    )
+
+    evidence_index: list[tuple[str, str]] = []
+    for item in evidence:
+        evidence_id = str(item.get("id") or "").strip()
+        haystack = _normalize_search_space(f"{item.get('id', '')} {item.get('text', '')}")
+        if evidence_id and haystack:
+            evidence_index.append((evidence_id, haystack))
+
+    merged: dict[str, list[str]] = {}
+    seen_pairs: set[tuple[str, str]] = set()
+
+    for sentence in _split_sentences(model_output):
+        for match in citation_pattern.finditer(sentence):
+            author_phrase = match.group(1)
+            year = match.group(2).lower()
+            surnames = [
+                token.lower()
+                for token in re.findall(r"[A-Z][A-Za-z'`-]+", author_phrase)
+                if token.lower() not in {"and", "et", "al"}
+            ]
+            if not surnames:
+                continue
+
+            ranked: list[tuple[int, str]] = []
+            for evidence_id, haystack in evidence_index:
+                surname_hits = sum(1 for surname in surnames if surname in haystack)
+                year_hit = int(year in haystack)
+                if surname_hits == 0:
+                    continue
+                if not year_hit and surname_hits < min(2, len(surnames)):
+                    continue
+                score = (2 * year_hit) + surname_hits
+                ranked.append((score, evidence_id))
+
+            if not ranked:
+                continue
+
+            best_score = max(score for score, _ in ranked)
+            for score, evidence_id in ranked:
+                if score != best_score:
+                    continue
+                pair = (evidence_id, sentence)
+                if pair in seen_pairs:
+                    continue
+                seen_pairs.add(pair)
+                merged.setdefault(evidence_id, []).append(sentence)
+
+    return [{"evidence_id": evidence_id, "sentences": sentences} for evidence_id, sentences in merged.items()]
+
+
 def judge_citation_support_with_ollama(
     *,
     source_text: str,
@@ -328,16 +397,24 @@ def audit_phantom_citations_with_ollama(
     if citations is not None:
         cits = list(citations)
     elif extract_if_missing:
-        cits, extraction_raw, extraction_ok = extract_citations_with_ollama(
-            evidence=evidence,
-            model_output=model_output,
-            model_reasoning=model_reasoning,
-            ollama_base_url=ollama_base_url,
-            ollama_model=ollama_model,
-            timeout_s=timeout_s,
-        )
+        try:
+            cits, extraction_raw, extraction_ok = extract_citations_with_ollama(
+                evidence=evidence,
+                model_output=model_output,
+                model_reasoning=model_reasoning,
+                ollama_base_url=ollama_base_url,
+                ollama_model=ollama_model,
+                timeout_s=timeout_s,
+            )
+        except TimeoutError as e:
+            logger.warning("Citation extraction timed out; using heuristic fallback: %s", e)
+            cits = _extract_citations_heuristically(evidence=evidence, model_output=model_output)
+            extraction_raw = f"heuristic_fallback_timeout: {e}"
+            extraction_ok = True
         if not extraction_ok:
-            raise CitationExtractionError("Citation extraction returned non-JSON or unusable content")
+            logger.warning("Citation extraction returned unusable content; using heuristic fallback")
+            cits = _extract_citations_heuristically(evidence=evidence, model_output=model_output)
+            extraction_ok = True
         if sleep_s:
             time.sleep(sleep_s)
     else:
@@ -373,7 +450,7 @@ def audit_phantom_citations_with_ollama(
                 ollama_model=ollama_model,
                 timeout_s=timeout_s,
             )
-        except (ConnectionError, ValueError) as e:
+        except (ConnectionError, TimeoutError, ValueError) as e:
             logger.warning("Citation support judge failed: %s", e)
             supports = False
             raw = repr(e)

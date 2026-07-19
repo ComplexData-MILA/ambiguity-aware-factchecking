@@ -1,0 +1,42 @@
+{
+  "dataset": "scinlp",
+  "split": "test",
+  "input_documents": 3,
+  "documents_with_relations": 2,
+  "input_sentences": 765,
+  "input_sentences_with_relations": 153,
+  "input_relations": 294,
+  "output_claims": 152,
+  "output_unique_claims": 152,
+  "duplicate_claims_skipped": 0,
+  "too_short_claims_skipped": 1,
+  "avg_claim_words": 25.07,
+  "min_claim_words": 5,
+  "max_claim_words": 68,
+  "documents_without_relations": 1,
+  "input_unique_relation_sentences": 153,
+  "relation_type_counts": {
+    "UsedFor": 74,
+    "compareWith": 52,
+    "enhancedBy": 43,
+    "subclassOf": 31,
+    "MeasuredBy": 18,
+    "similarWith": 18,
+    "evaluatedOn": 16,
+    "subtaskOf": 15,
+    "trainedWith": 11,
+    "evaluatedBy": 8,
+    "partOf": 8
+  },
+  "entity_type_counts": {
+    "method": 469,
+    "task": 148,
+    "dataset": 79,
+    "metric": 49
+  },
+  "input_path": "data/scinlp/test.json",
+  "output_path": "data/scinlp/scinlp_test_claims.jsonl",
+  "stats_output_path": "data/scinlp/scinlp_test_claims_stats.json",
+  "dedupe_claims": false,
+  "min_words": 5
+}

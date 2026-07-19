@@ -1,0 +1,42 @@
+{
+  "dataset": "scinlp",
+  "split": "dev",
+  "input_documents": 6,
+  "documents_with_relations": 5,
+  "input_sentences": 1267,
+  "input_sentences_with_relations": 101,
+  "input_relations": 179,
+  "output_claims": 100,
+  "output_unique_claims": 99,
+  "duplicate_claims_skipped": 0,
+  "too_short_claims_skipped": 1,
+  "avg_claim_words": 29.29,
+  "min_claim_words": 7,
+  "max_claim_words": 84,
+  "documents_without_relations": 1,
+  "input_unique_relation_sentences": 100,
+  "relation_type_counts": {
+    "MeasuredBy": 36,
+    "UsedFor": 32,
+    "compareWith": 31,
+    "enhancedBy": 13,
+    "trainedWith": 13,
+    "subtaskOf": 12,
+    "evaluatedOn": 10,
+    "evaluatedBy": 9,
+    "similarWith": 8,
+    "subclassOf": 8,
+    "partOf": 7
+  },
+  "entity_type_counts": {
+    "method": 318,
+    "metric": 163,
+    "task": 122,
+    "dataset": 68
+  },
+  "input_path": "data/scinlp/dev.json",
+  "output_path": "data/scinlp/scinlp_dev_claims.jsonl",
+  "stats_output_path": "data/scinlp/scinlp_dev_claims_stats.json",
+  "dedupe_claims": false,
+  "min_words": 5
+}

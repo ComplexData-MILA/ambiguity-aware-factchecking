@@ -8,6 +8,7 @@ import csv
 import json
 import sqlite3
 import sys
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -192,8 +193,10 @@ def validate_raw_claims(raw_rows: list[dict[str, Any]], expected_count: int | No
     ids = [row.get("id", "") for row in raw_rows]
     duplicate_claims = len(claims) - len(set(claims))
     duplicate_ids = len(ids) - len(set(ids))
-    if duplicate_claims:
-        stage["issues"].append(f"found {duplicate_claims} duplicate raw claim text entries")
+    # Duplicate claim *texts* are legitimate for corpus-derived datasets (e.g. the same
+    # sentence occurring in more than one SciNLP paper). Rows are keyed on unique ``id`` and
+    # veracity is computed per id, so a repeated claim string is harmless: it is recorded as
+    # a warning in details rather than a hard failure. Duplicate ids remain a hard failure.
     if duplicate_ids:
         stage["issues"].append(f"found {duplicate_ids} duplicate raw ids")
 
@@ -203,6 +206,10 @@ def validate_raw_claims(raw_rows: list[dict[str, Any]], expected_count: int | No
         "first_id": ids[0] if ids else None,
         "last_id": ids[-1] if ids else None,
     }
+    if duplicate_claims:
+        stage["details"]["duplicate_claims_warning"] = (
+            f"{duplicate_claims} duplicate raw claim text entries (allowed; ids are unique)"
+        )
     return finalize_stage(stage)
 
 
@@ -218,6 +225,30 @@ def validate_claim_ambiguity(path: Path, raw_rows: list[dict[str, Any]]) -> dict
             f"unexpected columns: {fieldnames}; expected {CLAIM_AMBIGUITY_COLUMNS}"
         )
 
+    # claim_ambiguity.py scores rows in parallel (``--jobs``) and may emit them out of raw
+    # order, so validate its identifying content as an order-independent multiset rather than
+    # by positional index. This still catches missing/extra/wrong claims and metadata, but
+    # tolerates a pure reordering (which is semantically irrelevant for intrinsic ambiguity).
+    meta_columns = ["claim", "veracity", "label", "dataset", "split"]
+    raw_multiset = Counter(
+        tuple(str(raw.get(column, "")) for column in meta_columns) for raw in raw_rows
+    )
+    csv_multiset = Counter(
+        tuple(row.get(column, "") for column in meta_columns) for row in rows
+    )
+    if csv_multiset != raw_multiset:
+        missing = raw_multiset - csv_multiset
+        extra = csv_multiset - raw_multiset
+        detail = ""
+        if missing:
+            detail = f"; e.g. missing claim {next(iter(missing))[0]!r}"
+        elif extra:
+            detail = f"; e.g. unexpected claim {next(iter(extra))[0]!r}"
+        stage["issues"].append(
+            f"claim_ambiguity content does not match raw claims as a multiset "
+            f"({sum(missing.values())} missing, {sum(extra.values())} extra){detail}"
+        )
+
     numeric_columns = [
         "polysemy",
         "vagueness",
@@ -225,16 +256,6 @@ def validate_claim_ambiguity(path: Path, raw_rows: list[dict[str, Any]]) -> dict
         "geo_underspecification",
     ]
     for idx, row in enumerate(rows, start=1):
-        if idx > len(raw_rows):
-            stage["issues"].append(f"row {idx} exceeds raw slice length")
-            break
-        raw = raw_rows[idx - 1]
-        for column in ["claim", "veracity", "label", "dataset", "split"]:
-            if row.get(column, "") != str(raw.get(column, "")):
-                stage["issues"].append(
-                    f"row {idx} column '{column}' mismatch: {row.get(column)!r} != {raw.get(column)!r}"
-                )
-                break
         for column in numeric_columns:
             try:
                 value = coerce_float(row[column])

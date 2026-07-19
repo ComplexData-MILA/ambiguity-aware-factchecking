@@ -29,6 +29,10 @@ data/experiments/fever_full/veracity_run_4000/
 /env
 .env.*
 
-# FEVER-4000 run intermediates (kept on disk, not pushed)
-data/experiments/fever_full/_ambiguity_shards/
-data/experiments/fever_full/_ambiguity_logs/
+# Raw veracity run dirs (large: sqlite + per-source CSVs). Exported
+# scores_evidence + ambiguity outputs are kept; the raw run dirs are not.
+data/experiments/*/veracity_*/
+# Ambiguity run intermediates (shards/logs kept on disk, not pushed)
+data/experiments/*/_ambiguity_shards/
+data/experiments/*/_ambiguity_logs/
+data/experiments/*/_run.log
