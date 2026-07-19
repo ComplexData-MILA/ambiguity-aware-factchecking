@@ -1,4 +1,4 @@
-"""Two-axis (claim + evidence) ambiguity-stratified analysis of FEVER 300-claim slice.
+"""Two-axis (claim + evidence) ambiguity-stratified analysis.
 
 Implements the two-stage evaluation protocol from the position paper, with
 intrinsic ambiguity decomposed into a claim axis and an evidence axis:
@@ -41,7 +41,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-REPO = Path(__file__).resolve().parents[2]
+REPO = Path(__file__).resolve().parents[1]
 EXP_DIR = REPO / "data" / "experiments"
 OUT_DIR = REPO / "results"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -68,12 +68,42 @@ PRED_HIGH_CUT = 0.7
 # ---------- I/O ---------- #
 
 def load_inputs() -> dict[str, pd.DataFrame]:
+    covidfact_dir = EXP_DIR / "covidfact"
     return {
-        "claim": pd.read_csv(EXP_DIR / "fever_claims_slice_300_claim_ambiguity.csv"),
-        "evidence": pd.read_csv(EXP_DIR / "fever_claims_slice_300_evidence_ambiguity.csv"),
-        "grounding": pd.read_csv(EXP_DIR / "fever_claims_slice_300_grounding_ambiguity.csv"),
-        "reasoning": pd.read_csv(EXP_DIR / "fever_claims_slice_300_reasoning_ambiguity.csv"),
+        "claim": pd.read_csv(covidfact_dir / "covidfact_claims_full_claim_ambiguity.csv"),
+        "evidence": pd.read_csv(covidfact_dir / "covidfact_claims_full_evidence_ambiguity.csv"),
+        "grounding": pd.read_csv(covidfact_dir / "covidfact_claims_full_grounding_ambiguity.csv"),
+        "reasoning": pd.read_csv(covidfact_dir / "covidfact_claims_full_reasoning_ambiguity.csv"),
     }
+
+
+def normalize_label(label: object) -> str:
+    if pd.isna(label):
+        return "MISSING"
+    val = str(label).strip().upper().replace("_", " ").replace("-", " ")
+    if val in {"SUPPORTED", "SUPPORT", "SUPPORTS", "TRUE"}:
+        return "SUPPORTS"
+    if val in {"REFUTED", "REFUTE", "REFUTES", "FALSE"}:
+        return "REFUTES"
+    if val in {"NOT ENOUGH INFO", "NEI", "UNKNOWN"}:
+        return "NOT ENOUGH INFO"
+    return val
+
+
+def normalize_labels(df: pd.DataFrame) -> pd.DataFrame:
+    df = df.copy()
+    if "label" not in df.columns:
+        df["label"] = "MISSING"
+    df["label"] = df["label"].apply(normalize_label)
+    return df
+
+
+def infer_slice_name(df: pd.DataFrame) -> str:
+    if "dataset" in df.columns:
+        vals = df["dataset"].dropna().astype(str).str.strip().unique()
+        if len(vals) == 1:
+            return vals[0]
+    return "analysis sample"
 
 
 def numeric_evidence(ev: pd.DataFrame) -> pd.DataFrame:
@@ -97,6 +127,14 @@ def coerce_numeric(df: pd.DataFrame, cols: list[str]) -> pd.DataFrame:
     return df
 
 
+def ensure_columns(df: pd.DataFrame, cols: list[str]) -> pd.DataFrame:
+    df = df.copy()
+    for col in cols:
+        if col not in df.columns:
+            df[col] = np.nan
+    return df
+
+
 # ---------- Aggregation ---------- #
 
 def aggregate_intrinsic(claim: pd.DataFrame, ev: pd.DataFrame) -> pd.DataFrame:
@@ -117,7 +155,9 @@ def aggregate_intrinsic(claim: pd.DataFrame, ev: pd.DataFrame) -> pd.DataFrame:
 
 def merge_outputs(intrinsic: pd.DataFrame, gr: pd.DataFrame, rs: pd.DataFrame) -> pd.DataFrame:
     gr = coerce_numeric(gr, GROUNDING_FAILURES + ["n_citations", "phantom_count"])
+    gr = ensure_columns(gr, ["claim"] + GROUNDING_FAILURES + ["n_citations", "phantom_count"])
     rs = coerce_numeric(rs, REASONING_FAILURES + ["veracity_score"])
+    rs = ensure_columns(rs, ["claim", "veracity_score"] + REASONING_FAILURES)
     df = intrinsic.merge(
         gr[["claim"] + GROUNDING_FAILURES + ["n_citations", "phantom_count"]],
         on="claim",
@@ -356,6 +396,95 @@ def low_vs_high_tests(df: pd.DataFrame, axis_col: str, axis_name: str) -> pd.Dat
     return pd.DataFrame(rows)
 
 
+def chi_square_and_cramers_v(ct: pd.DataFrame) -> tuple[float, float]:
+    observed = ct.to_numpy(dtype=float)
+    n = observed.sum()
+    if n == 0 or observed.shape[0] < 2 or observed.shape[1] < 2:
+        return float("nan"), float("nan")
+    row_sums = observed.sum(axis=1, keepdims=True)
+    col_sums = observed.sum(axis=0, keepdims=True)
+    expected = row_sums @ col_sums / n
+    mask = expected > 0
+    chi2 = ((observed - expected) ** 2 / np.where(mask, expected, np.nan))
+    chi2 = np.nansum(chi2)
+    k = min(observed.shape[0] - 1, observed.shape[1] - 1)
+    if k <= 0:
+        return chi2, float("nan")
+    cramers_v = math.sqrt((chi2 / n) / k)
+    return chi2, cramers_v
+
+
+def ambiguity_vs_labels_tables(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    valid = df[df["label"] != "MISSING"].copy()
+    labels = sorted(valid["label"].dropna().unique().tolist())
+
+    rows: list[dict[str, object]] = []
+    for label in labels:
+        sub = valid[valid["label"] == label]
+        rows.append({
+            "label": label,
+            "n": len(sub),
+            "S_int_claim_mean": sub["S_int_claim"].mean(),
+            "S_int_evidence_mean": sub["S_int_evidence"].mean(skipna=True),
+            "evidence_contradiction_mean": sub["evidence_contradiction"].mean(skipna=True),
+        })
+    by_label = pd.DataFrame(rows)
+
+    assoc_rows: list[dict[str, object]] = []
+    for axis_col, axis_name in [("claim_stratum", "claim"), ("evidence_stratum", "evidence")]:
+        ct = pd.crosstab(valid["label"], valid[axis_col])
+        chi2, v = chi_square_and_cramers_v(ct)
+        assoc_rows.append({
+            "axis": axis_name,
+            "n": int(ct.to_numpy().sum()),
+            "labels": len(ct.index),
+            "strata": len(ct.columns),
+            "chi2": chi2,
+            "cramers_v": v,
+        })
+    association = pd.DataFrame(assoc_rows)
+    return by_label, association
+
+
+def accuracy_vs_failures_table(df: pd.DataFrame) -> pd.DataFrame:
+    rows = []
+    for metric in ALL_FAILURES + ["any_output_failure"]:
+        if metric == "any_output_failure":
+            failed = (df[ALL_FAILURES].fillna(0).astype(float).sum(axis=1) > 0)
+        else:
+            failed = pd.to_numeric(df[metric], errors="coerce").fillna(0) > 0
+        ok = ~failed
+        failed_df = df[failed]
+        ok_df = df[ok]
+        failed_sr = failed_df[failed_df["label"].isin(["SUPPORTS", "REFUTES"])]
+        ok_sr = ok_df[ok_df["label"].isin(["SUPPORTS", "REFUTES"])]
+        rows.append({
+            "failure_metric": metric,
+            "n_failed": int(failed.sum()),
+            "n_not_failed": int(ok.sum()),
+            "three_way_acc_failed": failed_df["correct_3way"].mean() if len(failed_df) else float("nan"),
+            "three_way_acc_not_failed": ok_df["correct_3way"].mean() if len(ok_df) else float("nan"),
+            "binary_acc_supref_failed": failed_sr["correct_binary_supref"].mean() if len(failed_sr) else float("nan"),
+            "binary_acc_supref_not_failed": ok_sr["correct_binary_supref"].mean() if len(ok_sr) else float("nan"),
+        })
+    return pd.DataFrame(rows)
+
+
+def correct_answer_wrong_reasoning_table(df: pd.DataFrame) -> pd.DataFrame:
+    correct = df[(df["correct_3way"] == True) & (df["label"] != "MISSING")].copy()  # noqa: E712
+    n_correct = len(correct)
+    rows = []
+    for metric in ["evidence_reasoning_failure", "internal_contradiction", "temporal_reasoning_failure"]:
+        flagged = (pd.to_numeric(correct[metric], errors="coerce").fillna(0) > 0)
+        rows.append({
+            "metric": metric,
+            "n_correct_outputs": n_correct,
+            "n_with_failure": int(flagged.sum()),
+            "fraction_with_failure": (flagged.mean() if n_correct else float("nan")),
+        })
+    return pd.DataFrame(rows)
+
+
 # ---------- Reporting ---------- #
 
 def fmt(x: float, digits: int = 3) -> str:
@@ -382,6 +511,7 @@ def df_to_md(df: pd.DataFrame, digits: int = 3) -> str:
 
 def write_report(
     df: pd.DataFrame,
+    slice_name: str,
     claim_summary: pd.DataFrame,
     evidence_summary: pd.DataFrame,
     gaps_dist: pd.DataFrame,
@@ -394,12 +524,16 @@ def write_report(
     fail_evidence: pd.DataFrame,
     tests_claim: pd.DataFrame,
     tests_evidence: pd.DataFrame,
+    ambiguity_by_label: pd.DataFrame,
+    ambiguity_label_association: pd.DataFrame,
+    acc_vs_failures: pd.DataFrame,
+    correct_wrong_reasoning: pd.DataFrame,
 ) -> None:
     p = []
     add = p.append
     add("# Two-axis ambiguity-stratified analysis")
     add("")
-    add(f"Slice: FEVER 300-claim sample. Rows merged: **{len(df)}**.")
+    add(f"Slice: {slice_name}. Rows merged: **{len(df)}**.")
     add("")
     add(
         "Claim-axis tertile cuts on $S_{int}^{c}$: "
@@ -475,6 +609,34 @@ def write_report(
     add(df_to_md(grid))
     add("")
 
+    add("## Ambiguity versus gold labels")
+    add("")
+    labels_present = sorted(df[df["label"] != "MISSING"]["label"].unique().tolist())
+    add(f"Labels present in this dataset: {', '.join(labels_present) if labels_present else 'none'}.")
+    add("")
+    add("Ambiguity means by gold label:")
+    add("")
+    add(df_to_md(ambiguity_by_label))
+    add("")
+    add("Association between ambiguity strata and labels (chi-square + Cramer's V):")
+    add("")
+    add(df_to_md(ambiguity_label_association))
+    add("")
+
+    add("## Accuracy versus diagnostic failures")
+    add("")
+    add("Accuracy split by whether each diagnostic failure is present:")
+    add("")
+    add(df_to_md(acc_vs_failures))
+    add("")
+
+    add("## Correct-answer, wrong-reasoning analysis")
+    add("")
+    add("Among outputs with correct labels, prevalence of reasoning failures:")
+    add("")
+    add(df_to_md(correct_wrong_reasoning))
+    add("")
+
     (OUT_DIR / "summary_report.md").write_text("\n".join(p))
 
 
@@ -485,8 +647,10 @@ def main() -> None:
     ev = numeric_evidence(data["evidence"])
     intrinsic = aggregate_intrinsic(data["claim"], ev)
     df = merge_outputs(intrinsic, data["grounding"], data["reasoning"])
+    df = normalize_labels(df)
     df = assign_strata(df)
     df = add_predictions(df)
+    slice_name = infer_slice_name(df)
 
     claim_summary = per_dim_summary(df, CLAIM_DIMS + ["S_int_claim"], axis_label := "claim")
     evidence_summary = per_dim_summary(df, EVIDENCE_NUMERIC_DIMS + ["S_int_evidence"], "evidence")
@@ -501,6 +665,9 @@ def main() -> None:
     fail_evidence = failure_table(df, "evidence_stratum", "evidence")
     tests_claim = low_vs_high_tests(df, "claim_stratum", "claim")
     tests_evidence = low_vs_high_tests(df, "evidence_stratum", "evidence")
+    ambiguity_by_label, ambiguity_label_association = ambiguity_vs_labels_tables(df)
+    acc_vs_failures = accuracy_vs_failures_table(df)
+    correct_wrong_reasoning = correct_answer_wrong_reasoning_table(df)
 
     df.to_csv(OUT_DIR / "merged_per_claim.csv", index=False)
     pd.concat([claim_summary, evidence_summary], ignore_index=True).to_csv(
@@ -519,9 +686,14 @@ def main() -> None:
     fail_evidence.to_csv(OUT_DIR / "output_failures_by_evidence_stratum.csv", index=False)
     tests_claim.to_csv(OUT_DIR / "low_vs_high_tests_claim.csv", index=False)
     tests_evidence.to_csv(OUT_DIR / "low_vs_high_tests_evidence.csv", index=False)
+    ambiguity_by_label.to_csv(OUT_DIR / "ambiguity_by_label.csv", index=False)
+    ambiguity_label_association.to_csv(OUT_DIR / "ambiguity_label_association.csv", index=False)
+    acc_vs_failures.to_csv(OUT_DIR / "accuracy_vs_failures.csv", index=False)
+    correct_wrong_reasoning.to_csv(OUT_DIR / "correct_answer_wrong_reasoning.csv", index=False)
 
     write_report(
         df,
+        slice_name,
         claim_summary,
         evidence_summary,
         gaps_dist,
@@ -534,6 +706,10 @@ def main() -> None:
         fail_evidence,
         tests_claim,
         tests_evidence,
+        ambiguity_by_label,
+        ambiguity_label_association,
+        acc_vs_failures,
+        correct_wrong_reasoning,
     )
 
     print("== claim-side ==")
@@ -559,6 +735,18 @@ def main() -> None:
     print()
     print("== low-vs-high (evidence) ==")
     print(tests_evidence.to_string(index=False))
+    print()
+    print("== ambiguity vs labels ==")
+    print(ambiguity_by_label.to_string(index=False))
+    print()
+    print("== label association (strata vs labels) ==")
+    print(ambiguity_label_association.to_string(index=False))
+    print()
+    print("== accuracy vs failures ==")
+    print(acc_vs_failures.to_string(index=False))
+    print()
+    print("== correct-answer wrong-reasoning ==")
+    print(correct_wrong_reasoning.to_string(index=False))
     print()
     print(f"Wrote results to {OUT_DIR}")
 
