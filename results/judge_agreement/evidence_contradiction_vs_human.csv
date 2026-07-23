@@ -1,0 +1,10 @@
+rater,n,kappa_vs_human,rated_by
+gpt-4o-mini::v1_pipeline_original,20,0.05882352941176472,claude_proxy
+gpt-4o-mini::v2_verifier_stance,25,-0.051401869158878455,claude_proxy
+gpt-4o-mini::v3_courtroom_framing,29,0.03333333333333344,claude_proxy
+llama3.1:8b::v1_pipeline_original,25,0.09420289855072461,claude_proxy
+llama3.1:8b::v2_verifier_stance,29,-0.027559055118110187,claude_proxy
+llama3.1:8b::v3_courtroom_framing,34,-0.021857923497267784,claude_proxy
+qwen2.5:7b-instruct::v1_pipeline_original,25,0.038461538461538325,claude_proxy
+qwen2.5:7b-instruct::v2_verifier_stance,29,-0.10882352941176454,claude_proxy
+qwen2.5:7b-instruct::v3_courtroom_framing,28,-0.14754098360655732,claude_proxy

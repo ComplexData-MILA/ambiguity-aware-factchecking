@@ -70,6 +70,11 @@ DATASETS: dict[str, dict[str, object]] = {
         "files": {d: f"scinlp/combined/scinlp_{d}_ambiguity_all.csv"
                   for d in ("claim", "evidence", "grounding", "reasoning")},
     },
+    "faviq": {
+        "out": "faviq",
+        "files": {d: f"faviq/faviq_claims_slice_1000_{d}_ambiguity.csv"
+                  for d in ("claim", "evidence", "grounding", "reasoning")},
+    },
 }
 
 # Output dir; set per-dataset in main(). Defaults to results/ root for

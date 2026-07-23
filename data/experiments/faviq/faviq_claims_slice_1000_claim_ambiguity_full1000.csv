@@ -1,0 +1,1001 @@
+id,claim,veracity,polysemy,vagueness,temporal_underspecification,geo_underspecification,label,dataset,split
+faviq_amb15k_0001,chuck jackson wrote every little thing is gonna be alright.,False,0.2,0.5,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0002,funny cide was the last horse to win the triple crown in horse racing.,False,0.2142857142857142,1.0,0.8,1.0,refutes,faviq,test
+faviq_amb15k_0003,ben gerrard played jessica in the man from snowy river.,False,0.2,0.0,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0004,"attack on titan season 1 was released on january 13, 2018.",False,0.125,0.0,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0005,"season 5 of prison break aired on september 24, 2015.",False,0.2857142857142857,0.7142857142857143,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0006,we celebrate mother's day on 7 july in india.,False,0.125,0.0,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0007,laurel lance / black siren killed sara lance in arrow season 3.,False,0.3,0.5,0.8,0.8,refutes,faviq,test
+faviq_amb15k_0008,john roberts was the most recently appointed supreme court justice.,False,0.1,0.5,0.5,0.8,refutes,faviq,test
+faviq_amb15k_0009,"the last time america had a solar eclipse was on august 11, 1999.",False,0.0909090909090909,0.4545454545454546,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0010,"soul brothers six sang the original ""some kind of wonderful"" released in 1961.",False,0.1666666666666666,1.0,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0011,edmund pendleton urged the virginia house of burgesses to condemn the stamp act.,False,0.1538461538461538,0.3846153846153846,0.8,0.8,refutes,faviq,test
+faviq_amb15k_0012,a voting district made up of a few hundred voters is called a precinct.,False,0.0714285714285714,0.3571428571428571,0.8,0.4,refutes,faviq,test
+faviq_amb15k_0013,us was founded as a country in 1607.,False,0.1428571428571428,0.0,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0014,we stopped teaching the bible in schools in 1991.,False,0.125,0.0,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0015,gary oldman played hans solo in the new solo movie.,False,0.3,0.5,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0016,the national american woman suffrage association ended in 1914.,False,0.25,0.0,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0017,thomas newcomen developed a steam engine that could drive machinery.,False,0.2,0.5,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0018,"the short story ""the monkey's paw"" came from sergeant-major morris.",False,0.0909090909090909,0.9090909090909092,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0019,the last time england was in the semifinals was 2016.,False,0.1111111111111111,0.5555555555555556,0.0,0.8,refutes,faviq,test
+faviq_amb15k_0020,kate moss played queen victoria in the greatest showman.,False,0.2222222222222222,0.5555555555555556,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0021,"the next season of ninjago came out originally in 2016 on june 29, 2015.",False,0.1818181818181818,0.0,0.5,0.0,refutes,faviq,test
+faviq_amb15k_0022,"the second part of it will be released on december 19, 2018.",False,0.2,0.0,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0023,middle school the worst years of my life took place in washington d. c.,False,0.0714285714285714,0.3571428571428571,0.8,0.5,refutes,faviq,test
+faviq_amb15k_0024,the supply in glower is ac or dc and battery - powered.,False,0.1818181818181818,0.0,0.8,0.8,refutes,faviq,test
+faviq_amb15k_0025,chelsea has been in the top flight of english football the longest.,False,0.1666666666666666,0.4166666666666667,0.8,0.8,refutes,faviq,test
+faviq_amb15k_0026,the beatles sang the original i can see clearly now.,False,0.1,0.5,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0027,the philadelphia eagles last won the super bowl in 2009.,False,0.1111111111111111,1.0,0.0,0.8,refutes,faviq,test
+faviq_amb15k_0028,port au prince is located in the capital of haiti.,False,0.2,0.0,0.4,0.5,refutes,faviq,test
+faviq_amb15k_0029,loxosceles reclusa is the species of recluse spider that is there.,False,0.0909090909090909,0.0,0.8,0.4,refutes,faviq,test
+faviq_amb15k_0030,nineteen eighty - four is the world's best selling book of all times.,False,0.1666666666666666,0.4166666666666667,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0031,eduardo saverin was the protagonist in the social network.,False,0.2222222222222222,0.5555555555555556,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0032,"the houston rockets play home games in houston, texas.",False,0.3333333333333333,0.0,0.4,0.0,refutes,faviq,test
+faviq_amb15k_0033,ghana won the under 20 world cup in 2018.,False,0.1428571428571428,0.0,0.0,0.8,refutes,faviq,test
+faviq_amb15k_0034,katie price was the winner of great british bake off season 4.,False,0.1818181818181818,0.9090909090909092,0.5,0.0,refutes,faviq,test
+faviq_amb15k_0035,naval air station key west is the town in florida where truman show was filmed.,False,0.1333333333333333,0.3333333333333333,0.8,0.5,refutes,faviq,test
+faviq_amb15k_0036,gal gadot was the actress that voiced wonder woman in the 1970s tv series wonder woman.,False,0.0,0.0,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0037,sergio fiorentini was the actor that played luca brasi in the godfather.,False,0.1666666666666666,0.0,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0038,earth's magnetosphere is the layer of earth that is responsible for magnetic field.,False,0.1538461538461538,0.3846153846153846,0.8,0.4,refutes,faviq,test
+faviq_amb15k_0039,sm city naga was the first mall in the philippines.,False,0.2,0.5,0.8,0.5,refutes,faviq,test
+faviq_amb15k_0040,the forum occupied the center of a roman domus.,False,0.2222222222222222,0.5555555555555556,0.8,0.5,refutes,faviq,test
+faviq_amb15k_0041,the first battle of plassey was fought in 1402.,False,0.25,0.625,1.0,0.0,refutes,faviq,test
+faviq_amb15k_0042,iskander mirza became the first governor general of pakistan.,False,0.2222222222222222,1.0,0.8,1.0,refutes,faviq,test
+faviq_amb15k_0043,robert lougy was the acting attorney general for new jersey in 2013-2016.,False,0.1818181818181818,0.9090909090909092,0.0,0.4,refutes,faviq,test
+faviq_amb15k_0044,"the last of the three maze runner prequel books is coming out on january 11, 2018.",False,0.1428571428571428,0.3571428571428571,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0045,"the next star wars movie will be released in 2017 on december 18, 2015.",False,0.1818181818181818,0.4545454545454546,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0046,jean smart played coretta on the steve harvey show.,False,0.3333333333333333,0.5555555555555556,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0047,"the emoji movie will be released on dvd on august 13, 2018.",False,0.2,0.0,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0048,anand math gives description of the salt satyagraha civil uprising.,False,0.3,0.0,0.8,0.8,refutes,faviq,test
+faviq_amb15k_0049,the country music hall of fame opened in music row in 2001.,False,0.2727272727272727,0.0,0.0,0.5,refutes,faviq,test
+faviq_amb15k_0050,"there will be a total solar eclipse in the uk on july 2, 2019.",False,0.0833333333333333,0.4166666666666667,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0051,the love it or list it was filmed at east los angeles.,False,0.1666666666666666,0.4166666666666667,0.8,0.5,refutes,faviq,test
+faviq_amb15k_0052,gabriel jesus used to play for santos fc.,False,0.25,0.0,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0053,"assassin's creed origins first came out on october 27, 2017.",False,0.25,0.625,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0054,the back of the lower leg is called popliteal fossa.,False,0.2,0.0,0.0,0.5,refutes,faviq,test
+faviq_amb15k_0055,arthrophyta is the branch of botany that deals with trees and shrubs.,False,0.1666666666666666,0.0,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0056,mangal pandey was the british governor general when the 1857 revolt broke out.,False,0.1666666666666666,0.4166666666666667,0.8,1.0,refutes,faviq,test
+faviq_amb15k_0057,luke and leia found out they're twins in star wars.,False,0.2,0.5,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0058,toronto blue jays is the most teams a mlb player has played for.,False,0.0769230769230769,0.7692307692307693,0.8,0.8,refutes,faviq,test
+faviq_amb15k_0059,jobey thomas has the most three pointers in a season.,False,0.1,0.5,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0060,"the movie gone with the wind took place at washington, d. c.",False,0.1666666666666666,0.0,0.8,0.4,refutes,faviq,test
+faviq_amb15k_0061,steve zakuani was the first player signed to play for the sounders.,False,0.0833333333333333,0.4166666666666667,0.8,0.8,refutes,faviq,test
+faviq_amb15k_0062,"landau eugene murphy, jr. won the second season of america's got talent.",False,0.25,0.4166666666666667,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0063,bixby played the incredible hulk in the original tv series.,False,0.2,1.0,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0064,true romance was a 1995 scorsese film starring robert de niro and sharon stone.,False,0.2307692307692307,0.3846153846153846,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0065,staten island ferry stopped taking cars in 1894.,False,0.1428571428571428,0.0,0.0,0.5,refutes,faviq,test
+faviq_amb15k_0066,the us open tennis started on 21 in 2017.,False,0.1428571428571428,0.7142857142857143,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0067,tom mccreery holds the major league post-1950 record for most inside the park home runs.,False,0.1333333333333333,0.6666666666666667,0.0,0.8,refutes,faviq,test
+faviq_amb15k_0068,craig phillips won the first season of big brother in the us.,False,0.1666666666666666,0.8333333333333334,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0069,michelle fairley played elizabeth of york in the white queen.,False,0.2,0.0,0.8,0.8,refutes,faviq,test
+faviq_amb15k_0070,god of war 2018 is coming out in norway.,False,0.25,0.0,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0071,scout was the main character in to kill a mockingbird book.,False,0.1818181818181818,0.9090909090909092,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0072,nine points are needed to win the f1 championship.,False,0.2222222222222222,0.5555555555555556,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0073,tracee ellis ross played dr dre in all eyes on me.,False,0.0909090909090909,0.0,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0074,japan won the last fifa world cup.,False,0.2857142857142857,0.7142857142857143,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0075,"the next episode of the ranch came out on september 24, 2017.",False,0.1,0.0,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0076,covent garden market moved to nine elms in 2016.,False,0.125,0.0,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0077,rachel hall was the american composer who arranged simple gifts for orchestra.,False,0.1666666666666666,0.4166666666666667,0.8,0.8,refutes,faviq,test
+faviq_amb15k_0078,the ring of light around the sun during an eclipse is called penumbral lunar eclipse.,False,0.2,0.6666666666666667,0.8,0.8,refutes,faviq,test
+faviq_amb15k_0079,cam newton holds the record for most passing yards in nfl.,False,0.1818181818181818,0.4545454545454546,0.8,0.8,refutes,faviq,test
+faviq_amb15k_0080,the beach scene was filmed in harry potter at leavesden film studios.,False,0.1666666666666666,0.0,0.8,0.4,refutes,faviq,test
+faviq_amb15k_0081,haugh makes the curling stones for the winter olympics.,False,0.2222222222222222,0.0,0.8,0.8,refutes,faviq,test
+faviq_amb15k_0082,david tennant was the doctor from once upon a time.,False,0.2,0.0,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0083,the next star trek discovery episode aired on january 2019.,False,0.2222222222222222,1.0,0.0,0.8,refutes,faviq,test
+faviq_amb15k_0084,ojo the bear voiced the bear in the big blue house.,False,0.2727272727272727,0.9090909090909092,0.8,0.0,refutes,faviq,test
+faviq_amb15k_0085,"aloe blacc sang wake me when it's over, released in 1962.",False,0.1,0.0,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0086,the movie i can only imagine came out in 2002.,False,0.1111111111111111,1.0,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0087,"the new atari console started shipping on may 30, 2018.",False,0.125,0.625,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0088,daisyjo was the my little pony that has a cutie mark with two white daisies.,False,0.0,0.3333333333333333,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0089,the car in dude wheres my car is located at las vegas.,False,0.25,0.0,0.8,0.4,refutes,faviq,test
+faviq_amb15k_0090,disneyland is located at disney's hollywood studios in the united states.,False,0.0,0.0,0.0,0.8,refutes,faviq,test
+faviq_amb15k_0091,san antonio spurs has the most nba championships in the nba.,False,0.2727272727272727,0.4545454545454546,0.8,0.8,refutes,faviq,test
+faviq_amb15k_0092,the second love bug mating season in florida' is in december.,False,0.1818181818181818,0.4545454545454546,0.0,0.5,refutes,faviq,test
+faviq_amb15k_0093,"the original green lantern film came out all over the us on june 15, 2011.",False,0.1538461538461538,0.7692307692307693,0.0,0.0,refutes,faviq,test
+faviq_amb15k_0094,5 canadian prime ministers served in the military.,False,0.1428571428571428,0.7142857142857143,0.8,1.0,refutes,faviq,test
+faviq_amb15k_0095,lymph nodes are most concentrated in the body at meninges.,False,0.1,0.5,0.8,0.4,refutes,faviq,test
+faviq_amb15k_0096,the term here here comes from latin.,False,0.4285714285714285,0.0,0.8,0.4,refutes,faviq,test
+faviq_amb15k_0097,american english is the most spoken language in the us.,True,0.2,0.5,0.8,0.0,supports,faviq,test
+faviq_amb15k_0098,carolyn w. colvin was the acting commissioner of social security.,True,0.2,0.5,0.8,0.8,supports,faviq,test
+faviq_amb15k_0099,pure prairie league sang amy what you going to do.,True,0.2,0.5,0.8,0.0,supports,faviq,test
+faviq_amb15k_0100,n. chandrababu naidu was the chief minister of andhra pradesh.,True,0.2,0.0,0.8,0.5,supports,faviq,test
+faviq_amb15k_0101,marlee matlin played emmett's mom in switched at birth.,True,0.2222222222222222,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0102,brittani kline won americas next top model season 16.,True,0.125,1.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0103,geoffrey chaucer was the father of the english language.,True,0.2222222222222222,0.0,0.8,1.0,supports,faviq,test
+faviq_amb15k_0104,texas gained its independence in 1836.,True,0.4,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0105,the four stars on the chicago flag symbolize historical events.,True,0.2,0.0,0.8,0.4,supports,faviq,test
+faviq_amb15k_0106,the astros was the texas team that won the 2017 world series.,True,0.1818181818181818,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0107,china anne mcclain sang the theme song of doc mcstuffins.,True,0.4,0.0,0.8,0.0,supports,faviq,test
+faviq_amb15k_0108,european cup became uefa champions league in 1992.,True,0.2857142857142857,0.0,0.0,0.8,supports,faviq,test
+faviq_amb15k_0109,"the song sorry miss jackson came out on october 3, 2000.",True,0.1111111111111111,0.5555555555555556,0.0,0.0,supports,faviq,test
+faviq_amb15k_0110,joe mcelderry won x factor when olly murs came second.,True,0.1,0.0,0.8,0.8,supports,faviq,test
+faviq_amb15k_0111,john f. kennedy was the youngest person elected president of united states.,True,0.1666666666666666,0.0,0.5,0.8,supports,faviq,test
+faviq_amb15k_0112,47 metres down was released in the uk on 26 july 2017.,True,0.1111111111111111,0.5555555555555556,0.0,0.0,supports,faviq,test
+faviq_amb15k_0113,romeo said he was in love with rosaline at the start of romeo and juliet.,True,0.2,0.3333333333333333,0.0,0.0,supports,faviq,test
+faviq_amb15k_0114,brazil finished in fourth place in 2014 world cup.,True,0.25,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0115,professor asit k. biswas was the person who owned the stockholm water prize in 2006.,True,0.1428571428571428,0.0,0.0,0.5,supports,faviq,test
+faviq_amb15k_0116,panagal raja became the chief minister of madras presidency in 1923 after justice party won the election.,True,0.125,0.0,0.0,0.5,supports,faviq,test
+faviq_amb15k_0117,"the united states became a state under an effective constitution on march 4, 1789.",True,0.25,0.4166666666666667,0.0,0.5,supports,faviq,test
+faviq_amb15k_0118,"the new episode of designated survivor was on november 15, 2017.",True,0.1111111111111111,0.5555555555555556,0.0,0.8,supports,faviq,test
+faviq_amb15k_0119,"marvel contest of champions came out on december 10, 2014.",True,0.25,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0120,the pound note ceased to be legal tender on 11 march 1988.,True,0.2,0.5,0.0,0.8,supports,faviq,test
+faviq_amb15k_0121,kid brother was sonny to mitch in paid in full.,True,0.2,0.5,0.8,0.0,supports,faviq,test
+faviq_amb15k_0122,the bible was taken out of schools in 1963.,True,0.125,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0123,my daughter can join girl scouts at the age of 5 -- 7.,True,0.2,0.0,0.4,0.8,supports,faviq,test
+faviq_amb15k_0124,sperms cells are sent to vas deferens after they leave the epididymis.,True,0.0833333333333333,0.0,0.8,0.8,supports,faviq,test
+faviq_amb15k_0125,david cameron was the prime minister of england from 2010 to 2016.,True,0.1,0.0,0.0,0.5,supports,faviq,test
+faviq_amb15k_0126,i.m. pei designed the glass pyramid in the louvre.,True,0.2,0.0,0.8,0.8,supports,faviq,test
+faviq_amb15k_0127,france is hosting the 2023 rugby world cup.,True,0.1428571428571428,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0128,adrienne barbeau played oswald's mom on drew carey.,True,0.25,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0129,terry kirby was the dolphins leading passer in 1993.,True,0.25,0.0,0.0,0.8,supports,faviq,test
+faviq_amb15k_0130,the eruption of mount vesuvius occurred in 79 ad.,True,0.25,0.0,0.0,0.5,supports,faviq,test
+faviq_amb15k_0131,"rogue one a star wars story came out on december 16, 2016.",True,0.2,0.5,0.0,0.0,supports,faviq,test
+faviq_amb15k_0132,the bhopal gas tragedy took place on 2 -- 3 december 1984.,True,0.25,0.0,0.0,1.0,supports,faviq,test
+faviq_amb15k_0133,mukkurthi national park in nilgiri hills is the sanctuary for the nilgiri tahr.,True,0.1538461538461538,0.0,0.8,0.5,supports,faviq,test
+faviq_amb15k_0134,29 countries were in nato in 2017.,True,0.2,0.0,0.0,0.8,supports,faviq,test
+faviq_amb15k_0135,charles ii became king after the english civil war.,True,0.2222222222222222,0.0,0.4,1.0,supports,faviq,test
+faviq_amb15k_0136,indian and australian troops helped british troops defend malaya and singapore.,True,0.1818181818181818,0.0,0.8,0.8,supports,faviq,test
+faviq_amb15k_0137,the united kingdom entered world war 2 on 3 september 1939.,True,0.25,0.0,0.0,0.5,supports,faviq,test
+faviq_amb15k_0138,ford quit making the 7.3 diesel in 2003.,True,0.3333333333333333,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0139,manisha koirala played the role of nargis in sanju.,True,0.2222222222222222,0.0,0.8,0.8,supports,faviq,test
+faviq_amb15k_0140,bane was from league of shadows in dark knight rises.,True,0.2,0.5,0.8,0.0,supports,faviq,test
+faviq_amb15k_0141,us first went into space in 1957.,True,0.1666666666666666,0.8333333333333334,0.0,0.0,supports,faviq,test
+faviq_amb15k_0142,merry clayton sang female vocals on gimme shelter.,True,0.25,1.0,0.8,0.0,supports,faviq,test
+faviq_amb15k_0143,"season 2 of iron fist began on september 7, 2018.",True,0.2857142857142857,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0144,robyn arthur played mrs. potts in the live action australia show.,True,0.1818181818181818,0.9090909090909092,0.8,0.0,supports,faviq,test
+faviq_amb15k_0145,marius petipa invented the structure of the classic pas de deux.,True,0.1818181818181818,0.4545454545454546,0.0,0.0,supports,faviq,test
+faviq_amb15k_0146,north carolina is known for pork barbecue and bacon.,True,0.2222222222222222,0.0,0.8,0.5,supports,faviq,test
+faviq_amb15k_0147,kulandei francis won the ramon magsaysay award in 2012 from india.,True,0.2,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0148,five books are in a farewell to arms.,True,0.125,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0149,"isle of dogs came out in us on april 13, 2018.",True,0.1111111111111111,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0150,the green bay packers stadium was built in 1957.,True,0.25,0.625,0.0,0.0,supports,faviq,test
+faviq_amb15k_0151,kirsten lindstrom was the killer in the book ordeal by innocence.,True,0.1818181818181818,0.0,0.8,0.8,supports,faviq,test
+faviq_amb15k_0152,donald fauntleroy duck was the disney cartoon character's middle name.,True,0.2,0.0,0.8,0.0,supports,faviq,test
+faviq_amb15k_0153,the front part of a train is called a locomotive.,True,0.1,0.0,0.8,0.0,supports,faviq,test
+faviq_amb15k_0154,nate thurmond was on the list of nba players with a quadruple double.,True,0.1538461538461538,0.0,0.8,0.8,supports,faviq,test
+faviq_amb15k_0155,russell crowe played police inspector javert in the 2012 film les miserables.,True,0.0,0.0,0.0,0.8,supports,faviq,test
+faviq_amb15k_0156,melbourne beat collingwood football club in the 1964 grand final.,True,0.1111111111111111,1.0,0.0,0.5,supports,faviq,test
+faviq_amb15k_0157,they stop selling beer at 2 a.m. in michigan.,True,0.2222222222222222,0.0,0.4,0.0,supports,faviq,test
+faviq_amb15k_0158,"charles, prince of wales is next in line for british monarchy.",True,0.0909090909090909,0.0,0.8,0.4,supports,faviq,test
+faviq_amb15k_0159,"the pittsburgh steelers joined the nfl on july 8, 1933.",True,0.125,0.0,0.0,1.0,supports,faviq,test
+faviq_amb15k_0160,"according to ancient greece, homer is credited with writing the odyssey and the iliad.",True,0.1428571428571428,0.3571428571428571,0.8,0.4,supports,faviq,test
+faviq_amb15k_0161,"they started putting nutrition labels on food on may 8, 1994.",True,0.2222222222222222,0.0,0.0,0.8,supports,faviq,test
+faviq_amb15k_0162,the rings of power were the name of the rings in lord of the rings.,True,0.2666666666666666,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0163,steve first appeared in full house in season six.,True,0.2222222222222222,1.0,0.4,0.0,supports,faviq,test
+faviq_amb15k_0164,duke blue devils won the ncaa mens basketball championship in april 2015.,True,0.2727272727272727,0.4545454545454546,0.0,0.8,supports,faviq,test
+faviq_amb15k_0165,connecticut is the third smallest state in america.,True,0.25,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0166,tyler perry played madea in boo a madea halloween.,True,0.3333333333333333,0.0,0.8,0.0,supports,faviq,test
+faviq_amb15k_0167,luke evans played the gaston in beauty and the beast.,True,0.2,0.0,0.8,0.0,supports,faviq,test
+faviq_amb15k_0168,gwen verdon played roxie hart in chicago on broadway.,True,0.1111111111111111,0.0,0.4,0.5,supports,faviq,test
+faviq_amb15k_0169,thomas jefferson proposed a motion to declare independence in the continental congress.,True,0.1666666666666666,0.0,0.0,0.8,supports,faviq,test
+faviq_amb15k_0170,barcelona won the primera division matches between fc barcelona and real madrid on 23 april 2017.,True,0.2142857142857142,0.3571428571428571,0.0,1.0,supports,faviq,test
+faviq_amb15k_0171,"in terms of longitude, arunachal pradesh is the easternmost state of india.",True,0.1666666666666666,0.0,0.8,0.0,supports,faviq,test
+faviq_amb15k_0172,goldberg was the 3rd universal champion in wwe.,True,0.25,0.625,0.0,0.0,supports,faviq,test
+faviq_amb15k_0173,seven age of empires games are there.,True,0.2857142857142857,0.0,0.8,0.0,supports,faviq,test
+faviq_amb15k_0174,ryan jacob paevey - vlieger was the actor that played nathan west on general hospital.,True,0.1428571428571428,0.3571428571428571,0.8,0.0,supports,faviq,test
+faviq_amb15k_0175,the story to kill a mockingbird took place in 1936.,True,0.2222222222222222,0.0,0.0,0.8,supports,faviq,test
+faviq_amb15k_0176,claire antonia forlani was the actress in meet joe black.,True,0.2,0.5,0.8,0.8,supports,faviq,test
+faviq_amb15k_0177,central america broke away from mexico in 1823 and they called themselves the american republic.,True,0.1428571428571428,0.3571428571428571,0.0,0.0,supports,faviq,test
+faviq_amb15k_0178,the lord of the rings trilogy was written by jrr tolkien between 1937 and 1949.,True,0.0769230769230769,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0179,william gray was the co-pilot killed in lynyrd skynyrd plane crash.,True,0.0833333333333333,0.0,0.8,0.8,supports,faviq,test
+faviq_amb15k_0180,members of the parliament appoints speaker of lok sabha in india.,True,0.1818181818181818,0.0,0.8,0.0,supports,faviq,test
+faviq_amb15k_0181,bhimrao ramji ambedkar is known as father of indian constitution.,True,0.2,0.0,0.8,1.0,supports,faviq,test
+faviq_amb15k_0182,nick robinson as simon spier was the actor who played simon in love simon.,True,0.2857142857142857,0.3571428571428571,0.8,0.0,supports,faviq,test
+faviq_amb15k_0183,charlotte ninon coleman played the little girl in worzel gummidge.,True,0.2,0.5,0.8,0.0,supports,faviq,test
+faviq_amb15k_0184,peter parros played david on the haves and have nots.,True,0.1,0.0,0.8,0.8,supports,faviq,test
+faviq_amb15k_0185,jimmy savile presented the first ever top of the pops.,True,0.2,1.0,0.8,0.0,supports,faviq,test
+faviq_amb15k_0186,the van wyck expressway was named after robert a. van wyck.,True,0.3636363636363636,0.0,0.8,0.5,supports,faviq,test
+faviq_amb15k_0187,eric stoltz was originally cast as marty mcfly for back to the future.,True,0.1538461538461538,0.3846153846153846,0.0,0.0,supports,faviq,test
+faviq_amb15k_0188,the name the habs comes from les habitants.,True,0.125,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0189,clare torry sang vocals on great gig in the sky.,True,0.2,0.5,0.8,0.8,supports,faviq,test
+faviq_amb15k_0190,easter will fall on april fools day again in 2029.,True,0.1111111111111111,0.0,0.0,0.8,supports,faviq,test
+faviq_amb15k_0191,the ls engines came into production in january 1995.,True,0.0,0.0,0.0,0.0,supports,faviq,test
+faviq_amb15k_0192,khary payton played wasabi in big hero 6 the series.,True,0.1111111111111111,1.0,0.8,0.0,supports,faviq,test
+faviq_amb15k_0193,the lakers made the playoffs last in 2018.,False,0.1428571428571428,0.7142857142857143,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0194,venipuncture is the more specific name of the medical procedure for drawing a sample of venous blood into a vacuum tube.,False,0.238095238095238,0.4761904761904761,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0195,tyra ferrell played ricky on boyz in the hood.,False,0.2222222222222222,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0196,louis - napoleon bonaparte was the ruler of france in 1830.,False,0.1111111111111111,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0197,abraham lincoln poisoned the coffee in the hateful eight.,False,0.2222222222222222,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0198,ceremonies are the main purpose of the sydney opera house.,False,0.2,0.5,0.4,0.4,refutes,faviq,train
+faviq_amb15k_0199,smokey the bear lived in new mexico after the fire.,False,0.2,0.5,0.4,0.0,refutes,faviq,train
+faviq_amb15k_0200,glen hansard did the narration for the first 48.,False,0.375,0.625,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0201,wills won the tennis match in battle of the sexes.,False,0.2,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0202,michael hordern sang sit down with peter kay for comic relief.,False,0.2727272727272727,0.9090909090909092,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0203,the good doctor had 8 episodes in season 1.,False,0.2857142857142857,0.7142857142857143,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0204,william g. hillar was the star of the movie taken.,False,0.0,0.5,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0205,the show the mist takes place at western new york state.,False,0.1818181818181818,0.4545454545454546,0.4,0.0,refutes,faviq,train
+faviq_amb15k_0206,hurricane matthew made landfall in nc on october 3.,False,0.25,0.0,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0207,"the last time the cavs won a championship as of 2015 was june 19, 2016.",False,0.0833333333333333,0.4166666666666667,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0208,the opening part of the declaration of independence is called american document.,False,0.1666666666666666,0.0,0.0,0.4,refutes,faviq,train
+faviq_amb15k_0209,the pearl high school shooting was the deadliest mass shooting in the united states.,False,0.0714285714285714,0.3571428571428571,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0210,vaclav masek scored maximum goals in a single world cup match.,False,0.1818181818181818,0.4545454545454546,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0211,kitty got a dog in that 70s show when feed the kitty.,False,0.25,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0212,anthony ferguson was the commissioner of police in jamaica 2018.,False,0.2222222222222222,0.0,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0213,sirius is the nearest star to earth after sun.,False,0.1111111111111111,0.5555555555555556,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0214,eddie dean sang the original song ghost riders in the sky.,False,0.1818181818181818,0.4545454545454546,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0215,the story of mahabharata took place in bharata.,False,0.25,0.0,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0216,lincoln fenner played lincoln in the 2012 film lincoln.,False,0.5,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0217,doberman pinscher was the kind of dog that was petey in the little rascals movie.,False,0.1333333333333333,0.6666666666666667,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0218,macbeth drama in kannada was written by navaratna rama rao.,False,0.2,0.0,0.8,0.4,refutes,faviq,train
+faviq_amb15k_0219,alice nelson was the maid on the brady bunch.,False,0.1111111111111111,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0220,bonds hit the longest home run of all time.,False,0.2222222222222222,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0221,ted's wife died in august 2003 in how i met your mother.,False,0.1818181818181818,0.0,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0222,jeffrey alan gray has developed a cognitive theory of behavior change.,False,0.1818181818181818,0.4545454545454546,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0223,the clairvoyants got second america's got talent 2017.,False,0.1428571428571428,0.7142857142857143,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0224,jawaharlal nehru shifted capital of india from calcutta to delhi.,False,0.2,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0225,brazil lost to colombia in the world cup 2014.,False,0.25,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0226,tropic of cancer and tropic of capricorn are lines of axial tilt.,False,0.1666666666666666,0.0,0.8,0.5,refutes,faviq,train
+faviq_amb15k_0227,subglacial erosion is the type of glacier that forms a u shaped valley.,False,0.1538461538461538,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0228,germany had to pay lost property after ww2.,False,0.25,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0229,giovanni da verrazzano traveled widely throughout the southeastern region of north america from 1539 to 1542.,False,0.0714285714285714,0.3571428571428571,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0230,the first union was formed in the united states on january 1861.,False,0.1818181818181818,0.4545454545454546,0.0,0.4,refutes,faviq,train
+faviq_amb15k_0231,australia national cricket team won the last cricket world cup in 2011.,False,0.2727272727272727,0.4545454545454546,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0232,hope married oliver jones in the bold and the beautiful.,False,0.2,1.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0233,"season 9 of friends came out on september 25, 2003.",False,0.2857142857142857,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0234,james cook was the first documented person to be born on the continent of antarctica.,False,0.1333333333333333,0.3333333333333333,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0235,brazil is the fifa 2014 world cup holder.,False,0.1428571428571428,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0236,shooting guard takes the ball down the court in basketball.,False,0.2,0.5,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0237,pocahontas chose uti in the second movie.,False,0.2857142857142857,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0238,"the movie after the sunset was filmed at toronto, ontario, canada.",False,0.1818181818181818,0.0,0.4,0.0,refutes,faviq,train
+faviq_amb15k_0239,hilux was what the hilux was called in the us after 1976.,False,0.1818181818181818,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0240,hulk hogan has won the intercontinental championship the most.,False,0.3333333333333333,0.5555555555555556,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0241,the lines that join points of equal elevation above the mean sea level are known by the name secant - tangent.,False,0.1,0.5,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0242,"the fcc voted to repeal net neutrality on june 11, 2018.",False,0.1111111111111111,0.0,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0243,twelfth and final season is the newest season of the big bang theory.,False,0.1538461538461538,0.7692307692307693,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0244,rachel and amanda pace played hope on the bold and the beautiful from 2010-2016.,False,0.1538461538461538,0.7692307692307693,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0245,humans first arrived in new zealand in 1769.,False,0.1428571428571428,1.0,0.0,0.4,refutes,faviq,train
+faviq_amb15k_0246,brazil came in at 105 in the world cup 2010.,False,0.125,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0247,hamleys toy shop in london is located at london's holland park.,False,0.1818181818181818,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0248,dr. alban was the original singer of the song hallelujah.,False,0.3,0.5,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0249,the inside of the apple is called skin.,False,0.25,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0250,a year in the life came out in 1984.,False,0.25,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0251,the word 'ferrous' refers to the metal zinc in words not symbols.,False,0.1666666666666666,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0252,depression is what it is called when someone doesn't care about anything.,False,0.0833333333333333,1.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0253,"the last time there was a solar eclipse in the united states was november 25, 2011.",False,0.0714285714285714,0.3571428571428571,0.0,0.4,refutes,faviq,train
+faviq_amb15k_0254,the anti smacking law came in in 2011.,False,0.1428571428571428,0.0,0.0,1.0,refutes,faviq,train
+faviq_amb15k_0255,donald kettl was in charge of the reinventing government project.,False,0.2,0.0,0.5,0.0,refutes,faviq,train
+faviq_amb15k_0256,audrey hepburn was the us actress who starred in cocktail the saint.,False,0.1666666666666666,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0257,daryl mitchell played jennifer love hewitt's husband in ghost whisperer.,False,0.2,0.5,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0258,the declaration of sentiments was inspired by the document north star.,False,0.1818181818181818,0.4545454545454546,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0259,queen wrote i want it all by queen.,False,0.375,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0260,john adams was the first president identified as a democrat.,False,0.2,0.5,0.5,0.0,refutes,faviq,train
+faviq_amb15k_0261,george hainsworth has the most regular season shutouts in nhl history.,False,0.0909090909090909,0.9090909090909092,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0262,0. 3 % of the world population are buddhist.,False,0.1666666666666666,0.0,1.0,0.8,refutes,faviq,train
+faviq_amb15k_0263,peter stuyvesant controlled new york before it became an english colony in 1664.,False,0.1666666666666666,0.4166666666666667,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0264,jillian armenante was the actress that played sue heck on the middle.,False,0.0833333333333333,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0265,green bay packers was the last team to repeat as super bowl champions.,False,0.1538461538461538,1.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0266,the atlanta braves last won the world series in 1914.,False,0.1111111111111111,0.5555555555555556,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0267,soda ash is the main ingredient in table salt.,False,0.2222222222222222,0.5555555555555556,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0268,rick and morty season 3 will be on the network channel [adult swim].,False,0.1666666666666666,0.0,0.4,0.8,refutes,faviq,train
+faviq_amb15k_0269,lyndon b. johnson was president when atomic bombs were dropped.,False,0.2,0.0,0.5,0.8,refutes,faviq,train
+faviq_amb15k_0270,paddy was the dog's name in midsomer murders from series 14 to series 18.,False,0.1666666666666666,0.0,0.4,0.8,refutes,faviq,train
+faviq_amb15k_0271,the last time the us hosted the olympics was 2016.,False,0.1111111111111111,0.5555555555555556,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0272,best - of - three games are in a series in hockey.,False,0.2,0.5,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0273,gal gadot played wonder woman in the 70s tv show.,False,0.2,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0274,flula borg played sven in the santa clarita diet.,False,0.2222222222222222,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0275,the majority of the atp molecules derived from the breakdown of glucose are generated by oxygen.,False,0.0625,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0276,michael cudlitz played detective lupo on law and order.,False,0.2222222222222222,0.0,1.0,1.0,refutes,faviq,train
+faviq_amb15k_0277,richard j. daley was the last republican mayor in chicago.,False,0.1,0.5,0.0,0.4,refutes,faviq,train
+faviq_amb15k_0278,the ancient greeks introduced the earliest belief that life was spontaneously generated from nonliving matter.,False,0.1333333333333333,0.3333333333333333,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0279,mexico city was the name of the aztecs capital city.,False,0.3,0.0,0.4,0.0,refutes,faviq,train
+faviq_amb15k_0280,the earths population reached 1 billion in 2150.,False,0.3333333333333333,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0281,article one of the constitution defines the power of the president.,False,0.1818181818181818,0.0,0.5,0.0,refutes,faviq,train
+faviq_amb15k_0282,imagery / memory is the first stage of the grief reaction response.,False,0.1818181818181818,0.9090909090909092,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0283,british came to india first dutch or english.,False,0.25,0.625,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0284,"the next tokyo ghoul episode is coming out on september 29, 2017.",False,0.2,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0285,you have to be 16 to buy cigarettes in italy.,False,0.2222222222222222,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0286,i love you a bushel and a peck was released on 6 april 2018.,False,0.1666666666666666,0.4166666666666667,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0287,melinda jane messenger was the presenter of the hotel inspector.,False,0.2,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0288,"we go to charles county, maryland from here house md.",False,0.2,0.0,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0289,jim carrey was jojo in horton hears a who.,False,0.3333333333333333,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0290,15 has the record for three pointers in a game ncaa.,False,0.2,0.5,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0291,south africa is the country that has won the most fih hockey men's world cups.,False,0.1333333333333333,0.3333333333333333,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0292,16 episodes were in breaking bad season 3.,False,0.1666666666666666,0.8333333333333334,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0293,freedom of religion retains rights not specifically listed in the constitution.,False,0.1818181818181818,0.0,0.4,0.8,refutes,faviq,train
+faviq_amb15k_0294,dolly parton sang so will i on wonder album.,False,0.3333333333333333,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0295,"series 4 of the flash started on august 12, 2018.",False,0.2857142857142857,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0296,curly died of the three stooges in 1955.,False,0.1428571428571428,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0297,netball started in the commonwealth games in 1995.,False,0.1428571428571428,0.0,0.0,0.4,refutes,faviq,train
+faviq_amb15k_0298,abigail breslin was the girl who played kate in my sister's keeper.,False,0.0833333333333333,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0299,rod woodson holds the nfl record for most tackles in a career.,False,0.0833333333333333,0.4166666666666667,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0300,"the next assassins creed came out on january 12, 2016.",False,0.25,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0301,the first phone with a camera came out in 2008.,False,0.2222222222222222,0.5555555555555556,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0302,"the call of duty: black ops iii first reveal trailer came out on november 6, 2015.",False,0.1428571428571428,0.7142857142857143,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0303,james william marshall was the postmaster general of the united states.,False,0.0909090909090909,0.4545454545454546,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0304,us included affirmations of god in the nation's motto and pledge at gettysburg address.,False,0.1428571428571428,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0305,the last time miami won in foxboro was 2008.,False,0.25,0.625,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0306,andrew pleavin played the devil in tenacious d tribute.,False,0.2222222222222222,0.5555555555555556,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0307,the last time the detroit lions lost on thanksgiving was 2009.,False,0.2,0.5,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0308,the official classification of 1855 was created in victoria.,False,0.125,0.0,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0309,josie loren lopez played cole reyes in i am frankie.,False,0.2,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0310,geraldine sue page did the voice of merida in brave.,False,0.2,0.5,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0311,sam huntington was the guy in the sprint commercial.,False,0.2222222222222222,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0312,the leaning tower of pisa in italy is located behind the cathedral.,False,0.1666666666666666,0.4166666666666667,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0313,spaz lived on planet bellassa in the last book in the universe.,False,0.1666666666666666,0.4166666666666667,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0314,they play for the world cup two times.,False,0.25,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0315,will to power was the original singer of baby i love your way.,False,0.3076923076923077,0.7692307692307693,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0316,senators were the highest officials in the government of the roman republic.,False,0.0833333333333333,0.0,0.5,0.8,refutes,faviq,train
+faviq_amb15k_0317,"the xbox 360 e came out on november 7, 2006.",False,0.1428571428571428,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0318,sally struthers played joey stivic on all in the family.,False,0.4,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0319,glen campbell wrote and produced the song i'm not going to miss you.,False,0.1538461538461538,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0320,rick remender created the twins in age of ultron.,False,0.2222222222222222,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0321,scottish is the biggest ethnic group in uk.,False,0.125,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0322,cheap trick sang i want money back in the 80's.,False,0.2,0.5,0.4,0.0,refutes,faviq,train
+faviq_amb15k_0323,sir michael bonallack has won all four golf majors in one year.,False,0.1666666666666666,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0324,eileen davidson played susan banks on days of our lives in 2018.,False,0.1818181818181818,0.0,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0325,the dell inspiron 15 5000 came out in 2012.,False,0.3333333333333333,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0326,lionel messi scored the most goals in the history of soccer.,False,0.0909090909090909,0.4545454545454546,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0327,"episode 41 of bunk'd came out on april 21, 2017.",False,0.0,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0328,the group for which a marketing program is designed is referred to as the global marketing team.,False,0.1176470588235294,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0329,"the civil right movement took place on january 5, 1968.",False,0.25,0.625,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0330,lorraine crosby sang i don't want to be lonely.,False,0.1111111111111111,0.5555555555555556,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0331,most political machines arose and received the most support at the turn of the century in businesses.,False,0.0588235294117647,0.8823529411764707,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0332,the united states bought the louisiana purchase from napoleon.,False,0.2222222222222222,0.0,0.8,0.5,refutes,faviq,train
+faviq_amb15k_0333,"the john deere golf tournament is being played at moline, illinois.",False,0.0909090909090909,0.0,0.8,0.5,refutes,faviq,train
+faviq_amb15k_0334,the new 1 pound coin came out in august 2018.,False,0.25,0.625,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0335,the seventh amendment to the safe drinking water act was enacted in 2015.,False,0.1666666666666666,0.4166666666666667,0.0,1.0,refutes,faviq,train
+faviq_amb15k_0336,senior high school started in the grade seven in japan.,False,0.1,0.5,0.4,0.0,refutes,faviq,train
+faviq_amb15k_0337,the fallout shelter game takes place in massachusetts.,False,0.25,0.625,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0338,liberation is the goal of meditation for buddhist.,False,0.25,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0339,nine court of appeals are there in georgia.,False,0.25,0.0,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0340,the first gaming console was ever made in 1983.,False,0.25,0.625,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0341,the vast interior rural area of australia is known as the northern territory.,False,0.0769230769230769,0.3846153846153846,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0342,emily ended up with jackson in emily owens md.,False,0.2222222222222222,0.0,0.8,0.4,refutes,faviq,train
+faviq_amb15k_0343,new delhi is the longest railway station in india.,False,0.2222222222222222,0.5555555555555556,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0344,"ice age collision course came out at the sydney film festival on july 22, 2016.",False,0.1538461538461538,0.0,0.0,0.4,refutes,faviq,train
+faviq_amb15k_0345,herbert morse played the fugitive in the original tv series.,False,0.2,0.5,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0346,legolas led the elves at helm's deep.,False,0.0,0.7142857142857143,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0347,priyadarshini chatterjee has won the title of miss india 2017.,False,0.2222222222222222,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0348,mia michaels won the 13th season of so you think you can dance.,False,0.0769230769230769,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0349,"house of cards started on december 4, 2017 in canada.",False,0.25,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0350,you got a friend in me was written in october 2005.,False,0.2,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0351,new colossus was added to statue of liberty in 1883.,False,0.2222222222222222,0.5555555555555556,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0352,the holder of a valid international passport is not entitled to travel to occupied palestine.,False,0.1333333333333333,0.0,1.0,1.0,refutes,faviq,train
+faviq_amb15k_0353,pakistan won 5 medals in olympics 2016.,False,0.2,0.0,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0354,the proceedings of both houses of congress are published in a document called the united states code.,False,0.1176470588235294,0.0,0.8,0.4,refutes,faviq,train
+faviq_amb15k_0355,central park opened to the public in 1885.,False,0.1428571428571428,1.0,0.0,0.4,refutes,faviq,train
+faviq_amb15k_0356,frank herzog is the guy that announces movie trailers.,False,0.1111111111111111,0.5555555555555556,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0357,teddy sheringham was the only player to play for manchester united manchester city liverpool and everton.,False,0.1875,0.3125,0.8,1.0,refutes,faviq,train
+faviq_amb15k_0358,emile hirsch played the vet on the ranch netflix.,False,0.2222222222222222,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0359,"alexandra caroline grey, m.d. portrayed the character who ultimately died in the plane crash at the end of season 8 on grey's.",False,0.0909090909090909,0.4545454545454546,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0360,we will know if the groundhog sees his shadow on groundhog day.,False,0.1666666666666666,0.0,0.4,0.8,refutes,faviq,train
+faviq_amb15k_0361,new episodes of spongebob squarepants aired in 2018.,False,0.1428571428571428,1.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0362,mount kilimanjaro is the highest peak of mountain kenya.,False,0.2222222222222222,0.0,0.8,1.0,refutes,faviq,train
+faviq_amb15k_0363,the prince of saudi arabia was educated at king faisal air college.,False,0.1666666666666666,0.0,0.8,0.5,refutes,faviq,train
+faviq_amb15k_0364,they have an independent judiciary type of government in north korea.,False,0.1818181818181818,0.4545454545454546,1.0,0.0,refutes,faviq,train
+faviq_amb15k_0365,the last name andrade came from portugal.,False,0.1428571428571428,0.7142857142857143,0.8,0.5,refutes,faviq,train
+faviq_amb15k_0366,the ashoka pillar at allahabad provides information about the reign of akbar.,False,0.1666666666666666,0.4166666666666667,0.8,0.5,refutes,faviq,train
+faviq_amb15k_0367,cristiano ronaldo won more la liga titles than messi.,False,0.3333333333333333,0.5555555555555556,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0368,russ titelman produced chaka khan i feel for you.,False,0.3333333333333333,0.5555555555555556,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0369,england won the first cricket world cup in 1975.,False,0.125,0.625,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0370,kristen schaal was the voice of jessie in toy story 2.,False,0.1,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0371,26 episodes are in season 11 of mash.,False,0.1666666666666666,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0372,bhagat singh koshyari was the first chief minister of uttar pradesh.,False,0.1818181818181818,0.4545454545454546,0.8,0.4,refutes,faviq,train
+faviq_amb15k_0373,the moai are located at ahu akivi on easter island.,False,0.2,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0374,the united states flag has 16 stripes.,False,0.0,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0375,homer invaded wirrawee in tomorrow when the war began.,False,0.2222222222222222,0.0,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0376,riggs was 37 when he played king.,False,0.1666666666666666,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0377,the south of ireland became independent from britain on 29 december 1937.,False,0.2,0.5,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0378,gustav mahler conducted the orchestra at the opening of the carnegie hall in 1891.,False,0.0,0.0,0.0,1.0,refutes,faviq,train
+faviq_amb15k_0379,blood goes to the adrenal gland during fight or flight.,False,0.2,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0380,a lee enfield holds 28 rounds.,False,0.4,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0381,the third party system took place in american politics during the 1790s time period.,False,0.1428571428571428,0.0,0.4,0.4,refutes,faviq,train
+faviq_amb15k_0382,alshon jeffery played for the atlanta hawks before the eagles.,False,0.2,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0383,nj transit is located at hoboken terminal in port authority.,False,0.2,0.5,0.8,0.5,refutes,faviq,train
+faviq_amb15k_0384,the infernal devices is the second book in the mortal instruments series.,False,0.25,0.0,0.4,0.0,refutes,faviq,train
+faviq_amb15k_0385,yamuna is the other name of ganga river.,False,0.25,0.625,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0386,wisdom 5:17–20 is the scripture in ephesians that talks about the whole armor of god.,False,0.1428571428571428,0.7142857142857143,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0387,the voting age changed to 18 in 1973.,False,0.3333333333333333,0.0,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0388,china was one of the six main organs of the united nations that was suspended in 1994.,False,0.125,0.3125,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0389,the valentinos sang it's too late to turn back now.,False,0.2,0.5,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0390,warner music group owns the rights to death row records.,False,0.2,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0391,manchester united won the 2015 fa cup final.,False,0.1428571428571428,0.7142857142857143,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0392,tan wee kiong of malaysia won gold medal in badminton in commonwealth games 2018.,False,0.1538461538461538,0.0,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0393,italy won the first football world cup and hosted it.,False,0.2,0.5,0.5,0.0,refutes,faviq,train
+faviq_amb15k_0394,historia ecclesiastica gentis anglorum wrote the ecclesiastical history of the english nation.,False,0.1666666666666666,0.0,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0395,great adventure in jackson nj opened in 1982.,False,0.2857142857142857,0.7142857142857143,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0396,paul mccartney wrote the song those were the days.,False,0.2222222222222222,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0397,"everett bradley performed the song from the 90's called ""i luv u baby"".",False,0.1538461538461538,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0398,congress approves the head of the cabinet departments.,False,0.25,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0399,the arm is the name of your upper arm bone.,False,0.2,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0400,rob bourdon from panorama city wrote the song in the end by linkin park.,False,0.0,0.0,0.8,0.4,refutes,faviq,train
+faviq_amb15k_0401,"luke cage came first, not jessica jones tv series.",False,0.1111111111111111,0.5555555555555556,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0402,atal bihari vajpayee was the prime minister of india who served the shortest term.,False,0.1428571428571428,0.0,0.5,0.0,refutes,faviq,train
+faviq_amb15k_0403,gautama buddha was known as the parrot of india.,False,0.1111111111111111,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0404,the last time the giants got no hit was 1986.,False,0.2222222222222222,0.5555555555555556,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0405,"the united states landed on the moon on july 26, 1971.",False,0.2222222222222222,0.0,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0406,england last got in the semi final of the world cup in 1998.,False,0.1666666666666666,0.8333333333333334,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0407,ben stein played the title role in ferris buellers day off.,False,0.0909090909090909,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0408,the black death started in the uk in 1349.,False,0.25,0.625,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0409,s phase ( synthesis phase ) is the cell life cycle phase in which a cell is highly active and growing.,False,0.2105263157894736,0.5263157894736843,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0410,johnson played harley in harley davidson and the marlboro man.,False,0.3,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0411,colin ferguson played the sheriff on once upon a time.,False,0.1,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0412,"the lodge season 2 is coming out on january 4, 2018.",False,0.125,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0413,"supernatural scooby doo episodes came out on december 21, 2018.",False,0.125,0.625,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0414,"the temperature of vy canis majoris according to a study which derived a luminosity of 430,000 l is 3,650 k.",False,0.0,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0415,sheriff waters was the rich guy's name in annie.,False,0.2222222222222222,0.5555555555555556,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0416,"the suite life of zack and cody came out on march 25, 2011.",False,0.1818181818181818,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0417,pakistan became the member of uno in 1945.,False,0.1428571428571428,0.0,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0418,the apocrypha was taken out of the bible in 538 bce.,False,0.2,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0419,"the internet was introduced in the philippines on november 28, 1928.",False,0.2222222222222222,0.0,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0420,blue-green algae get their energy from carbohydrate molecules.,False,0.1111111111111111,1.0,1.0,1.0,refutes,faviq,train
+faviq_amb15k_0421,woman's christian temperance union was instrumental in getting the 1956 georgia state flag changed.,False,0.1538461538461538,0.0,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0422,mary milne was the girl in more than you know song.,False,0.1818181818181818,0.4545454545454546,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0423,in 1939 germany agreed to sign a non-aggression pact with japan.,False,0.1818181818181818,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0424,paulette goddard played the female lead in the 1942 film casablanca.,False,0.1,0.5,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0425,the sun is near the star regulus (alpha leo) on the day of the year june.,False,0.125,0.625,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0426,the last time that peru went to the world cup was 1985.,False,0.0909090909090909,0.4545454545454546,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0427,jules bledsoe sang old man river in the film showboat.,False,0.2,0.5,0.0,0.4,refutes,faviq,train
+faviq_amb15k_0428,construction started on the transcontinental railroad in 1865.,False,0.1428571428571428,0.0,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0429,"assassin's creed origins came out worldwide on june 11, 2017.",False,0.125,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0430,jaimie lauren alexander was the little girl in sia videos.,False,0.1,0.5,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0431,the french revolution took place in 1789.,False,0.1666666666666666,0.0,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0432,far east movement sang i just want to use your love.,False,0.1818181818181818,0.9090909090909092,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0433,yes sang the song if i could turn back the hands of time.,False,0.1538461538461538,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0434,antonio guterres has been elected next president of united nations 2018.,False,0.1,0.0,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0435,"4th generation intel processors came out on august 8, 2008.",False,0.25,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0436,the eiffel tower was built in france between 1928 and 1935.,False,0.1111111111111111,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0437,beth malone played julie on gimme a break.,False,0.125,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0438,the first sonic drive in was located at san francisco.,False,0.1,0.5,0.4,0.5,refutes,faviq,train
+faviq_amb15k_0439,the concept of ensuring inventory of beer (volume and sku's) is known as inventory management.,False,0.2,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0440,39 hungry jack's stores are in australia.,False,0.5,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0441,cross country skiing was added to the olympics in 1985.,False,0.2222222222222222,0.0,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0442,the pogues & the dubliners sang burning bridges in kelly's heroes.,False,0.2,0.0,0.8,0.5,refutes,faviq,train
+faviq_amb15k_0443,argentina won its first fifa world cup in 1986 fifa world cup.,False,0.1818181818181818,0.4545454545454546,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0444,kissing gouramis are the kind of fish that live in salt water.,False,0.0833333333333333,0.8333333333333334,0.0,1.0,refutes,faviq,train
+faviq_amb15k_0445,volontov was the actual mole in red sparrow.,False,0.25,0.625,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0446,the set of frequencies produced by an excited state atom is called its energy levels.,False,0.1333333333333333,0.3333333333333333,1.0,1.0,refutes,faviq,train
+faviq_amb15k_0447,social grant started in south africa in 1994.,False,0.2857142857142857,0.7142857142857143,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0448,12 senators are there per state in the us.,False,0.25,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0449,otto graham was the nfl coach who has the best combined regular season and playoff winning percentage in nfl history.,False,0.15,0.75,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0450,the story of jonah is in the book home game.,False,0.2,0.5,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0451,delaware is the smallest state in northeast region.,False,0.25,0.0,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0452,the referee holds the ball for the field goal kicker.,False,0.2,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0453,chile is the south american country that connects to north america.,False,0.0909090909090909,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0454,the word masjid (mosque) literally means a place of main mosque.,False,0.2727272727272727,0.4545454545454546,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0455,the character rizwan khan suffers from disabled syndrome in my name is khan.,False,0.1538461538461538,1.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0456,san polo is the name of the square in venice italy.,False,0.1818181818181818,0.0,0.4,0.0,refutes,faviq,train
+faviq_amb15k_0457,felix frankfurter was the longest serving supreme court justice.,False,0.2222222222222222,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0458,tod hackett was originally from alaska in day of the locust.,False,0.1818181818181818,0.0,0.8,0.5,refutes,faviq,train
+faviq_amb15k_0459,14 episodes of the sinner have aired.,False,0.1666666666666666,0.8333333333333334,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0460,marty stuart wrote brother love's traveling salvation show.,False,0.25,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0461,midnight texas season 1 had 12 episodes.,False,0.4,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0462,sweden won the world junior hockey championship 2018.,False,0.1428571428571428,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0463,the first mobile phone was sold to the public in 1956.,False,0.2,1.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0464,united nations high commissioner for human rights addressed at nairobi.,False,0.5,1.0,0.8,0.4,refutes,faviq,train
+faviq_amb15k_0465,sophia bush played the school nurse in hannah montana forever.,False,0.3,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0466,exterminator was the name of the horse in steptoe and son.,False,0.0909090909090909,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0467,last chance u season 3 took place in los angeles.,False,0.1111111111111111,0.5555555555555556,0.8,0.5,refutes,faviq,train
+faviq_amb15k_0468,simon and garfunkel played in central park late in the evening.,False,0.1818181818181818,0.9090909090909092,0.4,0.5,refutes,faviq,train
+faviq_amb15k_0469,bbc produces who do you think you are.,False,0.25,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0470,courtney love immortalized the saying diamonds are a girl's best friend.,False,0.0909090909090909,0.9090909090909092,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0471,exocytosis is the type of ion channel that is necessary for the function of the axon and the axon terminal.,False,0.15,0.25,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0472,route 66 started at newport news on the west coast.,False,0.1111111111111111,0.0,0.8,0.4,refutes,faviq,train
+faviq_amb15k_0473,dave buzzotta played daniel in the bible mini series.,False,0.5555555555555556,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0474,better call saul came first.,False,0.2,1.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0475,thermolysin is the factor that is responsible for stabilizing a soluble firbrin monomer into an insoluble clot.,False,0.1176470588235294,0.2941176470588235,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0476,channel zero no end house was filmed in canada.,False,0.3333333333333333,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0477,"the movie truthor dare came out on september 13, 2018.",False,0.25,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0478,marguerite c. moreau played suzie in the marvelous mrs maisel.,False,0.2,0.5,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0479,thomas morgan woodward played the town drunk on the andy griffith show.,False,0.1666666666666666,0.4166666666666667,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0480,national allied publications became dc comics from 1938 to 2011.,False,0.375,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0481,michael jackson has the most grammy nominations as an artist.,False,0.2,0.5,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0482,16 horses were in the preakness race.,False,0.1666666666666666,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0483,"boku no hero academia movie blu ray release date was on august 3, 2017.",False,0.1666666666666666,0.4166666666666667,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0484,ishan kishan was the 37th captain of u19 indian cricket team.,False,0.1818181818181818,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0485,lorraine bracco played beverly lasalle on all in the family.,False,0.2,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0486,christel adnana mina khalil played the queen in victoria and abdul.,False,0.1818181818181818,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0487,the bat cricket ball is used in test matches in india.,False,0.1818181818181818,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0488,a. p. j. abdul kalam was the president of india who inaugurated the birla planetarium.,False,0.1333333333333333,0.0,0.5,0.0,refutes,faviq,train
+faviq_amb15k_0489,sam cooke wrote send a message to my heart.,False,0.2222222222222222,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0490,the significance of april 27 1994 in south africa was nelson mandela.,False,0.1,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0491,donald trump was the last american president to serve in the military.,False,0.1666666666666666,0.8333333333333334,0.5,0.8,refutes,faviq,train
+faviq_amb15k_0492,the population size of south africa is 400.,False,0.2857142857142857,0.0,1.0,0.0,refutes,faviq,train
+faviq_amb15k_0493,northern rhodesia became a british protectorate in 1930.,False,0.1428571428571428,0.0,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0494,the last time the dodgers and yankees played the world series was 1959 world series.,False,0.1428571428571428,0.3571428571428571,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0495,"season 5 episode 11 of steven universe is coming out on december 1, 2017.",False,0.2,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0496,opus iii sang it's like rain on your wedding day.,False,0.2,0.5,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0497,"bendy and the ink machine chapter 5 will be released on june 27, 2017.",False,0.1818181818181818,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0498,"the amount of light reflected from the front surface of common window glass is about 10, 000 lux.",False,0.0625,0.9375,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0499,romano-britains withdrew roman troops from britain.,False,0.4285714285714285,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0500,give me that old time religion was written in 1982.,False,0.2222222222222222,0.5555555555555556,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0501,mars and venus are the two minor planets of our solar system that have the most eccentric orbits.,False,0.1111111111111111,0.8333333333333334,0.0,1.0,refutes,faviq,train
+faviq_amb15k_0502,don henley sang the song one of these nights.,False,0.2222222222222222,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0503,university of south carolina started playing football in 1983.,False,0.25,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0504,the flags on hershey kisses are called christmas bells.,False,0.2222222222222222,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0505,"mama mia 2 came out throughout the uk on july 16, 2018.",False,0.0,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0506,justin gatlin won the 100 meter dash in the 2016 olympics.,False,0.1111111111111111,0.0,0.0,1.0,refutes,faviq,train
+faviq_amb15k_0507,the dxl frisco bowl is being played at louisiana tech.,False,0.3,0.0,0.8,0.5,refutes,faviq,train
+faviq_amb15k_0508,"the population of the sei whale is 1, 393 and 2, 248.",False,0.25,0.0,1.0,0.0,refutes,faviq,train
+faviq_amb15k_0509,you find goldfish in the wild in domesticated wild carp.,False,0.4,1.0,0.8,0.4,refutes,faviq,train
+faviq_amb15k_0510,booking is the meaning of a yellow card in fifa soccer if a player has already been shown a yellow card.,False,0.1428571428571428,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0511,the term going to hell in a handbasket came from united states.,False,0.1666666666666666,0.0,0.8,0.4,refutes,faviq,train
+faviq_amb15k_0512,purple guy was the main character in five nights at freddy's.,False,0.1818181818181818,0.9090909090909092,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0513,mondelez international is the owner of the brand bape.,False,0.1111111111111111,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0514,"bella's mom lived at lanford, illinois in twilight.",False,0.25,0.0,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0515,anne dorval played jean valjean in les miserables 25th anniversary.,False,0.0,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0516,"the minnesota vikings have been in 1970, 1974, 1975, and 1977 super bowls.",False,0.1111111111111111,0.5555555555555556,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0517,vincent d'onofrio played amy's brother peter on everybody loves raymond.,False,0.2,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0518,"the population of pinellas county florida is 1, 478, 212.",False,0.1428571428571428,0.0,1.0,0.5,refutes,faviq,train
+faviq_amb15k_0519,n. gopalaswami ayyangar was the chief minister of kpk after the election of 1946.,False,0.0769230769230769,0.0,0.0,1.0,refutes,faviq,train
+faviq_amb15k_0520,the british government ministry created the quote keep calm and carry on.,False,0.1666666666666666,0.4166666666666667,0.5,0.4,refutes,faviq,train
+faviq_amb15k_0521,12 us athletes were in the 2018 winter games.,False,0.1428571428571428,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0522,steam - convection is the method of cookery that is used to cook cakes and scones.,False,0.1333333333333333,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0523,"in the acronym soap, the s stands for preeya kalidas.",False,0.1,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0524,the samsung galaxy s3 came out in 2016.,False,0.2857142857142857,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0525,the preamble to the constitution of india was amended in 1973.,False,0.2,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0526,nadal has won the 2016 australian open men's single title.,False,0.2222222222222222,1.0,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0527,the hall effect is the property used to identify the electric charge on the object.,False,0.1333333333333333,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0528,mamma mia! is the name of the hotel in mamma mia.,False,0.3636363636363636,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0529,moose played eddie on the tv show frasier after.,False,0.2222222222222222,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0530,the upper chamber of the georgia general assembly consists of 15 members.,False,0.1818181818181818,0.4545454545454546,0.8,0.4,refutes,faviq,train
+faviq_amb15k_0531,"the movie a shine of rainbows was filmed at austin, texas.",False,0.1818181818181818,0.0,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0532,sex and the city tv show was filmed at melrose place.,False,0.1818181818181818,0.0,0.8,0.4,refutes,faviq,train
+faviq_amb15k_0533,darwin published geological observations on the volcanic islands in 1877.,False,0.2222222222222222,0.0,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0534,p. v. narasimha rao was the first prime minister of india.,False,0.1818181818181818,0.4545454545454546,0.5,0.0,refutes,faviq,train
+faviq_amb15k_0535,"the seating capacity of mercedes-benz stadium is around 41, 000.",False,0.2222222222222222,0.5555555555555556,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0536,fakhruddin ali ahmed was the first acting president of india.,False,0.1,0.5,0.5,0.0,refutes,faviq,train
+faviq_amb15k_0537,us came off the gold standard in 1862.,False,0.2857142857142857,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0538,antoine daniel has the most subscribers on youtube.,False,0.125,0.625,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0539,kendrick lamar won grammy for album of the year 2017.,False,0.1111111111111111,0.0,0.0,0.8,refutes,faviq,train
+faviq_amb15k_0540,wilt chamberlain has the highest free throw percentage in nba history.,False,0.1818181818181818,0.4545454545454546,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0541,shakespears sister sang you're sixteen you're beautiful and you're mine.,False,0.2,0.5,0.8,0.0,refutes,faviq,train
+faviq_amb15k_0542,fortnite battle royale came out pc in december 2017.,False,0.25,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0543,has the largest twitter following in the world.,False,0.25,0.625,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0544,el salvador started using the dollar in 1932.,False,0.1428571428571428,0.0,0.0,0.5,refutes,faviq,train
+faviq_amb15k_0545,"mr eko died in 23rd psalm "" "" is the tenth episode of lost.",False,0.1666666666666666,0.0,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0546,exodus is the first 5 books of moses.,False,0.1428571428571428,0.7142857142857143,0.8,0.8,refutes,faviq,train
+faviq_amb15k_0547,"season 2 attack on titan will be dubbed on september 26, 2018.",False,0.2222222222222222,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0548,the canon 7d mark ii came out in mid - 2012.,False,0.2222222222222222,0.0,0.0,0.0,refutes,faviq,train
+faviq_amb15k_0549,pac - man is the most popular arcade game of all time.,True,0.0909090909090909,1.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0550,randy meisner sang take it to the limit in the eagles.,True,0.0909090909090909,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0551,clement did the voice of the giant crab in moana.,True,0.2,0.5,0.8,0.0,supports,faviq,train
+faviq_amb15k_0552,willie wonka and the chocolate factory came out in 1971.,True,0.2222222222222222,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0553,the house of representatives has the sole power of impeachment constitution.,True,0.1818181818181818,0.4545454545454546,0.8,0.8,supports,faviq,train
+faviq_amb15k_0554,emilia clarke played the dragon queen from game of thrones.,True,0.2,0.5,0.8,0.0,supports,faviq,train
+faviq_amb15k_0555,apple was the wealthiest publicly held company in the world in 2015 based on market cap.,True,0.0666666666666666,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0556,"the constitution of the united states was created on september 17, 1787.",True,0.2,0.0,0.0,0.4,supports,faviq,train
+faviq_amb15k_0557,steve carlisle sang the opening song on wkrp in cincinnati.,True,0.2,0.0,0.8,0.5,supports,faviq,train
+faviq_amb15k_0558,"the movie the star is coming out on november 17, 2017.",True,0.1111111111111111,0.5555555555555556,0.0,0.0,supports,faviq,train
+faviq_amb15k_0559,"the voting age was lowered to 18 on march 23, 1971.",True,0.25,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0560,"bernard watson was the first performance on live aid at john f. kennedy stadium, prior to the first musical act.",True,0.1,0.75,0.8,0.5,supports,faviq,train
+faviq_amb15k_0561,the spanish first found a permanent settlement at cumaná in venezuela.,True,0.1818181818181818,0.4545454545454546,0.8,0.0,supports,faviq,train
+faviq_amb15k_0562,daylight savings time was established in the united states in 1918.,True,0.2,0.0,0.0,0.4,supports,faviq,train
+faviq_amb15k_0563,"the white house was located at washington, d.c. in 1865.",True,0.2,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0564,samm hodges did the voice for martin the dog on downward dog.,True,0.25,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0565,the designation of functionary qualifies a person to get to lie in state at capitol.,True,0.1333333333333333,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0566,the property of a liquid that causes small drops to be spherical is called surface tension.,True,0.125,0.3125,0.8,0.0,supports,faviq,train
+faviq_amb15k_0567,20-134 is the worst season record in mlb history in terms of wins/losses.,True,0.1538461538461538,0.7692307692307693,0.8,0.8,supports,faviq,train
+faviq_amb15k_0568,karen horney is often considered the first feminist psychologist.,True,0.2222222222222222,0.5555555555555556,0.8,0.0,supports,faviq,train
+faviq_amb15k_0569,there will be seven episodes in game of thrones season 7.,True,0.2,0.5,0.8,0.0,supports,faviq,train
+faviq_amb15k_0570,putative fossilized microorganisms were the first life forms to appear on earth.,True,0.0833333333333333,0.8333333333333334,0.8,0.8,supports,faviq,train
+faviq_amb15k_0571,daveigh chase did the voice of lilo in lilo and stitch.,True,0.2727272727272727,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0572,swaziland is the african country that has the highest rate of hiv.,True,0.1666666666666666,0.0,0.5,0.5,supports,faviq,train
+faviq_amb15k_0573,sean penn won the oscar for best actor in 2009.,True,0.1111111111111111,0.5555555555555556,0.0,0.8,supports,faviq,train
+faviq_amb15k_0574,daryl sabara voiced hero boy in the polar express.,True,0.2222222222222222,1.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0575,star trek discovery fits into the star trek timeline at 2256.,True,0.3,1.0,0.0,0.8,supports,faviq,train
+faviq_amb15k_0576,linda was the wife's name in bob's burgers.,True,0.125,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0577,diary of a wimpy kid cast 2017 rodrick was played by charlie wright.,True,0.1666666666666666,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0578,"episode 130 of dbz came out on march 18, 2018.",True,0.1428571428571428,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0579,himadri station was the name of india's first arctic research centre.,True,0.1818181818181818,0.4545454545454546,0.8,0.0,supports,faviq,train
+faviq_amb15k_0580,palatine uvula is the small tongue at back of throat.,True,0.1,0.5,0.0,0.4,supports,faviq,train
+faviq_amb15k_0581,american rock band the killers sang i got soul but i'm not a soldier.,True,0.1428571428571428,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0582,david thewlis was the actor that played adult professor remus lupin in the harry potter film series.,True,0.1176470588235294,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0583,daniel day - lewis won the most academy awards for best actor.,True,0.1818181818181818,0.9090909090909092,0.8,0.8,supports,faviq,train
+faviq_amb15k_0584,karl landsteiner figured out a way to determine the type of blood.,True,0.0833333333333333,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0585,"new episodes of blue bloods started on december 1, 2017.",True,0.25,1.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0586,bryan adams sang have you ever really loved a woman.,True,0.2,1.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0587,bill bixby played bruce banner in the hulk tv series.,True,0.1,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0588,admiral fukyama was the guy with the basket on his head in legion.,True,0.1538461538461538,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0589,usc ( 12 ) has the most college baseball national championships.,True,0.25,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0590,"the new magic the gathering set is coming out on october 5, 2018.",True,0.1818181818181818,0.9090909090909092,0.0,0.0,supports,faviq,train
+faviq_amb15k_0591,the last trip to the moon was made on 14 december 2013.,True,0.1,0.5,0.0,0.8,supports,faviq,train
+faviq_amb15k_0592,"about 26,400 subway restaurants are there in the us.",True,0.125,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0593,ella fitzgerald was the first black woman to win a grammy.,True,0.0909090909090909,1.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0594,game of thrones season 7 first episode length is 59.,True,0.375,1.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0595,mitsui is the largest manufacturer in the world.,True,0.125,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0596,brett dier played dillon / prince seigfried in barbie in the pink shoes.,True,0.1666666666666666,0.4166666666666667,0.0,0.0,supports,faviq,train
+faviq_amb15k_0597,antoine griezmann scored the most goals in euro 2016.,True,0.125,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0598,the first nuclear power stations were established in india at trombay.,True,0.1818181818181818,0.4545454545454546,0.4,0.0,supports,faviq,train
+faviq_amb15k_0599,kyle chandler played brooks in the movie game night.,True,0.2222222222222222,0.5555555555555556,0.8,0.0,supports,faviq,train
+faviq_amb15k_0600,american colonial society started the independence movement in the colonies.,True,0.2,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0601,"the treaty of fort laramie was signed on april 29, 1868.",True,0.2222222222222222,0.0,0.0,0.5,supports,faviq,train
+faviq_amb15k_0602,the men's super g course is 350 -- 650 m long.,True,0.125,1.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0603,thurl ravenscroft sang your a mean one mr. grinch.,True,0.2222222222222222,0.5555555555555556,0.8,0.0,supports,faviq,train
+faviq_amb15k_0604,lesean mccoy played for the buffalo bills nfl team from 2015-2018.,True,0.1,0.0,0.0,0.5,supports,faviq,train
+faviq_amb15k_0605,china anne mcclain played the youngest daughter in black lightning.,True,0.2,0.5,0.8,0.0,supports,faviq,train
+faviq_amb15k_0606,"the live shows started on agt on august 14, 2018.",True,0.125,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0607,"hurricane katrina hit gulfport, mississippi in the us.",True,0.25,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0608,panic! at the disco was the original singer of i write sins not tragedies.,True,0.1428571428571428,0.3571428571428571,0.8,0.0,supports,faviq,train
+faviq_amb15k_0609,the last time the colts made it to the playoffs was 2014.,True,0.0909090909090909,0.4545454545454546,0.0,0.8,supports,faviq,train
+faviq_amb15k_0610,abraham lincoln was the first president to be shot in office.,True,0.0909090909090909,0.4545454545454546,0.5,0.8,supports,faviq,train
+faviq_amb15k_0611,the last time unc was ranked in football was 2015.,True,0.2222222222222222,0.5555555555555556,0.0,0.8,supports,faviq,train
+faviq_amb15k_0612,kerri smith played the nun in the jesse stone movies.,True,0.1,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0613,john bender was the criminal's name in the breakfast club.,True,0.1,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0614,stanley tucci played mr harvey in the lovely bones.,True,0.2222222222222222,0.5555555555555556,0.8,0.0,supports,faviq,train
+faviq_amb15k_0615,levi off of raven's home was 9 - year - old.,True,0.125,0.625,0.8,0.0,supports,faviq,train
+faviq_amb15k_0616,china has the next winter olympics in 2022.,True,0.2857142857142857,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0617,the perks of being a wallflower took place in pittsburgh suburb.,True,0.1818181818181818,0.0,0.4,0.5,supports,faviq,train
+faviq_amb15k_0618,danny williams had a number one hit with moon river.,True,0.2,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0619,ganges - brahmaputra delta is the delta formed by ganga and brahmaputra.,True,0.4545454545454545,0.0,0.8,0.5,supports,faviq,train
+faviq_amb15k_0620,dierks bentley went to high school at the lawrenceville school.,True,0.1,0.5,0.8,0.5,supports,faviq,train
+faviq_amb15k_0621,the pokemon franchise has made est. $85 billion.,True,0.2857142857142857,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0622,the max amount of michelin stars is three.,True,0.5,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0623,the philadelphia eagles started playing football in 1933.,True,0.1428571428571428,0.0,0.0,0.4,supports,faviq,train
+faviq_amb15k_0624,it takes the earth 365.256 days to orbit the sun.,True,0.2222222222222222,0.0,0.4,0.8,supports,faviq,train
+faviq_amb15k_0625,india won the most medals in the 2012 summer olympics.,True,0.1111111111111111,0.5555555555555556,0.0,0.0,supports,faviq,train
+faviq_amb15k_0626,abraham married his half sister in the bible.,True,0.25,1.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0627,football is the number one sport in the usa.,True,0.1111111111111111,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0628,bill paxton played mae's dad in the circle.,True,0.25,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0629,at world's end was the third movie from the pirates of the caribbean movies to come out.,True,0.0588235294117647,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0630,"the haves and have not returned on may 1, 2018.",True,0.375,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0631,jeff hornacek was the coach of the ny knicks.,True,0.2222222222222222,0.0,0.8,0.5,supports,faviq,train
+faviq_amb15k_0632,the new season of greenhouse academy started in march 2018.,True,0.2222222222222222,0.5555555555555556,0.0,0.0,supports,faviq,train
+faviq_amb15k_0633,hannibal buress played the gym teacher in spiderman homecoming.,True,0.2222222222222222,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0634,the dots on a domino are called spots.,True,0.25,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0635,the raiders have won the superbowl 3 times.,True,0.2857142857142857,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0636,first lieutenant israel greene was the man in charge of the us military at harper's ferry.,True,0.0625,0.625,0.8,0.0,supports,faviq,train
+faviq_amb15k_0637,us congress declared war 5 times for separate wars.,True,0.375,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0638,texting and driving started to become a problem in the early 2000s.,True,0.0833333333333333,0.4166666666666667,0.5,0.0,supports,faviq,train
+faviq_amb15k_0639,the last time philadelphia eagles were in the super bowl was 2017.,True,0.0909090909090909,0.9090909090909092,0.0,0.8,supports,faviq,train
+faviq_amb15k_0640,season 3 episode 11 was the little house on the prairie christmas blizzard episode.,True,0.0833333333333333,0.4166666666666667,0.8,1.0,supports,faviq,train
+faviq_amb15k_0641,marks and spencer started accepting credit cards in 2001.,True,0.25,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0642,the president of india gave oath to chief minister of delhi.,True,0.1818181818181818,0.0,0.5,0.0,supports,faviq,train
+faviq_amb15k_0643,30 pilgrims were on the pilgrimage in the canterbury tales.,True,0.2222222222222222,0.0,0.8,0.4,supports,faviq,train
+faviq_amb15k_0644,the first fleet left from england on 13 may 1787.,True,0.25,0.625,0.0,0.5,supports,faviq,train
+faviq_amb15k_0645,the first battle of panipat was fought between babar and ibrahim lodi in north india.,True,0.1333333333333333,0.3333333333333333,0.8,0.0,supports,faviq,train
+faviq_amb15k_0646,the windsors came to the throne on 17 july 1917.,True,0.125,0.0,0.0,1.0,supports,faviq,train
+faviq_amb15k_0647,despacito has the most views on youtube 2017.,True,0.2857142857142857,0.7142857142857143,0.0,0.0,supports,faviq,train
+faviq_amb15k_0648,us went off the silver standard in 1873.,True,0.2857142857142857,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0649,the song grandma got run over in 1979.,True,0.2857142857142857,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0650,35 to 40 hours are needed for a full time job.,True,0.2222222222222222,0.5555555555555556,0.8,0.0,supports,faviq,train
+faviq_amb15k_0651,more than 12 percent of the country lives in california.,True,0.1111111111111111,0.5555555555555556,0.8,0.0,supports,faviq,train
+faviq_amb15k_0652,invasion of grenada was the shortest war in us history.,True,0.2,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0653,"the legend of the fall was filmed at morley, alberta.",True,0.2,0.5,0.8,0.5,supports,faviq,train
+faviq_amb15k_0654,"the capacity of the apollo theater is 1,506.",True,0.1428571428571428,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0655,at least seven players are on the line of scrimmage in american football.,True,0.1538461538461538,0.3846153846153846,0.8,0.8,supports,faviq,train
+faviq_amb15k_0656,airing of the tv documentary series vikings took place in 2012.,True,0.2,0.0,0.0,0.8,supports,faviq,train
+faviq_amb15k_0657,the philippine american war took place in philippines.,True,0.125,0.0,0.4,0.5,supports,faviq,train
+faviq_amb15k_0658,the old kingdom of egypt is known for pyramids.,True,0.2222222222222222,0.5555555555555556,0.8,0.5,supports,faviq,train
+faviq_amb15k_0659,olivia rose olson played joanna in the movie love actually.,True,0.2,1.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0660,jerry goldsmith composed the music for 2001 a space odyssey.,True,0.2222222222222222,0.5555555555555556,0.0,0.0,supports,faviq,train
+faviq_amb15k_0661,ed bruce sang the song mama don't let your babies grow up to be cowboys.,True,0.1333333333333333,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0662,stephen elliott played the police chief in beverly hills cop.,True,0.2,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0663,23 episodes were in season 1 of desperate housewives.,True,0.1428571428571428,0.7142857142857143,0.8,0.0,supports,faviq,train
+faviq_amb15k_0664,the civil war was fought in american from 1861 to 1865.,True,0.2222222222222222,0.0,0.0,0.5,supports,faviq,train
+faviq_amb15k_0665,the new 2ds xl came out on 28 july 2017.,True,0.0,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0666,england has won the six nations the most.,True,0.25,0.625,0.8,0.5,supports,faviq,train
+faviq_amb15k_0667,hans zimmer wrote the music to the lion king.,True,0.2222222222222222,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0668,68 -- 72 is a 32 bra size in cm.,True,0.3333333333333333,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0669,the movie rudolph the red nose reindeer was made in 1964.,True,0.1,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0670,2 wild card teams made the nfl playoffs.,True,0.2857142857142857,0.7142857142857143,0.8,0.8,supports,faviq,train
+faviq_amb15k_0671,rajendra prasad became the first president of free india.,True,0.2222222222222222,1.0,0.5,0.0,supports,faviq,train
+faviq_amb15k_0672,the youngest age you can get a driver's permit is 14.,True,0.2,0.0,0.4,0.8,supports,faviq,train
+faviq_amb15k_0673,"santa clause coming to town was made on october 24, 1934.",True,0.1111111111111111,0.0,0.0,0.8,supports,faviq,train
+faviq_amb15k_0674,the christian biblical canons decided what would be in the bible.,True,0.0909090909090909,0.0,0.0,0.8,supports,faviq,train
+faviq_amb15k_0675,tiana was the princess's name in the princess and the frog.,True,0.1818181818181818,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0676,the us ambassador lives at winfield house in london.,True,0.1111111111111111,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0677,"the last time ohio state beat usc in college football was december 29, 2017.",True,0.1666666666666666,0.4166666666666667,0.0,1.0,supports,faviq,train
+faviq_amb15k_0678,alan christie wilson was the lead singer of canned heat.,True,0.2,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0679,mikasa was the female titan in attack on titan.,True,0.2222222222222222,0.5555555555555556,0.8,0.8,supports,faviq,train
+faviq_amb15k_0680,michael jackson played the scarecrow in the wiz (all black wiz of oz).,True,0.1538461538461538,0.3846153846153846,0.8,0.8,supports,faviq,train
+faviq_amb15k_0681,"dubai is located on the body of water, persian gulf.",True,0.1,0.0,0.8,0.5,supports,faviq,train
+faviq_amb15k_0682,mount kirikite is the smallest mountain in the philippines.,True,0.2222222222222222,0.0,0.8,0.5,supports,faviq,train
+faviq_amb15k_0683,hague convention abolished the requirement of legalization countries with the apostille convention.,True,0.1666666666666666,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0684,47 meters down came in theaters on june 2017.,True,0.2857142857142857,0.7142857142857143,0.0,0.0,supports,faviq,train
+faviq_amb15k_0685,kaki king was playing the guitar in august rush.,True,0.3333333333333333,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0686,"the new tv series young sheldon started on november 2, 2017.",True,0.1111111111111111,1.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0687,jin yuzhang is the current heir to the chinese throne.,True,0.1,0.5,0.8,0.8,supports,faviq,train
+faviq_amb15k_0688,the leaning tower of pisa is situated at the italian city of pisa.,True,0.1538461538461538,0.0,0.0,0.5,supports,faviq,train
+faviq_amb15k_0689,"the new episode of lucifer came out on january 22, 2018.",True,0.1111111111111111,0.5555555555555556,0.0,0.0,supports,faviq,train
+faviq_amb15k_0690,d. w. griffith produced the 1915 movie birth of a nation.,True,0.2,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0691,the repetition of a musical pattern where sounds or sequences are often repeated is known as restatement.,True,0.1176470588235294,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0692,nell williams played the adolescent queen cersei on game of thrones.,True,0.1818181818181818,0.4545454545454546,0.8,0.0,supports,faviq,train
+faviq_amb15k_0693,"the university of kentucky is located at lexington, kentucky.",True,0.3333333333333333,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0694,danny elfman wrote the songs for the nightmare before christmas.,True,0.2,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0695,the roman catholic bible has 73 books.,True,0.3333333333333333,0.8333333333333334,0.8,0.8,supports,faviq,train
+faviq_amb15k_0696,"voltron season 8 came out on netflix on december 14, 2018.",True,0.125,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0697,the red fox originally came from eurasia.,True,0.2857142857142857,0.0,0.8,0.5,supports,faviq,train
+faviq_amb15k_0698,johannes gutenberg developed a method of printing that greatly stimulated the growth of literacy.,True,0.0714285714285714,0.3571428571428571,0.8,0.8,supports,faviq,train
+faviq_amb15k_0699,the sydney harbour bridge was paid off in 1988.,True,0.25,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0700,hurricane maria pathed through puerto rico on september 20.,True,0.25,0.0,0.0,0.5,supports,faviq,train
+faviq_amb15k_0701,the first superman movie came out in 1978.,True,0.1428571428571428,0.7142857142857143,0.0,0.0,supports,faviq,train
+faviq_amb15k_0702,"game of thrones season 7 was released on july 16, 2017.",True,0.25,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0703,lebron james joined the cleveland cavaliers for the 2nd time in 2014.,True,0.1818181818181818,0.0,0.0,0.5,supports,faviq,train
+faviq_amb15k_0704,article three of the us constitution established the judicial branch.,True,0.2,0.0,0.4,0.0,supports,faviq,train
+faviq_amb15k_0705,plato was a famous user of the socratic method.,True,0.1111111111111111,0.5555555555555556,0.8,0.0,supports,faviq,train
+faviq_amb15k_0706,melody thomas scott played nikki on the young and the restless.,True,0.1818181818181818,0.9090909090909092,0.8,0.8,supports,faviq,train
+faviq_amb15k_0707,the first underwater cable was laid beneath the english channel in 1850.,True,0.1818181818181818,0.4545454545454546,0.0,0.5,supports,faviq,train
+faviq_amb15k_0708,the war on poverty was a policy and slogan used in great society.,True,0.1538461538461538,0.3846153846153846,0.5,0.5,supports,faviq,train
+faviq_amb15k_0709,the term dark ages came from italian scholar petrarch.,True,0.2222222222222222,1.0,0.8,0.4,supports,faviq,train
+faviq_amb15k_0710,"the name united states of america was first used on september 9, 1776.",True,0.1818181818181818,0.4545454545454546,0.0,0.0,supports,faviq,train
+faviq_amb15k_0711,"more than 1,000 chemicals are in a cup of coffee.",True,0.1111111111111111,0.5555555555555556,0.8,0.0,supports,faviq,train
+faviq_amb15k_0712,the new still game series started in late 2018.,True,0.25,1.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0713,kirby grant played sky king in the tv series.,True,0.2222222222222222,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0714,scorched earth was the first dlc expansion for ark.,True,0.2222222222222222,0.5555555555555556,0.8,0.0,supports,faviq,train
+faviq_amb15k_0715,"17 official countries are there in west africa, if you include the united kingdom overseas territory of saint helena, ascension and tristan da cunha.",True,0.0434782608695652,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0716,amazon started selling things other than books in 1998.,True,0.125,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0717,the federal government established a probation system for u.s. district courts in 1908.,True,0.1538461538461538,0.0,0.0,0.4,supports,faviq,train
+faviq_amb15k_0718,"the reboot of charmed came out on october 14, 2018.",True,0.25,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0719,stewart drove the home depot car in nascar.,True,0.375,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0720,gene barry played bat masterson on the tv show.,True,0.2222222222222222,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0721,dmitri mendeleev is credited with creating the first periodic table.,True,0.2,0.5,0.8,0.0,supports,faviq,train
+faviq_amb15k_0722,three - way tie won the golf match in the film the legend of bagger vance.,True,0.1333333333333333,0.3333333333333333,0.8,0.0,supports,faviq,train
+faviq_amb15k_0723,may 31 2018 is thursday day of the year.,True,0.2857142857142857,0.0,0.0,1.0,supports,faviq,train
+faviq_amb15k_0724,"season 4 of gotham came out on september 21, 2017.",True,0.1428571428571428,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0725,andy serkis was caesar in dawn of the planet of the apes.,True,0.1666666666666666,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0726,lakes are one place freshwater is stored in the water cycle.,True,0.1818181818181818,0.0,0.8,1.0,supports,faviq,train
+faviq_amb15k_0727,ten episodes were there in season 11 of x files.,True,0.2222222222222222,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0728,six episodes were in the inbetweeners season 2.,True,0.2857142857142857,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0729,jay cutler played for the denver broncos before the bears.,True,0.3,0.0,0.8,0.4,supports,faviq,train
+faviq_amb15k_0730,the function of the proteins secreted by cells of the ventral midline of the spinal cord is patterning the ventral axis.,True,0.0952380952380952,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0731,ty cobb has the best career batting average in mlb history.,True,0.1818181818181818,0.9090909090909092,0.8,0.8,supports,faviq,train
+faviq_amb15k_0732,sun tzu was the chinese general military strategist and philosopher who wrote the art of war.,True,0.125,0.625,0.0,0.5,supports,faviq,train
+faviq_amb15k_0733,81.5 million students attended school in the united states.,True,0.25,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0734,finn was 16 in adventure time season 8.,True,0.3333333333333333,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0735,wisconsin ranks 25th among the 50 states with a land area of 54 314 square miles.,True,0.0769230769230769,0.0,0.8,0.5,supports,faviq,train
+faviq_amb15k_0736,alex borstein's voiced lois in family guy season 1.,True,0.125,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0737,the longest bone in the body is found in the thigh.,True,0.1818181818181818,0.0,0.8,0.4,supports,faviq,train
+faviq_amb15k_0738,bill belichick is the nfl coach who has the most superbowl wins.,True,0.0833333333333333,0.8333333333333334,0.8,0.8,supports,faviq,train
+faviq_amb15k_0739,h. jon benjamin did the voice for bob on bobs burgers.,True,0.1818181818181818,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0740,anne jeffreys played amanda barrington on general hospital.,True,0.25,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0741,mixon played the sister on mike & molly.,True,0.2857142857142857,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0742,david m. labrava was the actor who played happy on sons of anarchy.,True,0.1538461538461538,0.3846153846153846,0.8,0.8,supports,faviq,train
+faviq_amb15k_0743,christian aid works in 45 countries.,True,0.4,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0744,"crist was the chief executive of the state of florida, elected in 2007.",True,0.1666666666666666,0.0,0.0,0.4,supports,faviq,train
+faviq_amb15k_0745,lenore was the name of the narrator's lost love in the raven.,True,0.1666666666666666,0.4166666666666667,0.8,0.0,supports,faviq,train
+faviq_amb15k_0746,"if the speaker and deputy speaker are not available, deputy-chairman of the rajya sabha presides over the joint session of parliament.",True,0.1363636363636363,0.2272727272727273,0.8,0.4,supports,faviq,train
+faviq_amb15k_0747,three point line started in nba in 1979 -- 80 season.,True,0.25,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0748,the animals had a hit with house of the rising sun.,True,0.1818181818181818,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0749,"season 7 of the walking dead started on october 23, 2016.",True,0.375,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0750,joshua radnor played ted in how i met your mother.,True,0.2,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0751,"the ark was built in grant county, kentucky, us.",True,0.2222222222222222,0.0,0.4,0.0,supports,faviq,train
+faviq_amb15k_0752,"the new predator movie will be released on september 14, 2018.",True,0.1111111111111111,0.5555555555555556,0.0,0.0,supports,faviq,train
+faviq_amb15k_0753,the first ford mustang came out in march 1964.,True,0.25,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0754,sistine chapel ceiling and the last judgment are the most famous frescos of the sistine chapel.,True,0.1875,0.9375,0.8,0.5,supports,faviq,train
+faviq_amb15k_0755,the olympics are going to be in the us in 2028.,True,0.1,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0756,the song a whiter shade of pale came out on 12 may 1967.,True,0.0909090909090909,0.4545454545454546,0.0,0.8,supports,faviq,train
+faviq_amb15k_0757,"alex won the wizard competition on wizards of waverly place, and kept their powers as a full wizard.",True,0.1666666666666666,0.2777777777777778,0.8,0.0,supports,faviq,train
+faviq_amb15k_0758,steve rushton sang the suite life on deck song.,True,0.2222222222222222,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0759,the extra left lane of a motorway is used for vehicle has broken down.,True,0.1428571428571428,1.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0760,the king of thailand passed away on 13 october 2016.,True,0.25,0.0,0.0,0.5,supports,faviq,train
+faviq_amb15k_0761,yoda first appeared in the empire strikes back star wars movie.,True,0.1818181818181818,0.9090909090909092,0.8,0.8,supports,faviq,train
+faviq_amb15k_0762,"the 2017 little league world series started on august 17, 2017.",True,0.125,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0763,the group that officially elects the president of the united states is called the u.s. electoral college.,True,0.0555555555555555,0.0,1.0,0.4,supports,faviq,train
+faviq_amb15k_0764,"california became a state of the united states on september 9, 1850.",True,0.3,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0765,the rolls-royce limited wraith was produced in 1938-39.,True,0.125,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0766,clayne crawford played the new riggs in lethal weapon.,True,0.1111111111111111,0.5555555555555556,0.8,0.0,supports,faviq,train
+faviq_amb15k_0767,ross was the father of rachel's baby on the show friends.,True,0.0909090909090909,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0768,france is winning the world cup this year.,True,0.125,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0769,the spin city actress lana maria parrilla played the evil queen.,True,0.2727272727272727,0.4545454545454546,0.0,0.8,supports,faviq,train
+faviq_amb15k_0770,pop singer richard marx wrote the song this i promise you.,True,0.1818181818181818,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0771,ross bagdasarian jr. did the voices of alvin and the chipmunks.,True,0.1818181818181818,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0772,plymouth colony was the group of english immigrants that first settled in plymouth in 1620.,True,0.1428571428571428,0.3571428571428571,0.0,0.5,supports,faviq,train
+faviq_amb15k_0773,1 foot is equal to 0.3048 m.,True,0.2,1.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0774,american rock band staind sang the song it's been awhile.,True,0.1,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0775,"the last episode of pretty little liars was aired on june 27, 2017.",True,0.1818181818181818,1.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0776,the french came to north america in 1524.,True,0.1428571428571428,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0777,luke skywalker found out leia was his sister in return of the jedi.,True,0.0769230769230769,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0778,"fortnite battle royal is coming to android on october 11, 2018.",True,0.2222222222222222,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0779,lessie brown was the oldest person in the united states in 2018.,True,0.0909090909090909,0.0,0.0,0.8,supports,faviq,train
+faviq_amb15k_0780,narmer unified egypt and became the first pharaoh.,True,0.25,0.625,0.0,0.5,supports,faviq,train
+faviq_amb15k_0781,michael john pollard played cw moss in bonnie and clyde.,True,0.2,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0782,the civil war in ireland ended on 24 may 1923.,True,0.25,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0783,palestine was under the official control of the british prior to the creation of israel.,True,0.1333333333333333,0.0,0.8,0.5,supports,faviq,train
+faviq_amb15k_0784,jenny from gossip girl lost her virginity to chuck.,True,0.1111111111111111,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0785,teddy bridgewater won rookie of the year in 2014.,True,0.125,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0786,steve carell played the squirrel in over the hedge.,True,0.2222222222222222,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0787,"call of duty ww1 came out in north america on november 11, 2008.",True,0.1818181818181818,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0788,katherine helmond played angela's mother on who's the boss.,True,0.2222222222222222,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0789,the mls all star game is being played at soldier field in chicago.,True,0.1538461538461538,0.7692307692307693,0.8,0.5,supports,faviq,train
+faviq_amb15k_0790,james earl jones played with terence mann in field of dreams.,True,0.1818181818181818,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0791,passage of the first trade and navigation acts was in 1651.,True,0.2,0.5,0.0,1.0,supports,faviq,train
+faviq_amb15k_0792,jeffrey dean morgan played denny duquette on grey's anatomy.,True,0.1111111111111111,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0793,walt disney did the original voice for mickey mouse.,True,0.2222222222222222,0.5555555555555556,0.8,0.0,supports,faviq,train
+faviq_amb15k_0794,justin timberlake is performing the halftime show at super bowl 52.,True,0.2,0.5,0.8,0.8,supports,faviq,train
+faviq_amb15k_0795,the narrator hid the body in the tell-tale heart under the floorboards.,True,0.0769230769230769,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0796,henry grace played dwight eisenhower in the longest day.,True,0.3333333333333333,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0797,clarence williams iii played prince's father in purple rain.,True,0.2222222222222222,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0798,five episodes were there in patrick melrose.,True,0.2857142857142857,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0799,the most polish immigrants came to america from 1870 to 1914.,True,0.1111111111111111,0.5555555555555556,0.0,0.0,supports,faviq,train
+faviq_amb15k_0800,socrates said i know that i know nothing.,True,0.25,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0801,"the new york safe act was passed by the senate on january 14, 2013.",True,0.1666666666666666,0.8333333333333334,0.0,0.0,supports,faviq,train
+faviq_amb15k_0802,johannes bell was the colonial minister that signed the treaty of versailles from germany.,True,0.1428571428571428,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0803,dd stands for destroyer in the navy.,True,0.1428571428571428,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0804,the last time nsw won the state of origin series was 2018.,True,0.0909090909090909,0.4545454545454546,0.0,0.5,supports,faviq,train
+faviq_amb15k_0805,"the super bowl took place in minneapolis, minnesota this year.",True,0.3,0.5,0.0,0.5,supports,faviq,train
+faviq_amb15k_0806,"100,000 digits is the unofficial world record of digits recited, for remembering pi.",True,0.1666666666666666,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0807,john roberts is the chief justice of united states now.,True,0.1,0.0,0.0,0.8,supports,faviq,train
+faviq_amb15k_0808,estrogen is highest at preovulatory stage in menstrual cycle.,True,0.2222222222222222,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0809,lucille bremer played sally in till the clouds roll by.,True,0.2,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0810,estelle harris played ms potato head in toy story.,True,0.2222222222222222,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0811,eastern conference won the most nba all star games.,True,0.2222222222222222,1.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0812,earth's interior heat is the engine that powers geological processes.,True,0.1,0.0,0.8,1.0,supports,faviq,train
+faviq_amb15k_0813,the romans got the arch from the etruscans.,True,0.25,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0814,atlanta hosted the summer olympics.,True,0.2,0.0,0.8,1.0,supports,faviq,train
+faviq_amb15k_0815,alicia vikander played lara croft as an adult in the new tomb raider.,True,0.1538461538461538,0.3846153846153846,0.8,0.0,supports,faviq,train
+faviq_amb15k_0816,"patience is a virtue comes from psychomachia, ''.",True,0.2857142857142857,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0817,tobias menzies played edmure tully in game of thrones.,True,0.2222222222222222,0.5555555555555556,0.8,0.8,supports,faviq,train
+faviq_amb15k_0818,dickey betts sang i was born a ramblin man.,True,0.2222222222222222,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0819,oprah winfrey featured as mrs witch in a wrinkle in time.,True,0.1818181818181818,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0820,kailash satyarthi and malala yousafzai won the nobel prize for peace in 2014.,True,0.1666666666666666,0.0,0.0,0.8,supports,faviq,train
+faviq_amb15k_0821,the first web page of any organisation is a home page.,True,0.0909090909090909,0.4545454545454546,0.4,0.0,supports,faviq,train
+faviq_amb15k_0822,the chevrolet camaro came out in 1967 model year.,True,0.125,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0823,the meaning of g s m is global system for mobile communications.,True,0.0,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0824,clayton kershaw is the highest paid baseball player in the major leagues.,True,0.1666666666666666,0.4166666666666667,0.8,0.0,supports,faviq,train
+faviq_amb15k_0825,viscoelastic creep occurs during a step constant stress of stretching.,True,0.2,0.5,0.4,0.0,supports,faviq,train
+faviq_amb15k_0826,keeping up with the kardashians episode where bruce came out is about bruce -- part 1.,True,0.1428571428571428,0.3571428571428571,0.8,0.0,supports,faviq,train
+faviq_amb15k_0827,"the distance between shanghai and beijing by bullet train is 1,318 - kilometre.",True,0.1818181818181818,0.0,0.8,0.5,supports,faviq,train
+faviq_amb15k_0828,the ap state re organisation bill was passed in lok sabha on 18 february 2014.,True,0.1538461538461538,0.0,0.0,1.0,supports,faviq,train
+faviq_amb15k_0829,"like cage season 2 came out on june 22, 2018.",True,0.2857142857142857,0.7142857142857143,0.0,0.0,supports,faviq,train
+faviq_amb15k_0830,we celebrate mother's day on the second sunday of may in india.,True,0.1666666666666666,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0831,victoria principal played bobby ewing's wife on dallas.,True,0.25,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0832,"the 55th new jersey governor got sworn in on january 19, 2010.",True,0.2,0.5,0.0,0.5,supports,faviq,train
+faviq_amb15k_0833,caesars entertainment corporation owns the rio casino in las vegas.,True,0.2,0.0,0.8,0.5,supports,faviq,train
+faviq_amb15k_0834,the beatles is the highest certified music artist in the us.,True,0.0909090909090909,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0835,el capitan is the product name for os x version 10.11.,True,0.1,0.0,0.8,0.8,supports,faviq,train
+faviq_amb15k_0836,u of a in high school musical is university of albuquerque.,True,0.1818181818181818,0.4545454545454546,0.8,0.5,supports,faviq,train
+faviq_amb15k_0837,"david gilmour played the guitar and wah-wah pedal on ""is there anybody out there?"".",True,0.0666666666666666,0.3333333333333333,0.8,0.0,supports,faviq,train
+faviq_amb15k_0838,"the nun came out in theaters on september 7, 2018.",True,0.25,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0839,serena was samantha's cousin's name on bewitched.,True,0.2857142857142857,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0840,"2017 beauty and the beast was filmed at surrey, united kingdom.",True,0.3,0.0,0.0,0.5,supports,faviq,train
+faviq_amb15k_0841,"the originals season 4 came out on march 17, 2017.",True,0.2857142857142857,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0842,alpha 5 was the robot name in power rangers.,True,0.125,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0843,"michael jordan first claimed that it was his ""last year"" with the bulls in 1993.",True,0.1428571428571428,0.7142857142857143,0.0,0.8,supports,faviq,train
+faviq_amb15k_0844,the song i can only imagine was released in 2001.,True,0.1111111111111111,1.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0845,ferris wheel was the entertainment ride that was introduced at the world’s columbian exhibition.,True,0.1333333333333333,0.0,0.4,0.0,supports,faviq,train
+faviq_amb15k_0846,ground zero is located at the world trade center site in new york city.,True,0.1428571428571428,0.7142857142857143,0.4,0.0,supports,faviq,train
+faviq_amb15k_0847,sur la table means on the table in english.,True,0.3333333333333333,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0848,general james wolfe commanded the british attack on quebec quizlet.,True,0.2,0.5,0.8,0.4,supports,faviq,train
+faviq_amb15k_0849,cory doran played mal in total drama all stars.,True,0.2222222222222222,0.5555555555555556,0.8,0.0,supports,faviq,train
+faviq_amb15k_0850,"the chiefs rugby team come from hamilton, new zealand.",True,0.2222222222222222,0.5555555555555556,0.8,0.5,supports,faviq,train
+faviq_amb15k_0851,gabrielle miller was the girl that did the trivago advert.,True,0.3,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0852,the luminous mysteries became part of the rosary in 2002.,True,0.1111111111111111,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0853,melia kreiling played bereet in guardians of the galaxy.,True,0.2222222222222222,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0854,walnut grove in little house on the prairie was in minnesota.,True,0.1818181818181818,0.4545454545454546,0.8,0.5,supports,faviq,train
+faviq_amb15k_0855,"the next netflix marvel show came out on june 22, 2018.",True,0.2222222222222222,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0856,manfred sepse lubowitz was the singer that sang blinded by the light wrapped up like a douche.,True,0.1764705882352941,0.5882352941176471,0.0,0.0,supports,faviq,train
+faviq_amb15k_0857,brenda holloway sang the song with the lyrics you make me so very happy.,True,0.1428571428571428,0.7142857142857143,0.8,0.0,supports,faviq,train
+faviq_amb15k_0858,russia was added to the g-7 to make it the g-8.,True,0.0909090909090909,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0859,"the last name johnston comes from annandale, dumfriesshire, scotland.",True,0.1111111111111111,0.5555555555555556,0.8,0.5,supports,faviq,train
+faviq_amb15k_0860,a saddle valve on a water line is a valve used to supply liquid.,True,0.2142857142857142,0.0,0.8,1.0,supports,faviq,train
+faviq_amb15k_0861,tottenham's new stadium will be finished in 2018 -- 19 season.,True,0.25,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0862,barry bonds is the record for home runs in a season.,True,0.1818181818181818,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0863,sam underwood played luke and mark on the following.,True,0.2222222222222222,0.5555555555555556,0.0,0.0,supports,faviq,train
+faviq_amb15k_0864,"season two of andy mac started on october 27, 2017.",True,0.125,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0865,the last time mexico won the fifa was 1999.,True,0.125,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0866,ethiopia gives the most troops to the un.,True,0.125,0.625,0.0,0.8,supports,faviq,train
+faviq_amb15k_0867,work on the transcontinental railroad begain in 1863.,True,0.2857142857142857,0.0,0.0,0.8,supports,faviq,train
+faviq_amb15k_0868,the nih invests us $26.4 billion annually in medical research.,True,0.2222222222222222,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0869,they stopped making the buick lesabre in 2005.,True,0.2857142857142857,0.0,0.0,0.8,supports,faviq,train
+faviq_amb15k_0870,us gained the territory of puerto rico in the atlantic ocean from spanish-american war.,True,0.0,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0871,wellhausen believed ezra was a redactor of the first five books of moses.,True,0.3846153846153846,0.3846153846153846,0.0,0.0,supports,faviq,train
+faviq_amb15k_0872,winston churchill was british pm during the quit india movement.,True,0.2,0.0,0.4,0.0,supports,faviq,train
+faviq_amb15k_0873,elvis presley was the best selling male artist of all time.,True,0.0909090909090909,0.9090909090909092,0.8,0.0,supports,faviq,train
+faviq_amb15k_0874,"the last time canada had a school shooting was on january 22, 2016.",True,0.1818181818181818,0.4545454545454546,0.0,0.0,supports,faviq,train
+faviq_amb15k_0875,dimple kapadia played the female lead role in the movie 'bobby'.,True,0.2727272727272727,0.4545454545454546,0.8,0.8,supports,faviq,train
+faviq_amb15k_0876,the kim family came to power in north korea in 1948.,True,0.2,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0877,brazil won the football world cup in 1970.,True,0.2857142857142857,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0878,the first commercial christmas cards were sold in london in 1843.,True,0.2,0.5,0.0,0.0,supports,faviq,train
+faviq_amb15k_0879,you feel the love tonight was released in 1994.,True,0.25,1.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0880,"all i want to do is have some fun was released on april 4, 1994.",True,0.1538461538461538,0.7692307692307693,0.0,0.0,supports,faviq,train
+faviq_amb15k_0881,veerendra patil was the chief minister of karnataka when mysore was renamed as karnataka.,True,0.2142857142857142,0.0,0.5,0.5,supports,faviq,train
+faviq_amb15k_0882,harry chapin did the original cats in the cradle.,True,0.2222222222222222,0.5555555555555556,0.8,0.0,supports,faviq,train
+faviq_amb15k_0883,hyde park opened to the public in 1637.,True,0.1428571428571428,0.7142857142857143,0.0,0.4,supports,faviq,train
+faviq_amb15k_0884,crown molding is horizontal molding along the top of a wall.,True,0.0909090909090909,0.4545454545454546,0.8,0.0,supports,faviq,train
+faviq_amb15k_0885,surie is singing for britain in eurovision 2018.,True,0.2857142857142857,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0886,the engineer is the person that drives the train.,True,0.2222222222222222,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0887,the expression who dat came from new orleans.,True,0.0,0.625,0.0,0.5,supports,faviq,train
+faviq_amb15k_0888,charles spearman is credited with promoting the use of factor analysis and why.,True,0.0769230769230769,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0889,jenni rivera started her singing career in 1992.,True,0.0,0.0,0.0,0.0,supports,faviq,train
+faviq_amb15k_0890,"spandau ballet got their name from islington, london, england.",True,0.2222222222222222,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0891,princeton has the most ncaa football national titles.,True,0.25,0.625,0.0,0.5,supports,faviq,train
+faviq_amb15k_0892,danny elfman played the singing voice of jack skellington in the film the nightmare before christmas.,True,0.125,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0893,joe cocker sang the theme song for the wonder years.,True,0.1,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0894,the combination of alleles of an organism is referred to as the organism's genotype.,True,0.0714285714285714,0.0,0.8,0.0,supports,faviq,train
+faviq_amb15k_0895,season 2 american crime story had 9 episodes.,True,0.3333333333333333,0.0,0.5,1.0,supports,faviq,train
+faviq_amb15k_0896,"the total number of steps in the eiffel tower in france is 1,710.",True,0.0833333333333333,0.4166666666666667,0.0,0.0,supports,faviq,train
+faviq_amb15k_0897,max martini played taylor in 50 shades of grey.,True,0.25,0.625,0.0,0.0,supports,faviq,train
+faviq_amb15k_0898,"high school musical 2 came out on august 14, 2007.",True,0.1428571428571428,0.7142857142857143,0.0,0.0,supports,faviq,train
+faviq_amb15k_0899,ashanti traded gold and slaves to build the asante kingdom.,True,0.4,0.0,0.8,0.5,supports,faviq,train
+faviq_amb15k_0900,the law of definite proportions was developed in 1803.,True,0.25,1.0,0.0,1.0,supports,faviq,train
+faviq_amb15k_0901,sacred texts or scriptures are the kind of writing that is in the bible.,True,0.1428571428571428,0.7142857142857143,0.8,0.8,supports,faviq,train
+faviq_amb15k_0902,"orange is the new black started filming on march 7, 2013.",True,0.2222222222222222,1.0,0.0,0.8,supports,faviq,train
+faviq_amb15k_0903,108 zones are there in amhara region.,True,0.3333333333333333,0.0,0.8,0.4,supports,faviq,train
+faviq_amb15k_0904,the coyote is the mascot for the new orleans saints.,False,0.2,0.5,0.8,0.8,refutes,faviq,validation
+faviq_amb15k_0905,the drummer from def leppard lost his arm in 1985.,False,0.2222222222222222,0.0,0.0,0.8,refutes,faviq,validation
+faviq_amb15k_0906,galactic center is at the center of a quasar.,False,0.3333333333333333,1.0,0.8,0.8,refutes,faviq,validation
+faviq_amb15k_0907,crete is the second largest island in greece.,False,0.125,0.0,0.0,0.5,refutes,faviq,validation
+faviq_amb15k_0908,fluoride was added to water in melbourne in 2012.,False,0.25,0.0,0.0,0.5,refutes,faviq,validation
+faviq_amb15k_0909,the winning time for american pharoah in the belmont stakes was 1 : 47. 95.,False,0.1818181818181818,0.4545454545454546,0.4,0.8,refutes,faviq,validation
+faviq_amb15k_0910,john f. kennedy was president of the usa in 1947.,False,0.1111111111111111,0.0,0.5,0.0,refutes,faviq,validation
+faviq_amb15k_0911,civil war victims are buried at valle de los caidos.,False,0.0,0.0,0.8,0.5,refutes,faviq,validation
+faviq_amb15k_0912,lloyd mcclendon was the all time stolen base leader.,False,0.2222222222222222,1.0,0.8,0.0,refutes,faviq,validation
+faviq_amb15k_0913,mervyn's went out of business in august 2008.,False,0.2857142857142857,0.0,0.0,0.8,refutes,faviq,validation
+faviq_amb15k_0914,the song band on the run was released as original demo recording.,False,0.1666666666666666,0.4166666666666667,0.8,0.0,refutes,faviq,validation
+faviq_amb15k_0915,she's all that took place at preston.,False,0.2857142857142857,0.0,0.8,0.4,refutes,faviq,validation
+faviq_amb15k_0916,united states constitution was the first written constitution of the american colonies after the revolutionary war.,False,0.1875,0.3125,0.8,0.8,refutes,faviq,validation
+faviq_amb15k_0917,marvel productions owns the rights to a nightmare on elm street.,False,0.1818181818181818,0.0,0.0,0.0,refutes,faviq,validation
+faviq_amb15k_0918,the steam engine was invented in the industrial revolution in 1805.,False,0.2,0.0,0.0,0.8,refutes,faviq,validation
+faviq_amb15k_0919,they added under god in the pledge of allegiance in 1953.,False,0.2,0.0,0.0,0.8,refutes,faviq,validation
+faviq_amb15k_0920,peter and the wolf took place in st. petersburg ( russia).,False,0.2,0.0,0.4,0.0,refutes,faviq,validation
+faviq_amb15k_0921,matt dillon played charlie wylde in the outsiders.,False,0.125,0.0,0.0,0.0,refutes,faviq,validation
+faviq_amb15k_0922,patton oswalt played max in the original movie of the secret life of pets franchise.,False,0.1333333333333333,0.6666666666666667,0.8,0.0,refutes,faviq,validation
+faviq_amb15k_0923,vayu is the name of son of hanuman.,False,0.25,0.0,0.0,0.0,refutes,faviq,validation
+faviq_amb15k_0924,patriots played green bay packers last year in the super bowl.,False,0.2727272727272727,1.0,0.0,0.8,refutes,faviq,validation
+faviq_amb15k_0925,american singer gloria gaynor sang every little thing's gonna be alright.,False,0.0909090909090909,0.4545454545454546,0.8,0.8,refutes,faviq,validation
+faviq_amb15k_0926,it rains most in new york in april months.,False,0.1111111111111111,1.0,0.0,0.0,refutes,faviq,validation
+faviq_amb15k_0927,dave chappelle played sid the sloth in ice age.,False,0.2222222222222222,0.0,0.8,0.0,refutes,faviq,validation
+faviq_amb15k_0928,the last time the timberwolves made the playoffs was 2014.,False,0.1111111111111111,0.5555555555555556,0.0,0.8,refutes,faviq,validation
+faviq_amb15k_0929,tim curry most notably voiced the joker in batman the animated series.,False,0.0833333333333333,1.0,0.8,0.0,refutes,faviq,validation
+faviq_amb15k_0930,cedar fair entertainment company owns holiday world in santa claus indiana.,False,0.0909090909090909,0.4545454545454546,0.8,0.4,refutes,faviq,validation
+faviq_amb15k_0931,two states were in the confederacy during the civil war.,False,0.2,0.0,0.8,0.8,refutes,faviq,validation
+faviq_amb15k_0932,fail - safe is the difference between air brakes and hydraulic brakes.,False,0.0909090909090909,0.9090909090909092,0.8,0.0,refutes,faviq,validation
+faviq_amb15k_0933,tom cruise played armand in interview with a vampire.,False,0.2222222222222222,0.0,0.8,0.0,refutes,faviq,validation
+faviq_amb15k_0934,the wabash river starts at prophetstown in indiana.,False,0.25,0.0,0.0,0.5,refutes,faviq,validation
+faviq_amb15k_0935,wednesday was the day of the week on april 6 1968.,False,0.2222222222222222,0.0,0.0,0.8,refutes,faviq,validation
+faviq_amb15k_0936,rose was the princess's name in the neverending story.,False,0.1111111111111111,0.5555555555555556,0.8,0.0,refutes,faviq,validation
+faviq_amb15k_0937,floyd vivino played floyd in the andy griffith show.,False,0.3333333333333333,0.0,0.8,0.8,refutes,faviq,validation
+faviq_amb15k_0938,the first book in jk rowling's harry potter series was published on 2 july 1998.,False,0.1538461538461538,0.3846153846153846,0.0,0.0,refutes,faviq,validation
+faviq_amb15k_0939,the celebration dedicated to athena was called the chalkeia festival.,False,0.1,0.0,0.8,0.5,refutes,faviq,validation
+faviq_amb15k_0940,sodium chloride is a chemical name of electrolytes.,False,0.25,0.0,0.0,0.0,refutes,faviq,validation
+faviq_amb15k_0941,texas had 32 electoral votes from 2004 - 2008.,False,0.2,0.0,0.0,0.0,refutes,faviq,validation
+faviq_amb15k_0942,john church hamilton was considered the founder of father’s day in the united states.,False,0.1333333333333333,0.0,0.8,0.8,refutes,faviq,validation
+faviq_amb15k_0943,basil rathbone played the werewolf in the old movies.,False,0.3333333333333333,0.5555555555555556,0.8,0.0,refutes,faviq,validation
+faviq_amb15k_0944,the term ten four comes from grammar.,False,0.4285714285714285,0.0,0.8,0.0,refutes,faviq,validation
+faviq_amb15k_0945,zac efron played captain hook in once apon a time.,False,0.1,0.0,0.8,0.0,refutes,faviq,validation
+faviq_amb15k_0946,when the conveyor belt ocean circulation stops winters in europe are much warmer.,False,0.3076923076923077,0.3846153846153846,0.8,0.0,refutes,faviq,validation
+faviq_amb15k_0947,southwest airlines flies to cozumel in the bahamas for the caribbean.,False,0.1818181818181818,0.0,0.8,0.4,refutes,faviq,validation
+faviq_amb15k_0948,associate in arts is the type of degree that is an associate degree.,False,0.2307692307692307,0.0,0.8,0.0,refutes,faviq,validation
+faviq_amb15k_0949,"the re-released single of michael jackson's song ""rock with you"" came out on november 3, 1979.",False,0.1333333333333333,0.3333333333333333,0.0,0.0,refutes,faviq,validation
+faviq_amb15k_0950,"us got involved in vietnam war by creating formal us military personnel assignments in viet nam on november 1, 1955.",False,0.0555555555555555,0.2777777777777778,0.0,0.0,refutes,faviq,validation
+faviq_amb15k_0951,the second battle of panipat was held in battle of panipat.,False,0.3636363636363636,0.0,0.8,0.5,refutes,faviq,validation
+faviq_amb15k_0952,ryan giggs was the best player ever in the premier league.,True,0.1818181818181818,0.4545454545454546,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0953,the composition of mars' atmosphere of carbon dioxide is 95.32%.,True,0.2222222222222222,0.0,0.0,0.5,supports,faviq,validation
+faviq_amb15k_0954,georgia has beat alabama 25 times in football.,True,0.2857142857142857,0.0,0.8,0.5,supports,faviq,validation
+faviq_amb15k_0955,13 episodes were in season 1 of girlfriends guide to divorce.,True,0.2222222222222222,0.0,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0956,charlie g. played bobby c in saturday night fever in the argentinian production.,True,0.2307692307692307,0.0,0.8,0.4,supports,faviq,validation
+faviq_amb15k_0957,socrates used a question and answer method of arriving at important truths.,True,0.1666666666666666,0.8333333333333334,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0958,dr shepard died in grey's anatomy in season 11.,True,0.125,0.0,0.0,0.0,supports,faviq,validation
+faviq_amb15k_0959,edwin b. twitmyer was typically unrecognized for demonstrating that a reflex could be conditioned to a neutral stimulus.,True,0.1111111111111111,0.2777777777777778,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0960,guy carawan validated the civil rights movement by proclaiming we shall overcome.,True,0.1666666666666666,0.0,0.8,0.8,supports,faviq,validation
+faviq_amb15k_0961,nate archibald ended up with blair waldorf in the books.,True,0.2,0.0,0.0,0.0,supports,faviq,validation
+faviq_amb15k_0962,hey mr owl it takes three licks.,True,0.2857142857142857,0.0,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0963,nashville international airport is the name of the airport in nashville tennessee.,True,0.3333333333333333,0.0,0.0,0.5,supports,faviq,validation
+faviq_amb15k_0964,the triplets joined the return of superman on july 6.,True,0.3333333333333333,0.0,0.0,0.8,supports,faviq,validation
+faviq_amb15k_0965,zoe mclellan played mary brody on ncis new orleans.,True,0.2222222222222222,0.5555555555555556,0.0,0.8,supports,faviq,validation
+faviq_amb15k_0966,the word cheetah originated from the sanskrit language.,True,0.25,0.0,0.0,0.0,supports,faviq,validation
+faviq_amb15k_0967,van gogh painted two paintings of sunflowers.,True,0.2857142857142857,0.0,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0968,billy joel made the song you are my home.,True,0.1111111111111111,0.0,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0969,hedy fry was the longest continuously serving female mp in house of commons of canada.,True,0.1333333333333333,0.3333333333333333,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0970,the first english team to play in european cup was 1968.,True,0.2,0.5,0.0,0.8,supports,faviq,validation
+faviq_amb15k_0971,alex ligertwood sang lead vocals on winning by santana.,True,0.2222222222222222,0.5555555555555556,0.8,0.8,supports,faviq,validation
+faviq_amb15k_0972,"the o in o town stands for orlando, florida.",True,0.1111111111111111,0.0,0.8,0.5,supports,faviq,validation
+faviq_amb15k_0973,nine reindeers were there on santa's slay.,True,0.2857142857142857,0.0,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0974,the wolf among us season 2 comes out in 2019.,True,0.25,0.0,0.0,0.0,supports,faviq,validation
+faviq_amb15k_0975,the last tram ran in hull on 30 june 1945.,True,0.25,0.625,0.0,0.5,supports,faviq,validation
+faviq_amb15k_0976,cameron smith has played the most state of origins.,True,0.2222222222222222,0.5555555555555556,0.8,0.8,supports,faviq,validation
+faviq_amb15k_0977,the first confederate monument came down in august 2017.,True,0.125,1.0,0.0,0.0,supports,faviq,validation
+faviq_amb15k_0978,the knights of columbus got their name from explorer christopher columbus.,True,0.1818181818181818,0.0,0.8,0.8,supports,faviq,validation
+faviq_amb15k_0979,poland came 25th in the world cup.,True,0.1428571428571428,0.0,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0980,india tested its first nuclear bomb on 18 may 1974.,True,0.125,0.625,0.0,0.0,supports,faviq,validation
+faviq_amb15k_0981,the nasal bone forms the bony structure of the nasal cavity.,True,0.2727272727272727,0.0,0.8,0.8,supports,faviq,validation
+faviq_amb15k_0982,suchit shah and pritika bedi hosted the first season of mtv roadies.,True,0.1666666666666666,0.4166666666666667,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0983,the right to buy scheme started in 1980.,True,0.2857142857142857,0.7142857142857143,0.0,0.0,supports,faviq,validation
+faviq_amb15k_0984,"chile had the flag first, not texas.",True,0.2857142857142857,0.7142857142857143,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0985,peyton been to super bowl four times.,True,0.2857142857142857,0.7142857142857143,0.8,0.8,supports,faviq,validation
+faviq_amb15k_0986,the 4th trials of apollo came out in fall 2019.,True,0.1111111111111111,0.0,0.0,0.0,supports,faviq,validation
+faviq_amb15k_0987,10 episodes were in season 2 of better call saul.,True,0.25,0.625,0.0,0.0,supports,faviq,validation
+faviq_amb15k_0988,the beatles has sold the most records all time.,True,0.1111111111111111,0.5555555555555556,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0989,the tuscan apennines is the mountain range in tuscany that is part of the appennines.,True,0.0666666666666666,0.0,0.0,0.5,supports,faviq,validation
+faviq_amb15k_0990,the lac operator site within the lac operon is an example of a prokaryotic gene regulation.,True,0.125,0.0,0.8,1.0,supports,faviq,validation
+faviq_amb15k_0991,peter auty sang walking in the air in the snowman.,True,0.2,0.0,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0992,joseph jason namakaeha momoa played the khal in game of thrones.,True,0.1818181818181818,0.4545454545454546,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0993,shane casey played billy murphy in the young offenders.,True,0.3333333333333333,0.5555555555555556,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0994,hofstede identified five major dimensions of national culture as they apply to human resource management.,True,0.1333333333333333,0.6666666666666667,0.8,0.0,supports,faviq,validation
+faviq_amb15k_0995,food comes from the stomach when you throw up.,True,0.2222222222222222,0.0,0.8,0.8,supports,faviq,validation
+faviq_amb15k_0996,"the tigris and euphrates river valley is located in iraq and parts of turkey, syria, iran, saudi arabia, kuwait, and jordan.",True,0.0476190476190476,0.0,0.4,0.0,supports,faviq,validation
+faviq_amb15k_0997,the ferry from seattle to bainbridge island is 8.6 miles long.,True,0.2,0.5,0.8,0.5,supports,faviq,validation
+faviq_amb15k_0998,the last time the jazz went to the playoffs as of 2017 was 2016–17.,True,0.0833333333333333,0.4166666666666667,0.0,0.8,supports,faviq,validation
+faviq_amb15k_0999,kocoum asked to marry pocahontas at the start of the movie.,True,0.1818181818181818,0.0,0.0,0.0,supports,faviq,validation
+faviq_amb15k_1000,congress sets up the independent agencies of the executive branch.,True,0.2,0.5,0.8,0.8,supports,faviq,validation

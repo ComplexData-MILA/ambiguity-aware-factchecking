@@ -1,0 +1,2 @@
+axis,n,labels,strata,chi2,cramers_v,n_boot,cramers_v_mean,cramers_v_ci_lo,cramers_v_ci_hi,perm_n_perm,perm_observed_chi2,perm_perm_chi2_mean,perm_p_value
+ground_truth_label,2000,3,3,15.921150849668274,0.06308952141534337,2000,0.0703870521350908,0.04140464296043478,0.10074184632542195,2000,15.921150849668274,4.144423443888438,0.0034982508745627187

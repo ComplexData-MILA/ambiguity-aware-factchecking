@@ -8,9 +8,9 @@ cross-dataset tables:
   - accuracy / abstention (overall + low vs high ambiguity strata)
   - ambiguity vs. gold-label association (chi2, Cramer's V)
 
-Datasets with full pipeline output (covidfact, fever_4000, fever_slice_300,
-scinlp) are read from results/<dataset>/. faviq has only intrinsic claim
-ambiguity, so its claim-side dims are computed from the raw CSV.
+Datasets with full pipeline output (fever_4000, covidfact, scinlp, faviq) are
+read from results/<dataset>/. FaVIQ is the stratified 979-claim slice
+(1000 sampled; 21 never settled server-side in veracity).
 Writes tables to results/cross_dataset/ and prints them.
 """
 from __future__ import annotations
@@ -28,7 +28,8 @@ FAILURES = ["false_attribution", "instruction_ambiguity", "ambiguity_awareness_f
             "evidence_reasoning_failure", "internal_contradiction", "temporal_reasoning_failure"]
 
 # datasets with full analysis outputs, display order + label
-FULL = [("fever_4000", "FEVER-4000"), ("covidfact", "COVIDFact"), ("scinlp", "SciNLP")]
+FULL = [("fever_4000", "FEVER-4000"), ("covidfact", "COVIDFact"), ("scinlp", "SciNLP"),
+        ("faviq", "FaVIQ-1000")]
 
 
 def _merged(ds: str) -> pd.DataFrame:
@@ -44,13 +45,6 @@ def claim_profile() -> pd.DataFrame:
             row[d] = df[d].mean()
         row["S_int_claim"] = df["S_int_claim"].mean()
         rows.append(row)
-    # faviq: intrinsic only, from raw
-    fv = pd.read_csv(REPO / "data/experiments/faviq/claim_ambiguity_15k.csv")
-    row = {"dataset": "FaVIQ (claim-only)", "n": len(fv)}
-    for d in CLAIM_DIMS:
-        row[d] = pd.to_numeric(fv[d], errors="coerce").mean()
-    row["S_int_claim"] = fv[CLAIM_DIMS].apply(pd.to_numeric, errors="coerce").mean(axis=1).mean()
-    rows.append(row)
     return pd.DataFrame(rows)
 
 

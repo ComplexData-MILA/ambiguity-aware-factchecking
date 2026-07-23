@@ -238,24 +238,47 @@ def read_dataset(
     raise ValueError("Supported inputs: .csv, .jsonl, .ndjson, .json")
 
 
-def get_one_daily_token(session: requests.Session) -> str:
-    response = session.post(
-        token_url(),
-        headers={"content-type": "application/json"},
-        json={
-            "client_id": required_env("AUTH0_CLIENT_ID"),
-            "client_secret": required_env("AUTH0_CLIENT_SECRET"),
-            "audience": required_env("AUTH0_AUDIENCE"),
-            "grant_type": "client_credentials",
-        },
-        timeout=30,
-    )
-    response.raise_for_status()
-    data = response.json()
-    token = data.get("access_token")
-    if not token:
-        raise RuntimeError("The Auth0 token response did not include access_token.")
-    return str(token)
+def get_one_daily_token(session: requests.Session, max_attempts: int = 8) -> str:
+    """Fetch an Auth0 client-credentials token, patiently retrying transient
+    throttling. The token endpoint returns 429 when hit too often (e.g. after
+    many quick run restarts); crashing on that strands in-flight claims, so we
+    back off (honoring Retry-After) and try again instead."""
+    last_error: Exception | None = None
+    for attempt in range(max_attempts):
+        response = session.post(
+            token_url(),
+            headers={"content-type": "application/json"},
+            json={
+                "client_id": required_env("AUTH0_CLIENT_ID"),
+                "client_secret": required_env("AUTH0_CLIENT_SECRET"),
+                "audience": required_env("AUTH0_AUDIENCE"),
+                "grant_type": "client_credentials",
+            },
+            timeout=30,
+        )
+        if response.status_code in TEMPORARY_HTTP_STATUSES:
+            retry_after = response.headers.get("Retry-After")
+            try:
+                wait = float(retry_after) if retry_after else min(15 * (2 ** attempt), 300)
+            except ValueError:
+                wait = min(15 * (2 ** attempt), 300)
+            last_error = requests.HTTPError(
+                f"{response.status_code} on token endpoint", response=response
+            )
+            print(
+                f"Token endpoint returned HTTP {response.status_code}; "
+                f"backing off {wait:.0f}s (attempt {attempt + 1}/{max_attempts}).",
+                file=sys.stderr,
+            )
+            time.sleep(wait)
+            continue
+        response.raise_for_status()
+        data = response.json()
+        token = data.get("access_token")
+        if not token:
+            raise RuntimeError("The Auth0 token response did not include access_token.")
+        return str(token)
+    raise RuntimeError(f"Could not obtain Auth0 token after {max_attempts} attempts: {last_error}")
 
 
 def unwrap_response(payload: Any) -> Any:

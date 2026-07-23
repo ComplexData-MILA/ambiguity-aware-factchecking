@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
-"""Carve a stratified 4000-claim FaVIQ slice from the 15k intrinsic set.
+"""Carve a stratified FaVIQ slice (default 1000 claims) from the 15k intrinsic set.
 
 Mirrors the FEVER-4000 setup: samples proportionally by (split x label) with a
 fixed seed, assigns stable FEVER-style ids (faviq_amb15k_NNNN), and emits:
 
-  - data/experiments/faviq/veracity_slice_4000.jsonl
+  - data/experiments/faviq/veracity_slice_<N>.jsonl
         one record per claim (schema matches fever_4000/veracity_slice_4000.jsonl),
         the input to scripts/run_veracity_daily.py.
-  - data/experiments/faviq/faviq_claims_slice_4000_claim_ambiguity.csv
-        the intrinsic (claim) ambiguity rows for exactly those 4000 claims,
+  - data/experiments/faviq/faviq_claims_slice_<N>_claim_ambiguity.csv
+        the intrinsic (claim) ambiguity rows for exactly those claims,
         reusing the already-computed 15k scores (the analysis merge key is `claim`;
         an `id` column is prepended to match the veracity dataset_id).
 """
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 
@@ -22,7 +23,6 @@ import pandas as pd
 REPO = Path(__file__).resolve().parents[1]
 EXP = REPO / "data/experiments/faviq"
 SRC = EXP / "claim_ambiguity_15k.csv"
-N_TARGET = 4000
 SEED = 42
 
 CLAIM_DIMS = ["polysemy", "vagueness", "temporal_underspecification", "geo_underspecification"]
@@ -52,17 +52,22 @@ def stratified_sample(df: pd.DataFrame, n: int, seed: int) -> pd.DataFrame:
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--n", type=int, default=1000, help="Slice size (default 1000).")
+    args = parser.parse_args()
+    n = args.n
+
     df = pd.read_csv(SRC, dtype={"veracity": str})
     print(f"Loaded {len(df)} rows from {SRC.relative_to(REPO)}")
 
-    sample = stratified_sample(df, N_TARGET, SEED)
-    assert len(sample) == N_TARGET, f"got {len(sample)} != {N_TARGET}"
+    sample = stratified_sample(df, n, SEED)
+    assert len(sample) == n, f"got {len(sample)} != {n}"
 
     ids = [f"faviq_amb15k_{i:04d}" for i in range(1, len(sample) + 1)]
     sample.insert(0, "id", ids)
 
     # --- veracity input jsonl (schema matches fever_4000/veracity_slice_4000.jsonl) ---
-    jsonl_path = EXP / "veracity_slice_4000.jsonl"
+    jsonl_path = EXP / f"veracity_slice_{n}.jsonl"
     with jsonl_path.open("w", encoding="utf-8") as fh:
         for _, r in sample.iterrows():
             ver = str(r["veracity"]).strip().lower()
@@ -84,7 +89,7 @@ def main() -> None:
     # --- intrinsic (claim) ambiguity subset: reuse the 15k scores for these claims ---
     intrinsic_cols = ["id", "claim", "veracity", *CLAIM_DIMS, "label", "dataset", "split"]
     intrinsic = sample[intrinsic_cols].copy()
-    intr_path = EXP / "faviq_claims_slice_4000_claim_ambiguity.csv"
+    intr_path = EXP / f"faviq_claims_slice_{n}_claim_ambiguity.csv"
     intrinsic.to_csv(intr_path, index=False)
     print(f"Wrote intrinsic subset -> {intr_path.relative_to(REPO)}")
 
