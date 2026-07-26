@@ -1,0 +1,2 @@
+n_items_any,n_items_complete,n_judges,n_prompts,n_raters,mean_prompt_sensitivity_kappa,mean_judge_sensitivity_kappa,mean_full_cross_kappa,n_rater_pairs,fleiss_kappa_all_raters,prompt_sens_kappa__gemma2:9b,prompt_sens_kappa__llama3.1:8b,prompt_sens_kappa__qwen2.5:7b-instruct,judge_sens_kappa__pipeline_native
+100,69,3,1,3,,0.015761168232306184,0.015761168232306184,3,-0.04545454545454474,,,,0.015761168232306184

@@ -23,8 +23,9 @@ Two judge tasks (the ones reviewers named directly):
      independent of any one system's retrieval, so it does not block on the
      in-flight veracity_run_500 batch.
 
-3 judges: llama3.1:8b, qwen2.5:7b-instruct (both local Ollama), gpt-4o-mini
-(OpenAI, via OPENAI_API_KEY loaded from the repo-root `env` file).
+Default judges: llama3.1:8b, qwen2.5:7b-instruct (both local Ollama),
+gpt-4o-mini (OpenAI, via OPENAI_API_KEY loaded from the repo-root `env`
+file). Override via CLI flags to use other models.
 3 prompt variants per task (same semantics, different wording).
 
 Parallelization: ThreadPoolExecutor across claims (and evidence items) within
@@ -82,14 +83,14 @@ SEED = 42
 STRATA_TARGET = {"ambiguous": 50, "fake": 25, "real": 25}
 EVIDENCE_CAP = 5
 
-OLLAMA_JUDGES = {
+DEFAULT_OLLAMA_JUDGES = {
     "llama3.1:8b": {"kind": "ollama", "base_url": os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434")},
     "qwen2.5:7b-instruct": {"kind": "ollama", "base_url": os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434")},
 }
-OPENAI_JUDGES = {
+DEFAULT_OPENAI_JUDGES = {
     "gpt-4o-mini": {"kind": "openai"},
 }
-JUDGES = {**OLLAMA_JUDGES, **OPENAI_JUDGES}
+JUDGES = {**DEFAULT_OLLAMA_JUDGES, **DEFAULT_OPENAI_JUDGES}
 
 logger = logging.getLogger("judge_agreement")
 
@@ -502,7 +503,24 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--tasks", nargs="+", choices=["claim_ambiguity", "evidence_contradiction"],
                          default=["claim_ambiguity", "evidence_contradiction"])
-    parser.add_argument("--judges", nargs="+", choices=list(JUDGES), default=list(JUDGES))
+    parser.add_argument(
+        "--ollama-judges",
+        nargs="+",
+        default=list(DEFAULT_OLLAMA_JUDGES),
+        help="Local Ollama model names (space-separated).",
+    )
+    parser.add_argument(
+        "--openai-judges",
+        nargs="+",
+        default=list(DEFAULT_OPENAI_JUDGES),
+        help="OpenAI model names (space-separated).",
+    )
+    parser.add_argument(
+        "--judges",
+        nargs="+",
+        default=None,
+        help="Optional subset from the combined Ollama+OpenAI judge lists.",
+    )
     parser.add_argument("--jobs-local", type=int, default=8)
     parser.add_argument("--jobs-openai", type=int, default=16)
     parser.add_argument("--save-every", type=int, default=20)
@@ -516,10 +534,26 @@ def main() -> None:
     load_dotenv(REPO / "env", override=False)
     load_dotenv(REPO / ".env", override=False)
 
+    global JUDGES
+    ollama_base = os.environ.get("OLLAMA_BASE_URL", "http://localhost:11434")
+    JUDGES = {
+        **{name: {"kind": "ollama", "base_url": ollama_base} for name in args.ollama_judges},
+        **{name: {"kind": "openai"} for name in args.openai_judges},
+    }
+    if args.judges is None:
+        selected_judges = list(JUDGES)
+    else:
+        unknown = [name for name in args.judges if name not in JUDGES]
+        if unknown:
+            raise SystemExit(
+                f"Unknown judge(s): {unknown}. Provide them via --ollama-judges or --openai-judges."
+            )
+        selected_judges = args.judges
+
     sample_df = load_sample()
     build_human_subset(sample_df, args.human_subset_n, SEED)
 
-    for judge in args.judges:
+    for judge in selected_judges:
         jobs = args.jobs_local if JUDGES[judge]["kind"] == "ollama" else args.jobs_openai
         prompt_sets = {
             "claim_ambiguity": CLAIM_AMBIGUITY_PROMPTS,

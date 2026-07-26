@@ -1,0 +1,13 @@
+task,rater_a,rater_b,n_common,mean_abs_diff,median_abs_diff,agree_le_0.050,agree_le_0.100,agree_le_0.150
+claim_ambiguity,llama3.1:8b::pipeline_native,llama3.2:3b::pipeline_native,100,0.12024756472028146,0.08999999999999997,0.23,0.53,0.64
+claim_ambiguity,llama3.1:8b::pipeline_native,qwen2.5:7b-instruct::pipeline_native,100,0.14629302845846964,0.12500000000000003,0.32,0.38,0.53
+claim_ambiguity,llama3.2:3b::pipeline_native,qwen2.5:7b-instruct::pipeline_native,100,0.1220350722291125,0.1100000000000001,0.26,0.45,0.66
+evidence_ambiguity,llama3.1:8b::pipeline_native,llama3.2:3b::pipeline_native,100,0.135,0.0,0.77,0.78,0.78
+evidence_ambiguity,llama3.1:8b::pipeline_native,qwen2.5:7b-instruct::pipeline_native,100,0.17733333333333334,0.0,0.71,0.71,0.71
+evidence_ambiguity,llama3.2:3b::pipeline_native,qwen2.5:7b-instruct::pipeline_native,100,0.271,0.0,0.57,0.59,0.59
+grounding_ambiguity,llama3.1:8b::pipeline_native,llama3.2:3b::pipeline_native,61,0.5527127242124777,0.4999999998333333,0.16393442622950818,0.16393442622950818,0.18032786885245902
+grounding_ambiguity,llama3.1:8b::pipeline_native,qwen2.5:7b-instruct::pipeline_native,70,0.195952380920373,0.0,0.5571428571428572,0.5571428571428572,0.5571428571428572
+grounding_ambiguity,llama3.2:3b::pipeline_native,qwen2.5:7b-instruct::pipeline_native,61,0.5002537078317126,0.49999999949999996,0.14754098360655737,0.14754098360655737,0.16393442622950818
+reasoning_ambiguity,llama3.1:8b::pipeline_native,llama3.2:3b::pipeline_native,70,0.19642857142857142,0.25,0.35714285714285715,0.35714285714285715,0.35714285714285715
+reasoning_ambiguity,llama3.1:8b::pipeline_native,qwen2.5:7b-instruct::pipeline_native,70,0.15,0.125,0.5,0.5,0.5
+reasoning_ambiguity,llama3.2:3b::pipeline_native,qwen2.5:7b-instruct::pipeline_native,70,0.21785714285714286,0.25,0.38571428571428573,0.38571428571428573,0.38571428571428573

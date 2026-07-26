@@ -1,0 +1,13 @@
+task,rater_a,rater_b,n_common,mean_abs_diff,median_abs_diff,agree_le_0.050,agree_le_0.100,agree_le_0.150,agree_le_0.200,agree_le_0.250
+claim_ambiguity,gemma2:9b::pipeline_native,llama3.1:8b::pipeline_native,100,0.10840761974953152,0.09999999999999998,0.44,0.51,0.7,0.87,0.9
+claim_ambiguity,gemma2:9b::pipeline_native,qwen2.5:7b-instruct::pipeline_native,100,0.06360459638400816,0.023863636363636365,0.61,0.76,0.84,0.92,0.98
+claim_ambiguity,llama3.1:8b::pipeline_native,qwen2.5:7b-instruct::pipeline_native,100,0.14629302845846964,0.12500000000000003,0.32,0.38,0.53,0.76,0.86
+evidence_ambiguity,gemma2:9b::pipeline_native,llama3.1:8b::pipeline_native,100,0.12216666666666665,0.0,0.81,0.82,0.82,0.84,0.85
+evidence_ambiguity,gemma2:9b::pipeline_native,qwen2.5:7b-instruct::pipeline_native,100,0.15716666666666665,0.0,0.72,0.73,0.73,0.77,0.81
+evidence_ambiguity,llama3.1:8b::pipeline_native,qwen2.5:7b-instruct::pipeline_native,100,0.17733333333333334,0.0,0.71,0.71,0.71,0.77,0.82
+grounding_ambiguity,gemma2:9b::pipeline_native,llama3.1:8b::pipeline_native,69,0.11618357485941222,0.0,0.6086956521739131,0.6231884057971014,0.6231884057971014,0.7971014492753623,0.8405797101449275
+grounding_ambiguity,gemma2:9b::pipeline_native,qwen2.5:7b-instruct::pipeline_native,69,0.17487922699682767,0.0,0.5507246376811594,0.5507246376811594,0.5507246376811594,0.6666666666666666,0.6956521739130435
+grounding_ambiguity,llama3.1:8b::pipeline_native,qwen2.5:7b-instruct::pipeline_native,70,0.195952380920373,0.0,0.5571428571428572,0.5571428571428572,0.5571428571428572,0.6,0.6142857142857143
+reasoning_ambiguity,gemma2:9b::pipeline_native,llama3.1:8b::pipeline_native,70,0.18214285714285713,0.25,0.38571428571428573,0.38571428571428573,0.38571428571428573,0.38571428571428573,0.8857142857142857
+reasoning_ambiguity,gemma2:9b::pipeline_native,qwen2.5:7b-instruct::pipeline_native,70,0.23214285714285715,0.25,0.3,0.3,0.3,0.3,0.8285714285714286
+reasoning_ambiguity,llama3.1:8b::pipeline_native,qwen2.5:7b-instruct::pipeline_native,70,0.15,0.125,0.5,0.5,0.5,0.5,0.9285714285714286
