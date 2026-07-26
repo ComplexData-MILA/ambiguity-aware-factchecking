@@ -1,0 +1,117 @@
+{
+  "false_attribution": {
+    "type": "grounding",
+    "metric": "false_attribution",
+    "field": "phi_fa",
+    "kind": "continuous",
+    "n_claims_complete": 100,
+    "n_rows_with_errors": 0,
+    "mean_stdev": 0.043051923276397265,
+    "mean_range": 0.0926666666374111,
+    "correlations_vs_variant_1": {
+      "variant_1_vs_variant_2": 0.7831242227929242,
+      "variant_1_vs_variant_3": 0.8114360757100676
+    },
+    "icc_2_1": 0.7714920880538918
+  },
+  "instruction_ambiguity": {
+    "type": "grounding",
+    "metric": "instruction_ambiguity",
+    "field": "phi_ti",
+    "kind": "binary",
+    "n_claims_complete": 95,
+    "n_rows_with_errors": 5,
+    "pct_unanimous": 0.29473684210526313,
+    "mean_pairwise_agreement": 0.5298245614035088,
+    "fleiss_kappa": 0.05113297555157993
+  },
+  "ambiguity_awareness_failure": {
+    "type": "reasoning",
+    "metric": "ambiguity_awareness_failure",
+    "field": "ambiguity_awareness_failure",
+    "kind": "binary",
+    "n_claims_complete": 100,
+    "n_rows_with_errors": 0,
+    "pct_unanimous": 0.73,
+    "mean_pairwise_agreement": 0.82,
+    "fleiss_kappa": 0.6179966044142613
+  },
+  "evidence_reasoning_failure": {
+    "type": "reasoning",
+    "metric": "evidence_reasoning_failure",
+    "field": "phi_er",
+    "kind": "binary",
+    "n_claims_complete": 100,
+    "n_rows_with_errors": 0,
+    "pct_unanimous": 0.77,
+    "mean_pairwise_agreement": 0.8466666666666667,
+    "fleiss_kappa": 0.6110265516658212
+  },
+  "internal_contradiction": {
+    "type": "reasoning",
+    "metric": "internal_contradiction",
+    "field": "phi_ic",
+    "kind": "binary",
+    "n_claims_complete": 100,
+    "n_rows_with_errors": 0,
+    "pct_unanimous": 0.91,
+    "mean_pairwise_agreement": 0.9400000000000001,
+    "fleiss_kappa": 0.7403846153846151
+  },
+  "temporal_reasoning_failure": {
+    "type": "reasoning",
+    "metric": "temporal_reasoning_failure",
+    "field": "phi_tr",
+    "kind": "binary",
+    "n_claims_complete": 100,
+    "n_rows_with_errors": 0,
+    "pct_unanimous": 0.77,
+    "mean_pairwise_agreement": 0.8466666666666667,
+    "fleiss_kappa": 0.6644621668936005
+  },
+  "lexical_polysemy": {
+    "type": "claim",
+    "metric": "lexical_polysemy",
+    "field": "claim_level_score_approx",
+    "kind": "continuous",
+    "n_claims_complete": 100,
+    "n_rows_with_errors": 0,
+    "mean_stdev": 0.011615602771826408,
+    "mean_range": 0.025023199023199022,
+    "correlations_vs_variant_1": {
+      "variant_1_vs_variant_2": 0.7483041386779542,
+      "variant_1_vs_variant_3": 0.7491743460490182
+    },
+    "icc_2_1": 0.7435018339307414
+  },
+  "geographic_underspecification": {
+    "type": "claim",
+    "metric": "geographic_underspecification",
+    "field": "geographic_underspecification",
+    "kind": "continuous",
+    "n_claims_complete": 100,
+    "n_rows_with_errors": 0,
+    "mean_stdev": 0.09084569122536384,
+    "mean_range": 0.19699999999999998,
+    "correlations_vs_variant_1": {
+      "variant_1_vs_variant_2": 0.6386069139582896,
+      "variant_1_vs_variant_3": 0.562021524733894
+    },
+    "icc_2_1": 0.5691020502841532
+  },
+  "temporal_underspecification": {
+    "type": "claim",
+    "metric": "temporal_underspecification",
+    "field": "temporal_underspecification",
+    "kind": "continuous",
+    "n_claims_complete": 100,
+    "n_rows_with_errors": 0,
+    "mean_stdev": 0.10686062835653982,
+    "mean_range": 0.235,
+    "correlations_vs_variant_1": {
+      "variant_1_vs_variant_2": 0.5963496657324745,
+      "variant_1_vs_variant_3": 0.6859864948424798
+    },
+    "icc_2_1": 0.5487037937361794
+  }
+}

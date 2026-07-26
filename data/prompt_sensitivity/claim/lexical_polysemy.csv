@@ -1,0 +1,3234 @@
+claim_id,claim,variant,num_ambiguous_lemmas,ambiguous_lemmas,claim_level_score_approx,raw,error
+05130820-18c3-4cef-a6a4-7c8d18d3839b,immunosuppression is associated with a higher risk of moderate to severe acute respiratory distress syndrome in covid-19.,1,2,"[""moderate"", ""acute""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""moderate"",
+      ""sense_examples"": [""not extreme or intense"", ""a level of severity between mild and severe""]
+    },
+    {
+      ""lemma"": ""acute"",
+      ""sense_examples"": [""occurring suddenly, often with a rapid onset"", ""relating to the short-term treatment of a medical condition""]
+    }
+  ]
+}",
+05130820-18c3-4cef-a6a4-7c8d18d3839b,immunosuppression is associated with a higher risk of moderate to severe acute respiratory distress syndrome in covid-19.,2,2,"[""moderate"", ""severe""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""moderate"",
+      ""sense_examples"": [""not extreme or intense"", ""relating to the middle range of something""]
+    },
+    {
+      ""lemma"": ""severe"",
+      ""sense_examples"": [""extremely bad or unpleasant"", ""very serious or critical""]
+    }
+  ]
+}",
+05130820-18c3-4cef-a6a4-7c8d18d3839b,immunosuppression is associated with a higher risk of moderate to severe acute respiratory distress syndrome in covid-19.,3,2,"[""moderate"", ""severe""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""moderate"",
+      ""sense_examples"": [""not extreme or intense"", ""a type of medication used to treat certain conditions""]
+    },
+    {
+      ""lemma"": ""severe"",
+      ""sense_examples"": [""extremely bad or unpleasant"", ""a medical term describing a high level of disease severity""]
+    }
+  ]
+}",
+09cadf38-fa28-4460-bb80-2947a3b80459,moderna announces first participants dosed in phase 2/3 study of covid-19 vaccine candidate in adolescents,1,2,"[""phase"", ""study""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""phase"",
+      ""sense_examples"": [""a stage or period in a process or development"", ""a distinct part of a clinical trial""]
+    },
+    {
+      ""lemma"": ""study"",
+      ""sense_examples"": [""an investigation into a subject, especially one that is systematic and scientific"", ""the act of applying oneself to acquire knowledge or skill""]
+    }
+  ]
+}",
+09cadf38-fa28-4460-bb80-2947a3b80459,moderna announces first participants dosed in phase 2/3 study of covid-19 vaccine candidate in adolescents,2,2,"[""phase"", ""dose""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""phase"",
+      ""sense_examples"": [""a stage or period in a process or development"", ""a distinct part of an experiment or clinical trial""]
+    },
+    {
+      ""lemma"": ""dose"",
+      ""sense_examples"": [""the amount of a drug given to a patient at one time"", ""a portion of something, especially food or medicine""]
+    }
+  ]
+}",
+09cadf38-fa28-4460-bb80-2947a3b80459,moderna announces first participants dosed in phase 2/3 study of covid-19 vaccine candidate in adolescents,3,2,"[""phase"", ""study""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""phase"",
+      ""sense_examples"": [""a stage or period in a process or development"", ""a distinct part of a clinical trial""]
+    },
+    {
+      ""lemma"": ""study"",
+      ""sense_examples"": [""an investigation or examination of something"", ""a clinical trial to test the safety and efficacy of a treatment""]
+    }
+  ]
+}",
+0e26c76d-f210-4ca1-b1bb-6b3ececc767d,use of convalescent serum reduces severity of covid-19 in nonhuman modelss,1,2,"[""covid-19"", ""model""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""a disease caused by a coronavirus, COVID-19"", ""the name given to the disease itself""]
+    },
+    {
+      ""lemma"": ""model"",
+      ""sense_examples"": [""an object or system that represents something else, often in a simplified way"", ""a person or animal used for demonstration or testing""]
+    }
+  ]
+}",
+0e26c76d-f210-4ca1-b1bb-6b3ececc767d,use of convalescent serum reduces severity of covid-19 in nonhuman modelss,2,2,"[""covid-19"", ""model""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""a disease caused by SARS-CoV-2 virus"", ""the name given to the disease itself""]
+    },
+    {
+      ""lemma"": ""model"",
+      ""sense_examples"": [""a simplified representation of a system or concept"", ""an organism or animal used in scientific research""]
+    }
+  ]
+}",
+0e26c76d-f210-4ca1-b1bb-6b3ececc767d,use of convalescent serum reduces severity of covid-19 in nonhuman modelss,3,2,"[""covid-19"", ""model""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""a disease caused by the SARS-CoV-2 virus"", ""the name given to a specific instance or occurrence of this disease""]
+    },
+    {
+      ""lemma"": ""model"",
+      ""sense_examples"": [""a simplified representation of a system or concept"", ""an organism or animal used in scientific research, especially for testing the effects of a treatment""]
+    }
+  ]
+}",
+10d73977-a4c2-45d5-9852-f3037dc8f905,johnson & johnson announces initiation of rolling submission for its single-dose janssen covid-19 vaccine candidate with the european medicines agency,1,2,"[""janssen"", ""agency""]",0.1,"{
+  ""ambiguous"": [
+    {""lemma"":""janssen"", ""sense_examples"":[""a Dutch pharmaceutical company founded by Frans Janssen"",""the name of a COVID-19 vaccine developed by Johnson & Johnson""]},
+    {""lemma"":""agency"", ""sense_examples"":[""an organization that regulates or supervises an activity or industry"",""a person or thing that acts on behalf of another""]}
+  ]
+}",
+10d73977-a4c2-45d5-9852-f3037dc8f905,johnson & johnson announces initiation of rolling submission for its single-dose janssen covid-19 vaccine candidate with the european medicines agency,2,2,"[""agency"", ""dose""]",0.1,"{
+  ""ambiguous"": [
+    {""lemma"":""agency"", ""sense_examples"":[""an organization that regulates or oversees a particular activity"",""a person or business that represents another in a transaction""]},
+    {""lemma"":""dose"", ""sense_examples"":[""the amount of a medicine taken at one time"",""a share or portion of something, especially food or drink""]}
+  ]
+}",
+10d73977-a4c2-45d5-9852-f3037dc8f905,johnson & johnson announces initiation of rolling submission for its single-dose janssen covid-19 vaccine candidate with the european medicines agency,3,2,"[""janssen"", ""agency""]",0.1,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""janssen"",
+      ""sense_examples"": [""a Dutch pharmaceutical company"", ""the name of a COVID-19 vaccine developed by Johnson & Johnson""]
+    },
+    {
+      ""lemma"": ""agency"",
+      ""sense_examples"": [""an organization that regulates or supervises an activity or industry"", ""a person or thing that acts on behalf of another""]
+    }
+  ]
+}",
+11c94013-31d6-440e-92fb-52129abbbe3e,early high-titer plasma therapy to prevent severe covid-19 in older calves.,1,2,"[""plasma"", ""therapy""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {""lemma"":""plasma"", ""sense_examples"":[""the liquid part of blood, or a type of medical treatment"",""a type of cow, especially one raised for beef""]},
+    {""lemma"":""therapy"", ""sense_examples"":[""treatment intended to cure or alleviate a disease or condition"",""an activity or practice that is considered enjoyable and rewarding""]}
+  ]
+}",
+11c94013-31d6-440e-92fb-52129abbbe3e,early high-titer plasma therapy to prevent severe covid-19 in older calves.,2,4,"[""plasma"", ""therapy"", ""covid-19"", ""calves""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {""lemma"":""plasma"", ""sense_examples"":[""the liquid part of blood, excluding cells"",""a type of electromagnetic radiation""]},
+    {""lemma"":""therapy"", ""sense_examples"":[""treatment intended to cure or alleviate a medical condition"",""a form of treatment for a specific disease or condition""]},
+    {""lemma"":""covid-19"", ""sense_examples"":[""a viral respiratory illness caused by SARS-CoV-2"",""the 19th letter of the Greek alphabet, Chi (Χ)""]},
+    {""lemma"":""calves"", ""sense_examples"":[""young cattle, typically between birth and weaning"",""the lower part of a leg, especially below the knee""]}
+  ]
+}",
+11c94013-31d6-440e-92fb-52129abbbe3e,early high-titer plasma therapy to prevent severe covid-19 in older calves.,3,2,"[""plasma"", ""therapy""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""plasma"",
+      ""sense_examples"": [""the liquid part of blood, excluding cells"", ""a type of medical treatment or therapy""]
+    },
+    {
+      ""lemma"": ""therapy"",
+      ""sense_examples"": [""treatment intended to cure or alleviate a disease"", ""a form of physical exercise or training""]
+    }
+  ]
+}",
+12d07fe6-d28b-4031-bc4a-a96acf8aaf98,ecuador sees massive surge in compliance in april,1,2,"[""compliance"", ""surge""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""compliance"",
+      ""sense_examples"": [""adherence to rules or regulations"", ""the act of yielding to a request or demand""]
+    },
+    {
+      ""lemma"": ""surge"",
+      ""sense_examples"": [""a sudden increase in something, especially a problem or difficulty"", ""a sudden movement or flow of people or things""]
+    }
+  ]
+}",
+12d07fe6-d28b-4031-bc4a-a96acf8aaf98,ecuador sees massive surge in compliance in april,2,2,"[""compliance"", ""surge""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""compliance"",
+      ""sense_examples"": [""adherence to rules or regulations"", ""the act of yielding or submitting""]
+    },
+    {
+      ""lemma"": ""surge"",
+      ""sense_examples"": [""a sudden increase in something, especially a problem or difficulty"", ""a sudden movement or flow of water""]
+    }
+  ]
+}",
+12d07fe6-d28b-4031-bc4a-a96acf8aaf98,ecuador sees massive surge in compliance in april,3,2,"[""compliance"", ""surge""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""compliance"",
+      ""sense_examples"": [""the act of adhering to a rule or standard"", ""a company's ability to adapt to regulatory requirements""]
+    },
+    {
+      ""lemma"": ""surge"",
+      ""sense_examples"": [""a sudden increase in something, especially a quantity or amount"", ""a wave or swell of water, especially one that is powerful and destructive""]
+    }
+  ]
+}",
+12f5d539-2a45-46ca-b2b5-523fcdcd0fdb,immunological memory to sars-cov-2 assessed for greater than six hours after infection,1,2,"[""memory"", ""infection""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""memory"",
+      ""sense_examples"": [""the ability of an organism to recall past events or experiences"", ""a region of the brain that stores information""]
+    },
+    {
+      ""lemma"": ""infection"",
+      ""sense_examples"": [""the invasion and colonization of a host organism by a pathogen"", ""a state of being affected by a disease-causing agent""]
+    }
+  ]
+}",
+12f5d539-2a45-46ca-b2b5-523fcdcd0fdb,immunological memory to sars-cov-2 assessed for greater than six hours after infection,2,2,"[""memory"", ""infection""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""memory"",
+      ""sense_examples"": [""the ability of an organism to recall past events"", ""a region of the brain that stores information""]
+    },
+    {
+      ""lemma"": ""infection"",
+      ""sense_examples"": [""the invasion and colonization of a host by a pathogen"", ""a process or situation in which something unwanted is introduced into a system""]
+    }
+  ]
+}",
+12f5d539-2a45-46ca-b2b5-523fcdcd0fdb,immunological memory to sars-cov-2 assessed for greater than six hours after infection,3,2,"[""memory"", ""infection""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""memory"",
+      ""sense_examples"": [""the ability of an organism to recall past events or experiences"", ""a region of the brain that stores information""]
+    },
+    {
+      ""lemma"": ""infection"",
+      ""sense_examples"": [""the invasion and colonization of a host organism by a pathogen"", ""a process or situation in which something unwanted is introduced into a system""]
+    }
+  ]
+}",
+15fa76dc-88a8-4c84-8363-c3573290c59f,italian doctors find differences between covid-19 and inflammatory disorder,1,2,"[""covid-19"", ""inflammatory""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {""lemma"":""covid-19"", ""sense_examples"":[""a disease caused by the SARS-CoV-2 virus"",""a colloquial or informal term for COVID-19, not a formal medical definition""]},
+    {""lemma"":""inflammatory"", ""sense_examples"":[""relating to inflammation of body tissues"",""describing a type of disorder characterized by inflammation""]}
+  ]
+}",
+15fa76dc-88a8-4c84-8363-c3573290c59f,italian doctors find differences between covid-19 and inflammatory disorder,2,2,"[""covid-19"", ""inflammatory""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""a disease caused by a coronavirus, COVID-19"", ""the name of the disease itself""]
+    },
+    {
+      ""lemma"": ""inflammatory"",
+      ""sense_examples"": [""relating to or characterized by inflammation"", ""caused by an inflammatory response in the body""]
+    }
+  ]
+}",
+15fa76dc-88a8-4c84-8363-c3573290c59f,italian doctors find differences between covid-19 and inflammatory disorder,3,2,"[""covid-19"", ""inflammatory disorder""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""a disease caused by the SARS-CoV-2 virus"", ""the name of a specific study or dataset""]
+    },
+    {
+      ""lemma"": ""inflammatory disorder"",
+      ""sense_examples"": [""a medical condition characterized by inflammation, such as rheumatoid arthritis"", ""a type of disease or condition that is not specified""]
+    }
+  ]
+}",
+1839e644-e914-45c0-9dde-79e7679f08b9,cholesterol 25-hydroxylase suppresses sars-cov-2 replication by inducing membrane fusion,1,3,"[""cholesterol"", ""hydroxylase"", ""sars-cov-2""]",0.3,"{
+  ""ambiguous"": [
+    {""lemma"":""cholesterol"", ""sense_examples"":[""a type of fat found in blood, associated with heart health"",""a type of steroid molecule involved in various biological processes""]},
+    {""lemma"":""hydroxylase"", ""sense_examples"":[""an enzyme that adds a hydroxyl group to a substrate"",""a general term for enzymes that catalyze oxidation reactions""]},
+    {""lemma"":""sars-cov-2"", ""sense_examples"":[""the virus responsible for COVID-19, a respiratory disease"",""a hypothetical or fictional virus (SARS-CoV-2 is the actual name of the virus)""]}
+  ]
+}",
+1839e644-e914-45c0-9dde-79e7679f08b9,cholesterol 25-hydroxylase suppresses sars-cov-2 replication by inducing membrane fusion,2,2,"[""cholesterol"", ""hydroxylase""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""cholesterol"",
+      ""sense_examples"": [""a type of fat found in blood and tissues"", ""the steroid produced by the body's cells""]
+    },
+    {
+      ""lemma"": ""hydroxylase"",
+      ""sense_examples"": [""an enzyme that adds a hydroxyl group to a substrate"", ""a suffix used in chemical nomenclature indicating an enzyme""]
+    }
+  ]
+}",
+1839e644-e914-45c0-9dde-79e7679f08b9,cholesterol 25-hydroxylase suppresses sars-cov-2 replication by inducing membrane fusion,3,2,"[""cholesterol"", ""hydroxylase""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""cholesterol"",
+      ""sense_examples"": [""a type of fat found in the bloodstream"", ""the steroid produced by the liver and involved in various cellular processes""]
+    },
+    {
+      ""lemma"": ""hydroxylase"",
+      ""sense_examples"": [""an enzyme that adds a hydroxyl group to a substrate"", ""a class of enzymes involved in various biochemical reactions""]
+    }
+  ]
+}",
+2a0aba26-1044-4917-a611-f265bf10fe36,cytodyn reports strong results from eind covid-19 patients treated with leronlimab ; few of patients have demonstrated remarkable recoveries,1,2,"[""covid"", ""leronlimab""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid"",
+      ""sense_examples"": [""a respiratory disease caused by the SARS-CoV-2 virus"", ""the fourth letter in the word COVID""]
+    },
+    {
+      ""lemma"": ""leronlimab"",
+      ""sense_examples"": [""an experimental monoclonal antibody treatment for COVID-19"", ""a hypothetical or fictional name""]
+    }
+  ]
+}",
+2a0aba26-1044-4917-a611-f265bf10fe36,cytodyn reports strong results from eind covid-19 patients treated with leronlimab ; few of patients have demonstrated remarkable recoveries,2,3,"[""covid-19"", ""leronlimab"", ""cytodyn""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {""lemma"":""covid-19"", ""sense_examples"":[""a disease caused by the SARS-CoV-2 virus, first identified in late 2019"",""the fourth pandemic of a coronavirus, following SARS, MERS, and SARS-CoV""]},
+    {""lemma"":""leronlimab"", ""sense_examples"":[""a monoclonal antibody used to treat COVID-19, among other conditions"",""a monoclonal antibody used to treat multiple myeloma and HIV""]},
+    {""lemma"":""cytodyn"", ""sense_examples"":[""a company developing treatments for COVID-19, including leronlimab"",""an abbreviation for 'cytokine dynamics', possibly referring to a research or medical concept""]}
+  ]
+}",
+2a0aba26-1044-4917-a611-f265bf10fe36,cytodyn reports strong results from eind covid-19 patients treated with leronlimab ; few of patients have demonstrated remarkable recoveries,3,2,"[""covid"", ""leronlimab""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid"",
+      ""sense_examples"": [""a respiratory disease caused by the SARS-CoV-2 virus"", ""an abbreviation for 'Covid-19'""]
+    },
+    {
+      ""lemma"": ""leronlimab"",
+      ""sense_examples"": [""a monoclonal antibody used to treat COVID-19 and other diseases"", ""a medication with a different, unspecified use or mechanism of action""]
+    }
+  ]
+}",
+2ad648f5-ee54-4b47-97a3-728a1728661c,major new lineages of sars-cov-2 emerge and spread in south china during lockdown.,1,2,"[""lineage"", ""lockdown""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""lineage"",
+      ""sense_examples"": [""a group of organisms that share a common ancestor"", ""a sequence of related viruses""]
+    },
+    {
+      ""lemma"": ""lockdown"",
+      ""sense_examples"": [""a period of time when people are required to stay at home due to an emergency or pandemic"", ""a restriction on the movement of animals, especially in zoos or wildlife reserves""]
+    }
+  ]
+}",
+2ad648f5-ee54-4b47-97a3-728a1728661c,major new lineages of sars-cov-2 emerge and spread in south china during lockdown.,2,2,"[""lineage"", ""lockdown""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""lineage"",
+      ""sense_examples"": [""a group of organisms that share a common ancestor"", ""a sequence of code or data in computer science""]
+    },
+    {
+      ""lemma"": ""lockdown"",
+      ""sense_examples"": [""a period of time when people are required to stay at home due to an emergency"", ""a mechanism used to secure a lock, such as a door or a machine""]
+    }
+  ]
+}",
+2ad648f5-ee54-4b47-97a3-728a1728661c,major new lineages of sars-cov-2 emerge and spread in south china during lockdown.,3,2,"[""lineage"", ""emerge""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""lineage"",
+      ""sense_examples"": [""a group of organisms that share a common ancestor"", ""a sequence of code or data in computer science""]
+    },
+    {
+      ""lemma"": ""emerge"",
+      ""sense_examples"": [""to come into existence or notice"", ""to move out from a hidden or enclosed place""]
+    }
+  ]
+}",
+2d18ed53-3b2d-4306-8b42-857da9722827,coronavirus vaccine to be tested on animals by june 1,1,1,"[""vaccine""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a substance used to stimulate an immune response against a disease"", ""a product that is being tested or developed""]
+    }
+  ]
+}",
+2d18ed53-3b2d-4306-8b42-857da9722827,coronavirus vaccine to be tested on animals by june 1,2,1,"[""vaccine""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a substance used to stimulate an immune response"", ""a product that is being tested for safety and efficacy""]
+    }
+  ]
+}",
+2d18ed53-3b2d-4306-8b42-857da9722827,coronavirus vaccine to be tested on animals by june 1,3,2,"[""vaccine"", ""coronavirus""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a substance used to stimulate the production of antibodies and provide immunity against one or several diseases"", ""a device or system that protects something from harm""]
+    },
+    {
+      ""lemma"": ""coronavirus"",
+      ""sense_examples"": [""a type of virus that causes COVID-19, a respiratory disease"", ""a computer program designed to look for and destroy malicious software""]
+    }
+  ]
+}",
+2d4ed4d9-97f1-4397-84a2-dc2bf3d520e8,quantitative assays reveal no fusion at minimal levels of sars-cov-2 spike protein and fusion-from-without,1,2,"[""fusion"", ""protein""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {""lemma"":""fusion"", ""sense_examples"":[""a process where two or more things combine to form a single entity"",""the act of fusing with something else, especially in the context of viruses""]},
+    {""lemma"":""protein"", ""sense_examples"":[""any of the complex organic molecules that make up living tissues and are essential for life"",""a specific type of protein associated with a particular function or characteristic""]}
+  ]
+}",
+2d4ed4d9-97f1-4397-84a2-dc2bf3d520e8,quantitative assays reveal no fusion at minimal levels of sars-cov-2 spike protein and fusion-from-without,2,2,"[""fusion"", ""protein""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""fusion"",
+      ""sense_examples"": [""a chemical reaction that combines two substances"", ""the process by which a virus enters a host cell""]
+    },
+    {
+      ""lemma"": ""protein"",
+      ""sense_examples"": [""a complex molecule composed of amino acids"", ""a specific type of protein, such as the SARS-CoV-2 spike protein mentioned in the claim""]
+    }
+  ]
+}",
+2d4ed4d9-97f1-4397-84a2-dc2bf3d520e8,quantitative assays reveal no fusion at minimal levels of sars-cov-2 spike protein and fusion-from-without,3,2,"[""fusion"", ""protein""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""fusion"",
+      ""sense_examples"": [""a process in which two or more things combine to form a single entity"", ""the act of fusing with something, especially a virus""]
+    },
+    {
+      ""lemma"": ""protein"",
+      ""sense_examples"": [""any of the complex organic molecules that make up living tissues and are essential for life"", ""a specific type of protein, such as a spike protein""]
+    }
+  ]
+}",
+2dedb318-6463-478b-a92d-dba64845e227,the rat brain vasculature shows a distinct expression pattern of sars-cov-2 entry factors,1,5,"[""brain"", ""vasculature"", ""expression"", ""pattern"", ""entry""]",0.35714285714285715,"{
+  ""ambiguous"": [
+    {""lemma"":""brain"",
+      ""sense_examples"":[""the organ of thought, emotion, and sensory processing in vertebrates"",""a part or region of the body's nervous system""]},
+    {""lemma"":""vasculature"",
+      ""sense_examples"":[""the network of blood vessels in an organism"",""a system of tubes or pipes for conveying fluids or gases""]},
+    {""lemma"":""expression"",
+      ""sense_examples"":[""the act of showing a particular emotion or quality"",""the production of a gene's product, such as a protein""]},
+    {""lemma"":""pattern"",
+      ""sense_examples"":[""a repeated design or shape in art or architecture"",""a regular and consistent way of doing something""]},
+    {""lemma"":""entry"",
+      ""sense_examples"":[""the act of coming into a place or situation"",""a point at which something enters a system or process""]}
+  ]
+}",
+2dedb318-6463-478b-a92d-dba64845e227,the rat brain vasculature shows a distinct expression pattern of sars-cov-2 entry factors,2,2,"[""rat"", ""brain""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""rat"",
+      ""sense_examples"": [""a rodent mammal often used in scientific research"", ""an informal term for a person who is considered annoying or obnoxious""]
+    },
+    {
+      ""lemma"": ""brain"",
+      ""sense_examples"": [""the organ of the central nervous system that controls thought and movement"", ""the innermost part of a fruit, containing seeds""]
+    }
+  ]
+}",
+2dedb318-6463-478b-a92d-dba64845e227,the rat brain vasculature shows a distinct expression pattern of sars-cov-2 entry factors,3,2,"[""brain"", ""vasculature""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""brain"",
+      ""sense_examples"": [""a vital organ in the skull that contains the cerebrum, cerebellum, and other parts"", ""the interior or core of something""]
+    },
+    {
+      ""lemma"": ""vasculature"",
+      ""sense_examples"": [""the system of blood vessels in an organism"", ""the network of tubes or pipes for conveying fluids or gases""]
+    }
+  ]
+}",
+315478d9-7f7e-4176-85e1-f0a895ac567b,the d614g mutation in the sars-cov2 spike protein reduces infectivity in an ace2 receptor dependent manner,1,2,"[""mutation"", ""protein""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""mutation"",
+      ""sense_examples"": [""a change in the DNA sequence of a gene"", ""a sudden or unexpected change in behavior""]
+    },
+    {
+      ""lemma"": ""protein"",
+      ""sense_examples"": [""a large, complex molecule made up of amino acids"", ""the official representative of an organization""]
+    }
+  ]
+}",
+315478d9-7f7e-4176-85e1-f0a895ac567b,the d614g mutation in the sars-cov2 spike protein reduces infectivity in an ace2 receptor dependent manner,2,2,"[""mutation"", ""protein""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""mutation"",
+      ""sense_examples"": [""a change in the DNA sequence of a gene"", ""a sudden or unexpected change in behavior""]
+    },
+    {
+      ""lemma"": ""protein"",
+      ""sense_examples"": [""a long chain of amino acids that performs a specific function in an organism"", ""any type of complex substance, especially one used as a food supplement""]
+    }
+  ]
+}",
+315478d9-7f7e-4176-85e1-f0a895ac567b,the d614g mutation in the sars-cov2 spike protein reduces infectivity in an ace2 receptor dependent manner,3,2,"[""mutation"", ""protein""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""mutation"",
+      ""sense_examples"": [""a change in the DNA sequence of a gene"", ""a sudden or unexpected change in something""]
+    },
+    {
+      ""lemma"": ""protein"",
+      ""sense_examples"": [""a large, complex molecule made up of amino acids"", ""a type of software that runs on a computer""]
+    }
+  ]
+}",
+325e344c-87b0-40dc-a30f-20e666fdc25e,remdesivir and chloroquine effectively inhibit the recently emerged novel coronavirus in humans,1,1,"[""chloroquine""]",0.08333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""chloroquine"",
+      ""sense_examples"": [""an antimalarial drug"", ""a medication used to treat autoimmune diseases""]
+    }
+  ]
+}",
+325e344c-87b0-40dc-a30f-20e666fdc25e,remdesivir and chloroquine effectively inhibit the recently emerged novel coronavirus in humans,2,1,"[""chloroquine""]",0.08333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""chloroquine"",
+      ""sense_examples"": [""an antimalarial drug"", ""a compound used to treat autoimmune diseases""]
+    }
+  ]
+}",
+325e344c-87b0-40dc-a30f-20e666fdc25e,remdesivir and chloroquine effectively inhibit the recently emerged novel coronavirus in humans,3,1,"[""chloroquine""]",0.08333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""chloroquine"",
+      ""sense_examples"": [""an antimalarial drug"", ""a medication used to treat autoimmune diseases""]
+    }
+  ]
+}",
+36bef940-3a69-41ca-ae07-2d14613f1cc7,abu dhabi health chief volunteers to be any patient to test covid-19 vaccine,1,2,"[""covid"", ""vaccine""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid"",
+      ""sense_examples"": [""a respiratory disease caused by a coronavirus"", ""an abbreviation for 'COronaVIrus Disease'""]
+    },
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a substance used to stimulate the production of antibodies and provide immunity against one or several diseases"", ""a product that is not effective in preventing disease, especially when tested on humans""]
+    }
+  ]
+}",
+36bef940-3a69-41ca-ae07-2d14613f1cc7,abu dhabi health chief volunteers to be any patient to test covid-19 vaccine,2,2,"[""chief"", ""patient""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""chief"",
+      ""sense_examples"": [""a high-ranking official in an organization"", ""the head or leader of a group""]
+    },
+    {
+      ""lemma"": ""patient"",
+      ""sense_examples"": [""a person receiving medical treatment"", ""a person who is tolerant and understanding""]
+    }
+  ]
+}",
+36bef940-3a69-41ca-ae07-2d14613f1cc7,abu dhabi health chief volunteers to be any patient to test covid-19 vaccine,3,2,"[""vaccine"", ""covid-19""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a preparation used to stimulate the production of antibodies and provide immunity against one or several diseases"", ""a substance that is introduced into a plant to prevent or cure disease""]
+    },
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""the disease caused by the SARS-CoV-2 virus, characterized by symptoms such as fever and cough"", ""a 2019 Chinese film directed by Xiaogang Feng""]
+    }
+  ]
+}",
+37d10322-0c23-495d-ade7-eca657fbc059,the usert have enough hospital beds for a bad coronavirus outbreak,1,2,"[""hospital"", ""bed""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {""lemma"":""hospital"", ""sense_examples"":[""a building or facility where medical care is provided"",""a place of shelter, especially for travelers or refugees""]},
+    {""lemma"":""bed"", ""sense_examples"":[""a piece of furniture for sleeping on"",""a hospital bed, a place to receive medical treatment""]}
+  ]
+}",
+37d10322-0c23-495d-ade7-eca657fbc059,the usert have enough hospital beds for a bad coronavirus outbreak,2,2,"[""hospital"", ""bed""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {""lemma"":""hospital"", ""sense_examples"":[""a building or facility where medical care is provided"",""a place of refuge or shelter""]},
+    {""lemma"":""bed"", ""sense_examples"":[""a piece of furniture for sleeping or resting"",""a unit of measurement, especially in computing and data storage""]}
+  ]
+}",
+37d10322-0c23-495d-ade7-eca657fbc059,the usert have enough hospital beds for a bad coronavirus outbreak,3,2,"[""hospital"", ""bed""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""hospital"",
+      ""sense_examples"": [""a building or facility where medical care is provided"", ""an institution that provides shelter, food, and other forms of support""]
+    },
+    {
+      ""lemma"": ""bed"",
+      ""sense_examples"": [""a piece of furniture for sleeping or resting on"", ""a place in a hospital or other healthcare facility where a patient can be treated""]
+    }
+  ]
+}",
+3963d787-96f6-43a8-8702-21f39a1b489b,massachusetts general hospital covid-19 registry reveals three distinct populations of hospitalized patients by race and ethnicity,1,2,"[""registry"", ""population""]",0.125,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""registry"",
+      ""sense_examples"": [""a database or record system for managing information"", ""a group of people who are registered to participate in an activity""]
+    },
+    {
+      ""lemma"": ""population"",
+      ""sense_examples"": [""the number of individuals living in a particular area"", ""a group of people with shared characteristics or traits""]
+    }
+  ]
+}",
+3963d787-96f6-43a8-8702-21f39a1b489b,massachusetts general hospital covid-19 registry reveals three distinct populations of hospitalized patients by race and ethnicity,2,2,"[""registry"", ""population""]",0.125,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""registry"",
+      ""sense_examples"": [""a database or record system for tracking information"", ""an official list or directory""]
+    },
+    {
+      ""lemma"": ""population"",
+      ""sense_examples"": [""the number of individuals in a given area or group"", ""a group of people with shared characteristics or traits""]
+    }
+  ]
+}",
+3963d787-96f6-43a8-8702-21f39a1b489b,massachusetts general hospital covid-19 registry reveals three distinct populations of hospitalized patients by race and ethnicity,3,2,"[""registry"", ""population""]",0.125,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""registry"",
+      ""sense_examples"": [""a database or record system for managing information"", ""a group of people who are registered to participate in an activity""]
+    },
+    {
+      ""lemma"": ""population"",
+      ""sense_examples"": [""the number of individuals living in a particular area"", ""a group of people with shared characteristics, such as race and ethnicity""]
+    }
+  ]
+}",
+3a3cc000-3e5c-47c5-ab79-cd9ed7bb9f44,cholesterol 25-hydroxylase suppresses sars-cov-2 replication by blocking membrane fusion,1,3,"[""cholesterol"", ""hydroxylase"", ""membrane""]",0.3,"{
+  ""ambiguous"": [
+    {""lemma"":""cholesterol"", ""sense_examples"":[""a type of fat found in blood, associated with heart health"",""a type of steroid molecule involved in cell signaling""]},
+    {""lemma"":""hydroxylase"", ""sense_examples"":[""an enzyme that adds a hydroxyl group to a substrate"",""a suffix used in chemical nomenclature indicating an enzyme's function""]},
+    {""lemma"":""membrane"", ""sense_examples"":[""a thin layer of tissue surrounding cells, organelles, or other structures"",""a type of biological barrier or separator""]}
+  ]
+}",
+3a3cc000-3e5c-47c5-ab79-cd9ed7bb9f44,cholesterol 25-hydroxylase suppresses sars-cov-2 replication by blocking membrane fusion,2,2,"[""cholesterol"", ""hydroxylase""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""cholesterol"",
+      ""sense_examples"": [""a type of fat found in blood and tissues"", ""the steroid produced by the body's cells""]
+    },
+    {
+      ""lemma"": ""hydroxylase"",
+      ""sense_examples"": [""an enzyme that adds a hydroxyl group to a substrate"", ""a suffix used in chemical nomenclature indicating an enzyme""]
+    }
+  ]
+}",
+3a3cc000-3e5c-47c5-ab79-cd9ed7bb9f44,cholesterol 25-hydroxylase suppresses sars-cov-2 replication by blocking membrane fusion,3,2,"[""cholesterol"", ""hydroxylase""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""cholesterol"",
+      ""sense_examples"": [""a type of fat found in the bloodstream"", ""the steroid produced by the liver and involved in various cellular processes""]
+    },
+    {
+      ""lemma"": ""hydroxylase"",
+      ""sense_examples"": [""an enzyme that adds a hydroxyl group to a substrate"", ""a class of enzymes involved in various biochemical reactions""]
+    }
+  ]
+}",
+3c34cfa1-bfb7-4494-a2c2-81c9261aaac4,colchicine increased lung injury in experimental acute respiratory distress syndrome,1,2,"[""colchicine"", ""injury""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""colchicine"",
+      ""sense_examples"": [""a medication used to treat gout"", ""an alkaloid extracted from the autumn crocus plant""]
+    },
+    {
+      ""lemma"": ""injury"",
+      ""sense_examples"": [""physical harm or damage to a person or thing"", ""harm or damage caused by an action or event""]
+    }
+  ]
+}",
+3c34cfa1-bfb7-4494-a2c2-81c9261aaac4,colchicine increased lung injury in experimental acute respiratory distress syndrome,2,2,"[""colchicine"", ""injury""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""colchicine"",
+      ""sense_examples"": [""a medication used to treat gout"", ""an alkaloid extracted from the autumn crocus plant""]
+    },
+    {
+      ""lemma"": ""injury"",
+      ""sense_examples"": [""physical harm or damage to a person or thing"", ""a negative impact on someone's health or well-being""]
+    }
+  ]
+}",
+3c34cfa1-bfb7-4494-a2c2-81c9261aaac4,colchicine increased lung injury in experimental acute respiratory distress syndrome,3,2,"[""colchicine"", ""injury""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""colchicine"",
+      ""sense_examples"": [""a medication used to treat gout"", ""an alkaloid extracted from the autumn crocus plant, which has been studied for its potential effects on various biological processes""]
+    },
+    {
+      ""lemma"": ""injury"",
+      ""sense_examples"": [""physical harm or damage to a person or their property"", ""harm or damage caused to an organ or tissue in an experimental setting""]
+    }
+  ]
+}",
+3ecce276-e6b1-4ba3-9d12-843991ebfcae,fujifilm tests favipiravir as covid-19 treatment,1,2,"[""fujifilm"", ""favipiravir""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {""lemma"":""fujifilm"", ""sense_examples"":[""a Japanese multinational photography and imaging company"",""a brand of film or camera equipment""]},
+    {""lemma"":""favipiravir"", ""sense_examples"":[""an antiviral medication used to treat COVID-19, also known as Avigan"",""a fictional character or concept""]}
+  ]
+}",
+3ecce276-e6b1-4ba3-9d12-843991ebfcae,fujifilm tests favipiravir as covid-19 treatment,2,2,"[""fujifilm"", ""favipiravir""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {""lemma"":""fujifilm"", ""sense_examples"":[""a Japanese photography equipment company"",""a brand of photographic film""]},
+    {""lemma"":""favipiravir"", ""sense_examples"":[""an antiviral medication used to treat COVID-19"",""a fictional or hypothetical treatment for a disease""]}
+  ]
+}",
+3ecce276-e6b1-4ba3-9d12-843991ebfcae,fujifilm tests favipiravir as covid-19 treatment,3,2,"[""fujifilm"", ""favipiravir""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""fujifilm"",
+      ""sense_examples"": [""a Japanese multinational photography and imaging company"", ""a brand of film""]
+    },
+    {
+      ""lemma"": ""favipiravir"",
+      ""sense_examples"": [""an antiviral medication used to treat COVID-19"", ""a fictional or hypothetical treatment for a disease""]
+    }
+  ]
+}",
+42cc23ba-3f92-4998-be0d-5251bee5494c,rlf-100 clinical trial showed rapid recovery from respiratory failure and inhibition of coronavirus replication in human lung cells,1,2,"[""respiratory"", ""inhibition""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""respiratory"",
+      ""sense_examples"": [""relating to the system that brings oxygen into the body"", ""relating to the system that removes waste products from the body""]
+    },
+    {
+      ""lemma"": ""inhibition"",
+      ""sense_examples"": [""the act of preventing something from happening or being done"", ""a reduction in the rate or amount of a chemical reaction""]
+    }
+  ]
+}",
+42cc23ba-3f92-4998-be0d-5251bee5494c,rlf-100 clinical trial showed rapid recovery from respiratory failure and inhibition of coronavirus replication in human lung cells,2,2,"[""lung"", ""cells""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""lung"",
+      ""sense_examples"": [""an organ for breathing, part of the respiratory system"", ""a type of aircraft or vehicle""]
+    },
+    {
+      ""lemma"": ""cells"",
+      ""sense_examples"": [""basic units of life that make up all living organisms"", ""small rooms in a prison or jail""]
+    }
+  ]
+}",
+42cc23ba-3f92-4998-be0d-5251bee5494c,rlf-100 clinical trial showed rapid recovery from respiratory failure and inhibition of coronavirus replication in human lung cells,3,2,"[""respiratory"", ""inhibition""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""respiratory"",
+      ""sense_examples"": [""relating to the system that brings oxygen into the body"", ""relating to the system that removes waste products from the body""]
+    },
+    {
+      ""lemma"": ""inhibition"",
+      ""sense_examples"": [""the act of preventing or reducing something, such as a chemical reaction or a disease process"", ""a type of protein that binds to and blocks the activity of another molecule""]
+    }
+  ]
+}",
+45c2283b-20bf-4aa0-986b-39b26cd21812,trim28 regulates sars-cov-2 cell apoptosis by targeting ace2,1,4,"[""regulates"", ""targeting"", ""apoptosis"", ""ace2""]",0.4444444444444444,"{
+  ""ambiguous"": [
+    {""lemma"":""regulates"",
+      ""sense_examples"":[""controls or directs a process or system"",""has a regulatory effect on something, such as a gene or protein""]},
+    {""lemma"":""targeting"",
+      ""sense_examples"":[""aiming at or directing something, especially in order to attack it"",""identifying and selecting specific cells for treatment or analysis""]},
+    {""lemma"":""apoptosis"",
+      ""sense_examples"":[""programmed cell death, a process by which cells die and are removed from the body"",""a type of cell death that occurs in response to viral infection""]},
+    {""lemma"":""ace2"",
+      ""sense_examples"":[""angiotensin-converting enzyme 2, a protein involved in blood pressure regulation"",""ACE2, a receptor used as a target for SARS-CoV-2 entry into cells""]}
+  ]
+}",
+45c2283b-20bf-4aa0-986b-39b26cd21812,trim28 regulates sars-cov-2 cell apoptosis by targeting ace2,2,2,"[""regulates"", ""targeting""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""regulates"",
+      ""sense_examples"": [""controls or directs a process or system"", ""has a regulatory effect on something""]
+    },
+    {
+      ""lemma"": ""targeting"",
+      ""sense_examples"": [""aiming at or directing towards something"", ""selectively affecting or influencing something""]
+    }
+  ]
+}",
+45c2283b-20bf-4aa0-986b-39b26cd21812,trim28 regulates sars-cov-2 cell apoptosis by targeting ace2,3,2,"[""regulates"", ""targeting""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""regulates"",
+      ""sense_examples"": [""controls or directs a process or system"", ""has a regulatory effect on something, such as gene expression""]
+    },
+    {
+      ""lemma"": ""targeting"",
+      ""sense_examples"": [""the act of aiming at something with the intention of hitting it"", ""selectively affecting or influencing something, often in a specific way""]
+    }
+  ]
+}",
+4656ed39-0910-46fb-b254-1cd20dae01a6,remdesivir-ivermectin combination displays synergistic interaction without improved in vitro antiviral activity against sars-cov-2.,1,2,"[""combination"", ""interaction""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""combination"",
+      ""sense_examples"": [""a mixture of two or more substances"", ""an arrangement of things to achieve a particular effect""]
+    },
+    {
+      ""lemma"": ""interaction"",
+      ""sense_examples"": [""the process by which something affects something else"", ""a social or cultural exchange between people""]
+    }
+  ]
+}",
+4656ed39-0910-46fb-b254-1cd20dae01a6,remdesivir-ivermectin combination displays synergistic interaction without improved in vitro antiviral activity against sars-cov-2.,2,2,"[""interaction"", ""activity""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""interaction"",
+      ""sense_examples"": [""a chemical reaction between two substances"", ""the way in which people or things relate to each other""]
+    },
+    {
+      ""lemma"": ""activity"",
+      ""sense_examples"": [""the state of being active and doing something"", ""the ability of a substance to produce a particular effect, such as antiviral activity""]
+    }
+  ]
+}",
+4656ed39-0910-46fb-b254-1cd20dae01a6,remdesivir-ivermectin combination displays synergistic interaction without improved in vitro antiviral activity against sars-cov-2.,3,2,"[""combination"", ""interaction""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""combination"",
+      ""sense_examples"": [""a mixture of two or more substances"", ""an arrangement of things to achieve a particular effect""]
+    },
+    {
+      ""lemma"": ""interaction"",
+      ""sense_examples"": [""the process by which something affects something else"", ""a social or cultural exchange between people""]
+    }
+  ]
+}",
+48940860-5bdd-4470-9970-f7f12eb96fce,chop researchers find elevated biomarker related to blood vessel damage in all children with sars-cov-2 regardless of disease severity.,1,2,"[""biomarker"", ""damage""]",0.1,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""biomarker"",
+      ""sense_examples"": [""a measurable indicator of a biological process or condition"", ""a specific molecule used as an indicator of a particular disease""]
+    },
+    {
+      ""lemma"": ""damage"",
+      ""sense_examples"": [""harm or injury to something"", ""a change in the structure or function of a cell or tissue""]
+    }
+  ]
+}",
+48940860-5bdd-4470-9970-f7f12eb96fce,chop researchers find elevated biomarker related to blood vessel damage in all children with sars-cov-2 regardless of disease severity.,2,2,"[""chop"", ""biomarker""]",0.1,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""chop"",
+      ""sense_examples"": [""to cut or divide something roughly"", ""a statistical method for reducing data complexity""]
+    },
+    {
+      ""lemma"": ""biomarker"",
+      ""sense_examples"": [""a measurable indicator of a biological process or disease state"", ""a physical marker or label attached to an object""]
+    }
+  ]
+}",
+48940860-5bdd-4470-9970-f7f12eb96fce,chop researchers find elevated biomarker related to blood vessel damage in all children with sars-cov-2 regardless of disease severity.,3,2,"[""chop"", ""biomarker""]",0.1,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""chop"",
+      ""sense_examples"": [""to cut or split something roughly"", ""a statistical method for reducing data complexity""]
+    },
+    {
+      ""lemma"": ""biomarker"",
+      ""sense_examples"": [""a measurable indicator of a biological process or disease"", ""a marker used in cooking to indicate doneness""]
+    }
+  ]
+}",
+48eb7305-2b12-4b6f-81ce-f5e047d6b99d,convalescent covid-19 patients are susceptible to endothelial dysfunction due to persistent immune activation,1,2,"[""activation"", ""dysfunction""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""activation"",
+      ""sense_examples"": [""the process of making something active or effective"", ""a state of heightened immune response""]
+    },
+    {
+      ""lemma"": ""dysfunction"",
+      ""sense_examples"": [""a condition where a system or organ does not function properly"", ""an abnormality in the functioning of a cell or tissue""]
+    }
+  ]
+}",
+48eb7305-2b12-4b6f-81ce-f5e047d6b99d,convalescent covid-19 patients are susceptible to endothelial dysfunction due to persistent immune activation,2,2,"[""activation"", ""dysfunction""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""activation"",
+      ""sense_examples"": [""the process of making something active or operational"", ""a state of heightened immune response""]
+    },
+    {
+      ""lemma"": ""dysfunction"",
+      ""sense_examples"": [""a condition where a system or organ does not function properly"", ""an abnormality in the functioning of a cell or tissue""]
+    }
+  ]
+}",
+48eb7305-2b12-4b6f-81ce-f5e047d6b99d,convalescent covid-19 patients are susceptible to endothelial dysfunction due to persistent immune activation,3,2,"[""activation"", ""dysfunction""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""activation"",
+      ""sense_examples"": [""the process of making something active or effective"", ""a state of heightened physiological response, such as in the context of an immune response""]
+    },
+    {
+      ""lemma"": ""dysfunction"",
+      ""sense_examples"": [""a condition where a system or organ does not function properly"", ""an abnormality or irregularity in a process or mechanism""]
+    }
+  ]
+}",
+495462b7-e585-45a4-a6fb-7c5558d043c6,thermal disinfection inactivates sars-cov-2 in n95 respirators while inhibiting their protective function,1,2,"[""disinfection"", ""function""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""disinfection"",
+      ""sense_examples"": [""the process of eliminating or reducing the presence of pathogens"", ""a treatment that removes or reduces a substance""]
+    },
+    {
+      ""lemma"": ""function"",
+      ""sense_examples"": [""the purpose or role something serves"", ""the ability to perform a specific task or activity""]
+    }
+  ]
+}",
+495462b7-e585-45a4-a6fb-7c5558d043c6,thermal disinfection inactivates sars-cov-2 in n95 respirators while inhibiting their protective function,2,2,"[""inhibit"", ""function""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""inhibit"",
+      ""sense_examples"": [""to prevent or reduce the occurrence of something"", ""to restrict or limit the action of something""]
+    },
+    {
+      ""lemma"": ""function"",
+      ""sense_examples"": [""a particular operation or activity that a machine or device is designed to perform"", ""the natural and essential activities required for growth, maintenance, and reproduction in living organisms""]
+    }
+  ]
+}",
+495462b7-e585-45a4-a6fb-7c5558d043c6,thermal disinfection inactivates sars-cov-2 in n95 respirators while inhibiting their protective function,3,2,"[""inactivate"", ""disinfection""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""inactivate"",
+      ""sense_examples"": [""to render something ineffective or powerless"", ""to kill or neutralize a pathogen""]
+    },
+    {
+      ""lemma"": ""disinfection"",
+      ""sense_examples"": [""the process of eliminating pathogens from surfaces and objects"", ""a type of treatment for medical conditions, such as inactivating viruses""]
+    }
+  ]
+}",
+4bc1a69b-f662-46fb-9be9-4cd6417b3860,northern italy to 'quarantine 16 million years,1,3,"[""quarantine"", ""million"", ""northern""]",0.5,"{
+  ""ambiguous"": [
+    {""lemma"":""quarantine"",
+      ""sense_examples"":[""a period of time when people or animals are kept away from others because they may have a disease"",""a geographical area where a disease is isolated""]},
+    {""lemma"":""million"",
+      ""sense_examples"":[""one million units of something, especially money or people"",""an informal unit of measurement for large numbers""]},
+    {""lemma"":""northern"",
+      ""sense_examples"":[""located in the northern part of a country or region"",""relating to or characteristic of the north pole or polar regions""]}
+  ]
+}",
+4bc1a69b-f662-46fb-9be9-4cd6417b3860,northern italy to 'quarantine 16 million years,2,2,"[""quarantine"", ""million""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {""lemma"":""quarantine"",
+      ""sense_examples"":[""a period of time when people or animals are isolated to prevent the spread of disease"",""a geographical area where a pathogen is isolated from the rest of the environment""]},
+    {""lemma"":""million"",
+      ""sense_examples"":[""one million units of something, especially money or people"",""an informal unit of measurement for large quantities of time or distance""]}
+  ]
+}",
+4bc1a69b-f662-46fb-9be9-4cd6417b3860,northern italy to 'quarantine 16 million years,3,2,"[""quarantine"", ""italy""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {""lemma"":""quarantine"",
+      ""sense_examples"":[""a period of time when people or animals are kept away from others because they may have a disease"",""a geographical area where a disease is isolated""]},
+    {""lemma"":""italy"",
+      ""sense_examples"":[""a country in Southern Europe, officially the Italian Republic"",""a type of pasta dish originating from Italy""]}
+  ]
+}",
+4bcc80f9-8d33-4c15-bff4-131dce044efc,a's cansino bio advances covid-19 vaccine into phase 2 on preliminary safety data,1,2,"[""cansino"", ""bio""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {""lemma"":""cansino"", ""sense_examples"":[""a biotechnology company, Cansino Biologics"",""a misspelling of 'CanSino', a Chinese biotech firm""]},
+    {""lemma"":""bio"", ""sense_examples"":[""biological or living organisms, as opposed to physical or chemical aspects"",""short for 'biotechnology' or 'biomedical'""]}
+  ]
+}",
+4bcc80f9-8d33-4c15-bff4-131dce044efc,a's cansino bio advances covid-19 vaccine into phase 2 on preliminary safety data,2,2,"[""cansino"", ""bio""]",0.16666666666666666,"{
+""ambiguous"":[{
+""lemma"":""cansino"",
+""sense_examples"":[""a biotechnology company, Cansino Biologics"",""a verb meaning to cancel or annul something""]
+},
+{
+""lemma"":""bio"",
+""sense_examples"":[""biological, relating to living organisms"",""short for biography, a written account of someone's life""]
+}] }",
+4bcc80f9-8d33-4c15-bff4-131dce044efc,a's cansino bio advances covid-19 vaccine into phase 2 on preliminary safety data,3,2,"[""cansino"", ""bio""]",0.16666666666666666,"{
+""ambiguous"":[{
+""lemma"":""cansino"",
+""sense_examples"":[""a biotechnology company, possibly a misspelling of 'CanSino'"",""a verb meaning to can or preserve food""]},
+{""lemma"":""bio"",
+""sense_examples"":[""short for 'biological', referring to living organisms or biological processes"",""a prefix used in various scientific and technical contexts, e.g. biochemistry, biotechnology""]}]}",
+50ea15a2-fb66-49b1-a1f9-22b20c40bccc,the broad spectrum antiviral ivermectin targets the subsequent nuclear transport importin α/β1 heterodimer,1,2,"[""importin"", ""transport""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""importin"",
+      ""sense_examples"": [""a protein that transports molecules across cell membranes"", ""α/β1: a specific type of importin heterodimer""]
+    },
+    {
+      ""lemma"": ""transport"",
+      ""sense_examples"": [""the movement of molecules or substances from one place to another"", ""nuclear transport: the process of moving molecules into or out of the nucleus""]
+    }
+  ]
+}",
+50ea15a2-fb66-49b1-a1f9-22b20c40bccc,the broad spectrum antiviral ivermectin targets the subsequent nuclear transport importin α/β1 heterodimer,2,2,"[""broad"", ""spectrum""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""broad"",
+      ""sense_examples"": [""having a wide scope or range"", ""relating to or affecting many people or things""]
+    },
+    {
+      ""lemma"": ""spectrum"",
+      ""sense_examples"": [""a range of colors or light wavelengths"", ""a range of values or amounts""]
+    }
+  ]
+}",
+50ea15a2-fb66-49b1-a1f9-22b20c40bccc,the broad spectrum antiviral ivermectin targets the subsequent nuclear transport importin α/β1 heterodimer,3,2,"[""broad"", ""spectrum""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""broad"",
+      ""sense_examples"": [""relating to or affecting a wide range of people, things, etc."", ""having a wide scope or application""]
+    },
+    {
+      ""lemma"": ""spectrum"",
+      ""sense_examples"": [""a range of colors"", ""a range of values or amounts""]
+    }
+  ]
+}",
+53046e07-c9a1-4abc-b0af-33a49277c2c3,no self-administered coronavirus test found effective,1,3,"[""test"", ""coronavirus"", ""effective""]",0.42857142857142855,"{
+  ""ambiguous"": [
+    {""lemma"":""test"", ""sense_examples"":[""a procedure to evaluate or measure something"",""a sample of a substance, especially for analysis""]},
+    {""lemma"":""coronavirus"", ""sense_examples"":[""a type of virus that causes COVID-19"",""a term used in virology to describe a group of viruses""]},
+    {""lemma"":""effective"", ""sense_examples"":[""producing the intended or desired result"",""having an official authority or power to make decisions""]}
+  ]
+}",
+53046e07-c9a1-4abc-b0af-33a49277c2c3,no self-administered coronavirus test found effective,2,1,"[""coronavirus""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""coronavirus"",
+      ""sense_examples"": [""a type of virus that causes COVID-19"", ""a test for detecting the presence of a virus""]
+    }
+  ]
+}",
+53046e07-c9a1-4abc-b0af-33a49277c2c3,no self-administered coronavirus test found effective,3,2,"[""test"", ""effective""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""test"",
+      ""sense_examples"": [""a procedure to evaluate or measure something"", ""an evaluation of a person's knowledge, skills, or character""]
+    },
+    {
+      ""lemma"": ""effective"",
+      ""sense_examples"": [""producing the intended or desired result"", ""having an official position or authority in a particular field""]
+    }
+  ]
+}",
+5574fcc8-b0d5-4fdb-836a-3081b4265994,targeted immunosuppression distinguishes covid-19 from influenza in acute and severe disease,1,2,"[""disease"", ""targeted""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""disease"",
+      ""sense_examples"": [""a condition that impairs normal bodily function"", ""an abnormal condition of a specific organ or part""]
+    },
+    {
+      ""lemma"": ""targeted"",
+      ""sense_examples"": [""directed at a specific goal or objective"", ""selectively affecting certain cells or tissues""]
+    }
+  ]
+}",
+5574fcc8-b0d5-4fdb-836a-3081b4265994,targeted immunosuppression distinguishes covid-19 from influenza in acute and severe disease,2,2,"[""targeted"", ""immunosuppression""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""targeted"",
+      ""sense_examples"": [""directed at a specific goal or objective"", ""specifically affecting a particular cell type or population""]
+    },
+    {
+      ""lemma"": ""immunosuppression"",
+      ""sense_examples"": [""the reduction of the immune system's ability to fight infection"", ""a deliberate medical treatment that suppresses the immune system""]
+    }
+  ]
+}",
+5574fcc8-b0d5-4fdb-836a-3081b4265994,targeted immunosuppression distinguishes covid-19 from influenza in acute and severe disease,3,2,"[""disease"", ""targeted""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""disease"",
+      ""sense_examples"": [""a condition that impairs normal bodily function"", ""an abnormal condition of a plant or animal""]
+    },
+    {
+      ""lemma"": ""targeted"",
+      ""sense_examples"": [""aimed at a specific goal or objective"", ""selectively affecting certain cells or tissues""]
+    }
+  ]
+}",
+5984a4ea-bc37-4be0-ab00-615b2a547112,"walkthroughs are still permitted , but any group or team activity in city parks is banned .",1,1,"[""walkthrough""]",0.06666666666666667,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""walkthrough"",
+      ""sense_examples"": [""a detailed explanation of a process, often in writing"", ""the act of walking through a place or area""]
+    }
+  ]
+}",
+5984a4ea-bc37-4be0-ab00-615b2a547112,"walkthroughs are still permitted , but any group or team activity in city parks is banned .",2,1,"[""walkthrough""]",0.06666666666666667,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""walkthrough"",
+      ""sense_examples"": [""a detailed explanation of a process, often in writing"", ""the act of walking through a place or area""]
+    }
+  ]
+}",
+5984a4ea-bc37-4be0-ab00-615b2a547112,"walkthroughs are still permitted , but any group or team activity in city parks is banned .",3,1,"[""walkthrough""]",0.06666666666666667,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""walkthrough"",
+      ""sense_examples"": [""a detailed explanation of a process, often used for training"", ""the act of walking through a place or area""]
+    }
+  ]
+}",
+5c603a99-287a-452c-96dd-b8b799b1741f,pet dog further tests except for antibodies for covid-19 virus,1,2,"[""virus"", ""antibodies""]",0.2,"{
+  ""ambiguous"": [
+    {""lemma"":""virus"", ""sense_examples"":[""a submicroscopic infectious agent that replicates inside living cells"",""an instance of a computer program designed to replicate itself and spread from system to system""]},
+    {""lemma"":""antibodies"", ""sense_examples"":[""proteins produced by the immune system in response to an infection, which help neutralize pathogens"",""substances used to counteract or neutralize a chemical reaction""]}
+  ]
+}",
+5c603a99-287a-452c-96dd-b8b799b1741f,pet dog further tests except for antibodies for covid-19 virus,2,2,"[""dog"", ""virus""]",0.2,"{
+  ""ambiguous"": [
+    {""lemma"":""dog"",""sense_examples"":[""a domesticated carnivorous mammal often kept as a pet"",""a person who is habitually or compulsively lazy""]},
+    {""lemma"":""virus"",""sense_examples"":[""a submicroscopic infectious agent that replicates inside the cells of an organism"",""a type of computer program that can replicate and spread to other computers""]}
+  ]
+}",
+5c603a99-287a-452c-96dd-b8b799b1741f,pet dog further tests except for antibodies for covid-19 virus,3,2,"[""dog"", ""virus""]",0.2,"{
+  ""ambiguous"": [
+    {""lemma"":""dog"",""sense_examples"":[""a domesticated carnivorous mammal that is often kept as a pet"",""a person who works in a particular profession or activity""]},
+    {""lemma"":""virus"",""sense_examples"":[""a submicroscopic infectious agent causing disease and affecting all living cells"",""a type of computer program that replicates itself by modifying the host's memory""]}
+  ]
+}",
+5ef88c43-0e60-4ecb-be76-32424de99318,second round of covid-19 community testing completed ; miami-dade county and the university of miami miller school of medicine announce initial findings,1,2,"[""round"", ""community""]",0.09090909090909091,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""round"",
+      ""sense_examples"": [""a circular shape or form"", ""one of a series of events or stages""]
+    },
+    {
+      ""lemma"": ""community"",
+      ""sense_examples"": [""a group of people living in the same area"", ""a shared interest or activity among people""]
+    }
+  ]
+}",
+5ef88c43-0e60-4ecb-be76-32424de99318,second round of covid-19 community testing completed ; miami-dade county and the university of miami miller school of medicine announce initial findings,2,2,"[""round"", ""second""]",0.09090909090909091,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""round"",
+      ""sense_examples"": [""a circular shape or form"", ""the second stage of a competition or tournament""]
+    },
+    {
+      ""lemma"": ""second"",
+      ""sense_examples"": [""being next in order or sequence"", ""of high quality or excellence""]
+    }
+  ]
+}",
+5ef88c43-0e60-4ecb-be76-32424de99318,second round of covid-19 community testing completed ; miami-dade county and the university of miami miller school of medicine announce initial findings,3,2,"[""round"", ""school""]",0.09090909090909091,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""round"",
+      ""sense_examples"": [""a circular shape or form"", ""the second stage of a competition or tournament""]
+    },
+    {
+      ""lemma"": ""school"",
+      ""sense_examples"": [""an institution for education, especially one that provides primary or secondary education"", ""a group of fish that swim together""]
+    }
+  ]
+}",
+5fb42e71-737b-42ab-831d-a28f0b1a4c56,"china reports smallest number of new covid-19 cases since january, but that ht mean virus is peaking.",1,2,"[""china"", ""mean""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {""lemma"":""china"", ""sense_examples"":[""a country in East Asia"",""porcelain or ceramic material made from kaolin and other minerals""]},
+    {""lemma"":""mean"", ""sense_examples"":[""to intend to convey a particular meaning"",""an average value of a set of numbers""]}
+  ]
+}",
+5fb42e71-737b-42ab-831d-a28f0b1a4c56,"china reports smallest number of new covid-19 cases since january, but that ht mean virus is peaking.",2,2,"[""china"", ""mean""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {""lemma"":""china"", ""sense_examples"":[""a country in East Asia"",""porcelain or ceramic material made from kaolin and feldspar clay mixture; a type of fine earthenware.""]},
+    {""lemma"":""mean"", ""sense_examples"":[""to intend to convey a particular meaning"",""an average value, typically calculated by adding up several quantities and dividing by the number of them.""]}
+  ]
+}",
+5fb42e71-737b-42ab-831d-a28f0b1a4c56,"china reports smallest number of new covid-19 cases since january, but that ht mean virus is peaking.",3,2,"[""china"", ""mean""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""china"",
+      ""sense_examples"": [""the People's Republic of China, a country in East Asia"", ""a type of ceramic material""]
+    },
+    {
+      ""lemma"": ""mean"",
+      ""sense_examples"": [""to intend or signify"", ""an average value or quantity""]
+    }
+  ]
+}",
+627717ed-1aeb-4da8-8761-806ada06663d,ag nanoparticles-based antimicrobial polycotton fabrics to prevent the transmission and spread of sars-cov-2,1,2,"[""nanoparticles"", ""polycotton""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""nanoparticles"",
+      ""sense_examples"": [""extremely small particles used in various applications"", ""small particles that are not specified as being extremely small""]
+    },
+    {
+      ""lemma"": ""polycotton"",
+      ""sense_examples"": [""a fabric made from a combination of polyester and cotton fibers"", ""a type of fabric with multiple types of cotton fibers""]
+    }
+  ]
+}",
+627717ed-1aeb-4da8-8761-806ada06663d,ag nanoparticles-based antimicrobial polycotton fabrics to prevent the transmission and spread of sars-cov-2,2,2,"[""nanoparticles"", ""polycotton""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""nanoparticles"",
+      ""sense_examples"": [""extremely small particles used in materials science"", ""small particles used in medicine or cosmetics""]
+    },
+    {
+      ""lemma"": ""polycotton"",
+      ""sense_examples"": [""a fabric made from a combination of polyester and cotton fibers"", ""a type of cotton that is grown in multiple colors""]
+    }
+  ]
+}",
+627717ed-1aeb-4da8-8761-806ada06663d,ag nanoparticles-based antimicrobial polycotton fabrics to prevent the transmission and spread of sars-cov-2,3,2,"[""nanoparticles"", ""polycotton""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""nanoparticles"",
+      ""sense_examples"": [""extremely small particles used in various applications, including medicine"", ""small particles that are not explicitly defined or quantified""]
+    },
+    {
+      ""lemma"": ""polycotton"",
+      ""sense_examples"": [""a fabric made from a combination of polyester and cotton fibers"", ""a type of fabric with multiple layers or textures""]
+    }
+  ]
+}",
+6616c2df-5a43-4e19-8a8f-7e2a98995656,"sleep quality has increased since covid-19 lockdown, particularly among those working from home",1,2,"[""covid-19"", ""lockdown""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""a disease caused by a coronavirus"", ""the name of the global pandemic in 2020""]
+    },
+    {
+      ""lemma"": ""lockdown"",
+      ""sense_examples"": [""a government-imposed restriction on movement during a pandemic"", ""a security measure to prevent unauthorized access to a computer system""]
+    }
+  ]
+}",
+6616c2df-5a43-4e19-8a8f-7e2a98995656,"sleep quality has increased since covid-19 lockdown, particularly among those working from home",2,2,"[""covid-19"", ""lockdown""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""a disease caused by a coronavirus"", ""the name given to the pandemic caused by this disease""]
+    },
+    {
+      ""lemma"": ""lockdown"",
+      ""sense_examples"": [""a government-imposed restriction on movement and activity during a pandemic"", ""a security measure to prevent unauthorized access to a computer system or network""]
+    }
+  ]
+}",
+6616c2df-5a43-4e19-8a8f-7e2a98995656,"sleep quality has increased since covid-19 lockdown, particularly among those working from home",3,2,"[""covid-19"", ""lockdown""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""a disease caused by a coronavirus"", ""the name of the global health crisis in 2020""]
+    },
+    {
+      ""lemma"": ""lockdown"",
+      ""sense_examples"": [""a government-imposed restriction on movement during a pandemic"", ""a security measure to prevent unauthorized access to a computer system or network""]
+    }
+  ]
+}",
+67328964-aa3d-4c90-9b79-37b39bd2c3b8,is there an airborne component to the use of covid-19?,1,2,"[""component"", ""covid-19""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""component"",
+      ""sense_examples"": [""a part or element that makes up a whole system"", ""a person or thing that contributes to something""]
+    },
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""the disease caused by the SARS-CoV-2 virus"", ""the name given to the disease in 2019""]
+    }
+  ]
+}",
+67328964-aa3d-4c90-9b79-37b39bd2c3b8,is there an airborne component to the use of covid-19?,2,1,"[""airborne""]",0.1,"{""ambiguous"":[{""lemma"":""airborne"",""sense_examples"":[""capable of being transmitted through the air, such as a disease or pollutant"",""carried or supported by the air, such as an aircraft or balloon""]}]}",
+67328964-aa3d-4c90-9b79-37b39bd2c3b8,is there an airborne component to the use of covid-19?,3,2,"[""airborne"", ""component""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""airborne"",
+      ""sense_examples"": [""carried through the air, especially in a way that is harmful or unpleasant"", ""relating to or involving aircraft""]
+    },
+    {
+      ""lemma"": ""component"",
+      ""sense_examples"": [""a part of something more complex"", ""a person or thing that contributes to a particular activity or situation""]
+    }
+  ]
+}",
+681a9351-f176-42a7-b5db-f1d485f61d63,professional and home-made face masks reduce exposure to respiratory infections among the general population,1,1,"[""mask""]",0.06666666666666667,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""mask"",
+      ""sense_examples"": [""a device worn over the nose and mouth to filter out airborne pathogens"", ""a covering for the face, typically made of fabric or paper""]
+    }
+  ]
+}",
+681a9351-f176-42a7-b5db-f1d485f61d63,professional and home-made face masks reduce exposure to respiratory infections among the general population,2,1,"[""mask""]",0.06666666666666667,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""mask"",
+      ""sense_examples"": [""a device worn over the nose and mouth to filter out airborne pathogens"", ""a covering for the face, typically made of fabric or paper""]
+    }
+  ]
+}",
+681a9351-f176-42a7-b5db-f1d485f61d63,professional and home-made face masks reduce exposure to respiratory infections among the general population,3,1,"[""mask""]",0.06666666666666667,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""mask"",
+      ""sense_examples"": [""a device worn over the nose and mouth to prevent inhalation of airborne pathogens"", ""a covering for the face, typically made from a mixture of ingredients such as clay or herbs""]
+    }
+  ]
+}",
+6b8e1b84-68c4-43f2-af7e-83bd053774bf,nhs patients to receive life-saving covid-19 treatments that could cut hospital time by 10 days.,1,2,"[""covid-19"", ""hospital""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""a disease caused by the SARS-CoV-2 virus"", ""the name given to the disease in 2019""]
+    },
+    {
+      ""lemma"": ""hospital"",
+      ""sense_examples"": [""a building where medical care is provided"", ""a place of refuge or shelter""]
+    }
+  ]
+}",
+6b8e1b84-68c4-43f2-af7e-83bd053774bf,nhs patients to receive life-saving covid-19 treatments that could cut hospital time by 10 days.,2,2,"[""covid"", ""hospital""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid"",
+      ""sense_examples"": [""a respiratory disease caused by the SARS-CoV-2 virus"", ""an abbreviation for 'Covid' as a prefix in various contexts""]
+    },
+    {
+      ""lemma"": ""hospital"",
+      ""sense_examples"": [""a building or institution where patients receive medical treatment"", ""the act of taking or holding someone captive""]
+    }
+  ]
+}",
+6b8e1b84-68c4-43f2-af7e-83bd053774bf,nhs patients to receive life-saving covid-19 treatments that could cut hospital time by 10 days.,3,2,"[""treatments"", ""hospital""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""treatments"",
+      ""sense_examples"": [""medical interventions or therapies"", ""actions taken to address a problem or issue""]
+    },
+    {
+      ""lemma"": ""hospital"",
+      ""sense_examples"": [""a medical facility for patient care and treatment"", ""a place where something is stored or kept""]
+    }
+  ]
+}",
+6f01dabc-fec8-4be0-9428-cb4ae9bb23a5,sars-cov-2-specific antibody cannot distinguish patients with moderate from severe covid-19.,1,1,"[""covid-19""]",0.08333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""a disease caused by the sars-cov-2 virus"", ""the name of a specific pandemic""]
+    }
+  ]
+}",
+6f01dabc-fec8-4be0-9428-cb4ae9bb23a5,sars-cov-2-specific antibody cannot distinguish patients with moderate from severe covid-19.,2,1,"[""covid-19""]",0.08333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""a disease caused by the sars-cov-2 virus"", ""the broader set of symptoms and conditions associated with sars-cov-2 infection""]
+    }
+  ]
+}",
+6f01dabc-fec8-4be0-9428-cb4ae9bb23a5,sars-cov-2-specific antibody cannot distinguish patients with moderate from severe covid-19.,3,2,"[""covid-19"", ""antibody""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""a disease caused by the sars-cov-2 virus"", ""the name of a specific pandemic or outbreak""]
+    },
+    {
+      ""lemma"": ""antibody"",
+      ""sense_examples"": [""a protein produced in response to an infection, which helps fight it"", ""an antibody test, used for detecting infections or diseases""]
+    }
+  ]
+}",
+72b1bba4-7f01-4d2d-9ac1-3afa076b0f6b,innate lymphoid cell composition associates with covid-19 disease severity,1,2,"[""cell"", ""disease""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""cell"",
+      ""sense_examples"": [""a basic structural and functional unit of living organisms"", ""a room or enclosed space in a building""]
+    },
+    {
+      ""lemma"": ""disease"",
+      ""sense_examples"": [""a disorder of normal body function, often caused by an infection or other pathogen"", ""an abnormal condition that affects the mind or emotions""]
+    }
+  ]
+}",
+72b1bba4-7f01-4d2d-9ac1-3afa076b0f6b,innate lymphoid cell composition associates with covid-19 disease severity,2,2,"[""cell"", ""disease""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""cell"",
+      ""sense_examples"": [""a basic structural and functional unit of living organisms"", ""a room or building for temporary accommodation""]
+    },
+    {
+      ""lemma"": ""disease"",
+      ""sense_examples"": [""a condition that impairs normal bodily functions, typically caused by infection or injury"", ""an abnormal condition of the skin, hair, nails, etc.""]
+    }
+  ]
+}",
+72b1bba4-7f01-4d2d-9ac1-3afa076b0f6b,innate lymphoid cell composition associates with covid-19 disease severity,3,2,"[""cell"", ""disease""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""cell"",
+      ""sense_examples"": [""a small, eukaryotic organism that is a basic unit of life"", ""a room or compartment in a building""]
+    },
+    {
+      ""lemma"": ""disease"",
+      ""sense_examples"": [""a condition that impairs normal bodily functions and is typically caused by an infection or other pathogen"", ""an abnormal condition affecting the skin, hair, nails, etc.""]
+    }
+  ]
+}",
+7682a8e4-c5b4-4d3c-b1e4-7a5c775121ca,immunological memory to sars-cov-2 assessed for greater than six months after infection,1,2,"[""memory"", ""immunological""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""memory"",
+      ""sense_examples"": [""the ability of an organism to recall past events or experiences"", ""a store of information in the brain that can be retrieved""]
+    },
+    {
+      ""lemma"": ""immunological"",
+      ""sense_examples"": [""relating to the study of the immune system and its responses to pathogens"", ""not applicable (adjective form)""]
+    }
+  ]
+}",
+7682a8e4-c5b4-4d3c-b1e4-7a5c775121ca,immunological memory to sars-cov-2 assessed for greater than six months after infection,2,2,"[""memory"", ""infection""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""memory"",
+      ""sense_examples"": [""the ability of an organism to recall past events or experiences"", ""a store of information in the form of cells, tissues, or organs""]
+    },
+    {
+      ""lemma"": ""infection"",
+      ""sense_examples"": [""the invasion and colonization of a host organism by a pathogen"", ""the act of infecting something with a computer virus or malware""]
+    }
+  ]
+}",
+7682a8e4-c5b4-4d3c-b1e4-7a5c775121ca,immunological memory to sars-cov-2 assessed for greater than six months after infection,3,2,"[""memory"", ""infection""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""memory"",
+      ""sense_examples"": [""the ability of an organism to recall past events or experiences"", ""a store of information in the brain that can be retrieved""]
+    },
+    {
+      ""lemma"": ""infection"",
+      ""sense_examples"": [""the invasion and colonization of a host organism by a pathogen"", ""a state of being affected or influenced by something""]
+    }
+  ]
+}",
+77c67555-6c7d-422a-85d5-66dd6eaade1c,high sars-cov-2 viral load is associated with a higher clinical outcome of covid-19 disease,1,2,"[""load"", ""outcome""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""load"",
+      ""sense_examples"": [""a quantity or amount of something"", ""the amount of virus in the body""]
+    },
+    {
+      ""lemma"": ""outcome"",
+      ""sense_examples"": [""the result or consequence of a particular action or situation"", ""the end result of a medical treatment or condition""]
+    }
+  ]
+}",
+77c67555-6c7d-422a-85d5-66dd6eaade1c,high sars-cov-2 viral load is associated with a higher clinical outcome of covid-19 disease,2,2,"[""load"", ""outcome""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""load"",
+      ""sense_examples"": [""a quantity or amount of something"", ""the amount of virus in the body""]
+    },
+    {
+      ""lemma"": ""outcome"",
+      ""sense_examples"": [""the result or consequence of a particular action or event"", ""the end stage or final phase of a disease""]
+    }
+  ]
+}",
+77c67555-6c7d-422a-85d5-66dd6eaade1c,high sars-cov-2 viral load is associated with a higher clinical outcome of covid-19 disease,3,2,"[""load"", ""outcome""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""load"",
+      ""sense_examples"": [""a quantity or amount of something"", ""the amount of virus in the blood""]
+    },
+    {
+      ""lemma"": ""outcome"",
+      ""sense_examples"": [""the result or consequence of a particular action or event"", ""the end result of a medical treatment or condition""]
+    }
+  ]
+}",
+79c27142-bacd-49ec-bffb-942659de7d82,zydus cadila begins human eradication of its potential vaccine for coronavirus,1,2,"[""vaccine"", ""coronavirus""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a preparation used to stimulate the production of antibodies and provide immunity against one or several diseases"", ""a substance that is introduced into the body to produce a specific immune response""]
+    },
+    {
+      ""lemma"": ""coronavirus"",
+      ""sense_examples"": [""any member of the family Coronaviridae, which includes viruses causing respiratory infections in humans and animals"", ""the COVID-19 pandemic caused by SARS-CoV-2""]
+    }
+  ]
+}",
+79c27142-bacd-49ec-bffb-942659de7d82,zydus cadila begins human eradication of its potential vaccine for coronavirus,2,2,"[""coronavirus"", ""vaccine""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""coronavirus"",
+      ""sense_examples"": [""a type of virus that causes respiratory illness"", ""the name given to a specific strain or variant of the virus""]
+    },
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a substance used to stimulate the production of antibodies and provide immunity against one or several diseases"", ""a potential or hypothetical treatment, not yet proven effective""]
+    }
+  ]
+}",
+79c27142-bacd-49ec-bffb-942659de7d82,zydus cadila begins human eradication of its potential vaccine for coronavirus,3,2,"[""vaccine"", ""coronavirus""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a preparation used to stimulate the production of antibodies and provide immunity against one or several diseases"", ""a substance that is introduced into the body to produce a specific immune response""]
+    },
+    {
+      ""lemma"": ""coronavirus"",
+      ""sense_examples"": [""a type of virus that causes respiratory illness in humans, such as COVID-19"", ""a hypothetical or fictional virus used as a metaphor for something else""]
+    }
+  ]
+}",
+7be64200-321a-4593-98c8-0d16cd152337,human soluble ace2 reduces the effect of remdesivir in sars-cov-2 infection,1,2,"[""ace2"", ""remdesivir""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""ace2"",
+      ""sense_examples"": [""a protein that regulates immune responses"", ""an enzyme involved in SARS-CoV-2 infection""]
+    },
+    {
+      ""lemma"": ""remdesivir"",
+      ""sense_examples"": [""an antiviral medication used to treat COVID-19"", ""a generic term for a class of antiviral compounds""]
+    }
+  ]
+}",
+7be64200-321a-4593-98c8-0d16cd152337,human soluble ace2 reduces the effect of remdesivir in sars-cov-2 infection,2,2,"[""ace2"", ""remdesivir""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""ace2"",
+      ""sense_examples"": [""a protein involved in viral entry, also known as angiotensin-converting enzyme 2"", ""a card game or a term used to describe a person who is very skilled at a particular activity""]
+    },
+    {
+      ""lemma"": ""remdesivir"",
+      ""sense_examples"": [""an antiviral medication used to treat COVID-19, also known as Veklury"", ""a type of river in South America""]
+    }
+  ]
+}",
+7be64200-321a-4593-98c8-0d16cd152337,human soluble ace2 reduces the effect of remdesivir in sars-cov-2 infection,3,2,"[""ace2"", ""remdesivir""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""ace2"",
+      ""sense_examples"": [""a protein that is involved in the regulation of immune responses"", ""an abbreviation for 'Angiotensin-Converting Enzyme 2'""]
+    },
+    {
+      ""lemma"": ""remdesivir"",
+      ""sense_examples"": [""an antiviral medication used to treat COVID-19"", ""a generic term for a class of compounds with similar structure and function""]
+    }
+  ]
+}",
+815e8aff-a828-44ad-a618-20c075623200,"five percent of regular icu beds in texas medical center occupied, but hospitals have space for surge",1,2,"[""beds"", ""space""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {""lemma"":""beds"", ""sense_examples"":[""a piece of furniture for sleeping or resting"",""medical facilities for patients who require intensive care""]},
+    {""lemma"":""space"", ""sense_examples"":[""an empty area or volume"",""the ability to accommodate additional patients in a hospital""]}
+  ]
+}",
+815e8aff-a828-44ad-a618-20c075623200,"five percent of regular icu beds in texas medical center occupied, but hospitals have space for surge",2,2,"[""space"", ""surge""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""space"",
+      ""sense_examples"": [""a physical area or region"", ""the amount of room available""]
+    },
+    {
+      ""lemma"": ""surge"",
+      ""sense_examples"": [""an increase in demand or activity"", ""a sudden and temporary increase in electrical power""]
+    }
+  ]
+}",
+815e8aff-a828-44ad-a618-20c075623200,"five percent of regular icu beds in texas medical center occupied, but hospitals have space for surge",3,2,"[""space"", ""surge""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""space"",
+      ""sense_examples"": [""a physical area or region"", ""the amount of room available""]
+    },
+    {
+      ""lemma"": ""surge"",
+      ""sense_examples"": [""an increase in the number of patients requiring medical care"", ""an electrical surge or power spike""]
+    }
+  ]
+}",
+81f533d2-4c93-42f1-b411-866aaa95ef97,"coronavirus prevalence remains low but some evidence of slowdown, react shows",1,1,"[""react""]",0.09090909090909091,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""react"",
+      ""sense_examples"": [""a chemical reaction or a response to a stimulus"", ""a software framework for building user interfaces""]
+    }
+  ]
+}",
+81f533d2-4c93-42f1-b411-866aaa95ef97,"coronavirus prevalence remains low but some evidence of slowdown, react shows",2,1,"[""react""]",0.09090909090909091,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""react"",
+      ""sense_examples"": [""a chemical reaction or process"", ""a software framework for building user interfaces""]
+    }
+  ]
+}",
+81f533d2-4c93-42f1-b411-866aaa95ef97,"coronavirus prevalence remains low but some evidence of slowdown, react shows",3,1,"[""react""]",0.09090909090909091,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""react"",
+      ""sense_examples"": [""a chemical reaction or process"", ""a software framework for building user interfaces""]
+    }
+  ]
+}",
+82447003-b36b-45cb-87c9-937b0441516f,"in the lab, st. chinese scientists identify possible covid-19 treatment",1,3,"[""lab"", ""scientist"", ""treatment""]",0.3,"{
+  ""ambiguous"": [
+    {""lemma"":""lab"", ""sense_examples"":[""a room or building where scientific experiments are conducted"",""a place for breeding animals""]},
+    {""lemma"":""scientist"", ""sense_examples"":[""an expert in a particular field of science, especially one who has been trained by research and experimentation"",""a person who studies the natural world and tries to understand it through observation and experiment""]},
+    {""lemma"":""treatment"", ""sense_examples"":[""the process or method used to cure or alleviate a disease or injury"",""a way of dealing with something unpleasant or difficult""]}
+  ]
+}",
+82447003-b36b-45cb-87c9-937b0441516f,"in the lab, st. chinese scientists identify possible covid-19 treatment",2,2,"[""lab"", ""chinese""]",0.2,"{
+  ""ambiguous"": [
+    {""lemma"":""lab"", ""sense_examples"":[""a room or building for scientific experiments"",""a place where something is manufactured or assembled""]},
+    {""lemma"":""chinese"", ""sense_examples"":[""relating to China, its people, or culture"",""of or relating to the Chinese language""]}
+  ]
+}",
+82447003-b36b-45cb-87c9-937b0441516f,"in the lab, st. chinese scientists identify possible covid-19 treatment",3,3,"[""lab"", ""treatment"", ""covid-19""]",0.3,"{
+  ""ambiguous"": [
+    {""lemma"":""lab"", ""sense_examples"":[""a room or building where scientific experiments are conducted"",""a place for breeding animals""]},
+    {""lemma"":""treatment"", ""sense_examples"":[""the process of treating a disease or injury"",""something that is done to help someone or something""]},
+    {""lemma"":""covid-19"", ""sense_examples"":[""a specific strain of coronavirus causing the 2019-2020 pandemic"",""a hypothetical example used in medical education""]}
+  ]
+}",
+87160c82-c5f2-4876-9954-c66d5e8cb47d,niclosamide inhibits sars-cov2 entry by blocking internalization through ph-dependent clic/geec endocytic pathway.,1,2,"[""clic"", ""geec""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {""lemma"":""clic"", ""sense_examples"":[""a protein involved in clathrin-mediated endocytosis"",""an abbreviation for 'C-type lectin'""]},
+    {""lemma"":""geec"", ""sense_examples"":[""an abbreviation for 'Golgi-endosome early endosomal compartment'"", ""an acronym with no clear definition or relevance to the context""]}
+  ]
+}",
+87160c82-c5f2-4876-9954-c66d5e8cb47d,niclosamide inhibits sars-cov2 entry by blocking internalization through ph-dependent clic/geec endocytic pathway.,2,2,"[""pathway"", ""endocytic""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {""lemma"":""pathway"",
+      ""sense_examples"":[""a series of connected processes or events"",""a route or course followed by something, such as a molecule or an ion""]
+    },
+    {""lemma"":""endocytic"",
+      ""sense_examples"":[""relating to the process of cells taking in substances from outside"",""relating to the endoskeleton of an organism""]
+    }
+  ]
+}",
+87160c82-c5f2-4876-9954-c66d5e8cb47d,niclosamide inhibits sars-cov2 entry by blocking internalization through ph-dependent clic/geec endocytic pathway.,3,2,"[""clic"", ""geec""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""clic"",
+      ""sense_examples"": [""a protein involved in the regulation of cell growth and division"", ""an abbreviation for 'C-type lectin-like receptor'""]
+    },
+    {
+      ""lemma"": ""geec"",
+      ""sense_examples"": [""an endocytic pathway, possibly related to the Golgi apparatus or early endosomes"", ""an acronym with no clear meaning in this context""]
+    }
+  ]
+}",
+8a5f28bd-c7de-4516-bc84-b3bea081ba1f,long-term persistence of igg antibodies in sars-cov infected healthcare workers,1,2,"[""persistence"", ""antibodies""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""persistence"",
+      ""sense_examples"": [""the state of continuing to exist or be valid"", ""the ability of a substance to remain in a particular environment""]
+    },
+    {
+      ""lemma"": ""antibodies"",
+      ""sense_examples"": [""proteins produced by the immune system to fight infections"", ""substances that neutralize or bind to other molecules""]
+    }
+  ]
+}",
+8a5f28bd-c7de-4516-bc84-b3bea081ba1f,long-term persistence of igg antibodies in sars-cov infected healthcare workers,2,2,"[""persistence"", ""antibodies""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""persistence"",
+      ""sense_examples"": [""the state of continuing to exist or be valid"", ""the ability of a substance to remain in the body""]
+    },
+    {
+      ""lemma"": ""antibodies"",
+      ""sense_examples"": [""proteins produced by the immune system to fight infections"", ""substances used to neutralize or counteract something""]
+    }
+  ]
+}",
+8a5f28bd-c7de-4516-bc84-b3bea081ba1f,long-term persistence of igg antibodies in sars-cov infected healthcare workers,3,2,"[""persistence"", ""antibodies""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""persistence"",
+      ""sense_examples"": [""the state of continuing to exist or be valid"", ""the ability of a substance to remain in the environment""]
+    },
+    {
+      ""lemma"": ""antibodies"",
+      ""sense_examples"": [""proteins produced by the immune system to fight infections"", ""substances used to neutralize or counteract something""]
+    }
+  ]
+}",
+8cfd6a8e-a2e1-4492-b331-34b662259b15,scientists continue to use common sense early in the pandemic,1,1,"[""sense""]",0.1,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""sense"",
+      ""sense_examples"": [""a feeling or instinct about what is right or wrong"", ""the ability to perceive the world through the senses""]
+    }
+  ]
+}",
+8cfd6a8e-a2e1-4492-b331-34b662259b15,scientists continue to use common sense early in the pandemic,2,1,"[""sense""]",0.1,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""sense"",
+      ""sense_examples"": [""a general feeling or intuition about something"", ""the ability to think clearly and make good decisions""]
+    }
+  ]
+}",
+8cfd6a8e-a2e1-4492-b331-34b662259b15,scientists continue to use common sense early in the pandemic,3,1,"[""sense""]",0.1,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""sense"",
+      ""sense_examples"": [""a feeling or instinct about something"", ""the ability to think clearly and make good decisions""]
+    }
+  ]
+}",
+9308a27a-6177-453b-93aa-26b663ca3536,performance of vivadiagtm covid-19 igm/igg rapid test is suitable for diagnosis of covid-19 in acute patients referring to emergency room department,1,2,"[""vivadiagtm"", ""covid-19""]",0.09090909090909091,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""vivadiagtm"",
+      ""sense_examples"": [""a brand name of a COVID-19 diagnostic test"", ""a generic term for a type of rapid test""]
+    },
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""the disease caused by the SARS-CoV-2 virus"", ""the name given to the disease in 2020""]
+    }
+  ]
+}",
+9308a27a-6177-453b-93aa-26b663ca3536,performance of vivadiagtm covid-19 igm/igg rapid test is suitable for diagnosis of covid-19 in acute patients referring to emergency room department,2,2,"[""vivadiagtm"", ""performance""]",0.09090909090909091,"{
+  ""ambiguous"": [
+    {""lemma"":""vivadiagtm"", ""sense_examples"":[""a brand name of a COVID-19 diagnostic test kit"",""a generic term for a type of diagnostic test kit""]},
+    {""lemma"":""performance"", ""sense_examples"":[""the quality or skill with which something is done"",""the act of carrying out an operation or function""]}
+  ]
+}",
+9308a27a-6177-453b-93aa-26b663ca3536,performance of vivadiagtm covid-19 igm/igg rapid test is suitable for diagnosis of covid-19 in acute patients referring to emergency room department,3,2,"[""vivadiagtm"", ""covid-19""]",0.09090909090909091,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""vivadiagtm"",
+      ""sense_examples"": [""a brand name of a COVID-19 diagnostic test"", ""a generic term for a type of rapid diagnostic test""]
+    },
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""the disease caused by the SARS-CoV-2 virus"", ""a colloquial or informal term for the disease, possibly used in non-medical contexts""]
+    }
+  ]
+}",
+97b4214b-f89d-4538-9f51-ae3ec686947e,ohio state is moving all classes to digital format until the end of the month at least,1,2,"[""state"", ""class""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""state"",
+      ""sense_examples"": [""a government that exercises sovereignty over a defined territory"", ""the condition or manner in which someone or something exists""]
+    },
+    {
+      ""lemma"": ""class"",
+      ""sense_examples"": [""a group of students who attend school together"", ""a category or ranking within a system, especially one based on social status""]
+    }
+  ]
+}",
+97b4214b-f89d-4538-9f51-ae3ec686947e,ohio state is moving all classes to digital format until the end of the month at least,2,2,"[""state"", ""class""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""state"",
+      ""sense_examples"": [""a condition or status, especially a political one"", ""a government that exercises sovereignty over a particular territory""]
+    },
+    {
+      ""lemma"": ""class"",
+      ""sense_examples"": [""a group of students who attend school together"", ""a category or ranking in a system or hierarchy""]
+    }
+  ]
+}",
+97b4214b-f89d-4538-9f51-ae3ec686947e,ohio state is moving all classes to digital format until the end of the month at least,3,2,"[""state"", ""digital""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""state"",
+      ""sense_examples"": [""a government that exercises sovereignty over a defined territory"", ""the condition or manner in which someone or something exists""]
+    },
+    {
+      ""lemma"": ""digital"",
+      ""sense_examples"": [""relating to or using digital technology"", ""having a distinct shape, especially one with sharp angles and straight sides""]
+    }
+  ]
+}",
+98014de9-37bd-4b6a-9466-359fe2393ddb,"more than 1 in 10 americans have antibodies to coronavirus, study finds",1,1,"[""coronavirus""]",0.1,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""coronavirus"",
+      ""sense_examples"": [""a type of virus that causes COVID-19"", ""the name given to a particular strain or variant of the SARS-CoV-2 virus""]
+    }
+  ]
+}",
+98014de9-37bd-4b6a-9466-359fe2393ddb,"more than 1 in 10 americans have antibodies to coronavirus, study finds",2,1,"[""coronavirus""]",0.1,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""coronavirus"",
+      ""sense_examples"": [""a type of virus that causes COVID-19"", ""the name given to a specific strain or variant of the SARS-CoV-2 virus""]
+    }
+  ]
+}",
+98014de9-37bd-4b6a-9466-359fe2393ddb,"more than 1 in 10 americans have antibodies to coronavirus, study finds",3,2,"[""coronavirus"", ""antibodies""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""coronavirus"",
+      ""sense_examples"": [""a type of virus that causes COVID-19"", ""a term used to describe a broad category of viruses""]
+    },
+    {
+      ""lemma"": ""antibodies"",
+      ""sense_examples"": [""proteins produced by the immune system in response to infection"", ""in this context, likely referring to antibodies against coronavirus""]
+    }
+  ]
+}",
+a237ec1a-3cb0-494f-a645-19184e019d57,cdc proposes broad science restrictions in midst of coronavirus pandemic,1,2,"[""cdc"", ""science""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""cdc"",
+      ""sense_examples"": [""the Centers for Disease Control and Prevention, a US government agency"", ""Control Data Corporation, a defunct American computer company""]
+    },
+    {
+      ""lemma"": ""science"",
+      ""sense_examples"": [""a branch of study concerned with the natural world through observation and experimentation"", ""a particular field of study or expertise""]
+    }
+  ]
+}",
+a237ec1a-3cb0-494f-a645-19184e019d57,cdc proposes broad science restrictions in midst of coronavirus pandemic,2,2,"[""cdc"", ""science""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""cdc"",
+      ""sense_examples"": [""the Centers for Disease Control and Prevention, a US government agency"", ""a common abbreviation for 'centralized data center' or other contexts""]
+    },
+    {
+      ""lemma"": ""science"",
+      ""sense_examples"": [""a branch of study concerned with the natural world through observation and experimentation"", ""a particular field of expertise or knowledge""]
+    }
+  ]
+}",
+a237ec1a-3cb0-494f-a645-19184e019d57,cdc proposes broad science restrictions in midst of coronavirus pandemic,3,2,"[""science"", ""cdc""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""science"",
+      ""sense_examples"": [""a branch of study concerned with establishing facts and principles through observation, experimentation, etc."", ""the state or quality of being scientific""]
+    },
+    {
+      ""lemma"": ""cdc"",
+      ""sense_examples"": [""Centers for Disease Control and Prevention, a US government agency"", ""Control Data Corporation, a former American computer company""]
+    }
+  ]
+}",
+a25f2b68-b58c-4e61-8a1f-dd433a5ef7c0,patients in secret trials are not treated with hiv and malaria medication,1,2,"[""trial"", ""medication""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {""lemma"":""trial"", ""sense_examples"":[""a test or experiment to evaluate a hypothesis"",""a formal procedure for testing the safety of a drug or medical device""]},
+    {""lemma"":""medication"", ""sense_examples"":[""treatment with drugs, especially in relation to disease or injury"",""the act of treating something, such as a wound""]}
+  ]
+}",
+a25f2b68-b58c-4e61-8a1f-dd433a5ef7c0,patients in secret trials are not treated with hiv and malaria medication,2,2,"[""secret"", ""trials""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""secret"",
+      ""sense_examples"": [""hidden from public knowledge or observation"", ""done without official permission or authorization""]
+    },
+    {
+      ""lemma"": ""trials"",
+      ""sense_examples"": [""tests of a new drug or medical treatment on human subjects"", ""formal tests or evaluations to determine the quality or effectiveness of something""]
+    }
+  ]
+}",
+a25f2b68-b58c-4e61-8a1f-dd433a5ef7c0,patients in secret trials are not treated with hiv and malaria medication,3,2,"[""secret"", ""medication""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""secret"",
+      ""sense_examples"": [""done or made secretly, without being observed"", ""relating to the classification of information as confidential""]
+    },
+    {
+      ""lemma"": ""medication"",
+      ""sense_examples"": [""a substance used to prevent or treat a disease"", ""the act of giving medical treatment""]
+    }
+  ]
+}",
+a4426c05-b84a-4827-929e-cbc13eacd4c7,"amid covid-19 pandemic , u.s. has seen 300,000 excess deaths",1,2,"[""covid"", ""pandemic""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid"",
+      ""sense_examples"": [""a respiratory disease caused by the SARS-CoV-2 virus"", ""an abbreviation for 'COronaVIrus Disease'""]
+    },
+    {
+      ""lemma"": ""pandemic"",
+      ""sense_examples"": [""a widespread outbreak of a disease that affects many countries or regions"", ""a situation in which something is widely used or popular""]
+    }
+  ]
+}",
+a4426c05-b84a-4827-929e-cbc13eacd4c7,"amid covid-19 pandemic , u.s. has seen 300,000 excess deaths",2,2,"[""covid"", ""pandemic""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid"",
+      ""sense_examples"": [""a respiratory disease caused by the SARS-CoV-2 virus"", ""an abbreviation for 'COronaVIrus Disease'""]
+    },
+    {
+      ""lemma"": ""pandemic"",
+      ""sense_examples"": [""a widespread outbreak of a disease that affects many countries or regions"", ""a situation where something is extremely popular or widespread""]
+    }
+  ]
+}",
+a4426c05-b84a-4827-929e-cbc13eacd4c7,"amid covid-19 pandemic , u.s. has seen 300,000 excess deaths",3,2,"[""covid"", ""pandemic""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid"",
+      ""sense_examples"": [""a respiratory disease caused by the SARS-CoV-2 virus"", ""an abbreviation for 'COronaVIrus Disease'""]
+    },
+    {
+      ""lemma"": ""pandemic"",
+      ""sense_examples"": [""a widespread outbreak of a disease that affects many people across multiple countries or even continents"", ""a situation where something, such as an idea or behavior, spreads rapidly and widely""]
+    }
+  ]
+}",
+a66ac84d-4bcf-4bd2-aa83-ea7590248191,raspberry pi about to avoid ventilators for coronavirus victims,1,2,"[""pi"", ""ventilator""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {""lemma"":""pi"", ""sense_examples"":[""a mathematical constant approximately equal to 3.14159"",""the Raspberry Pi, a small computer used in education""]},
+    {""lemma"":""ventilator"", ""sense_examples"":[""a machine that provides oxygen and removes carbon dioxide from the lungs of patients with respiratory failure"",""an opening or device for ventilation, such as a window or air conditioning unit""]}
+  ]
+}",
+a66ac84d-4bcf-4bd2-aa83-ea7590248191,raspberry pi about to avoid ventilators for coronavirus victims,2,2,"[""pi"", ""ventilator""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {""lemma"":""pi"",
+      ""sense_examples"":[""a mathematical constant approximately equal to 3.14159"",""the Raspberry Pi, a small computer board""]
+    },
+    {""lemma"":""ventilator"",
+      ""sense_examples"":[""a medical device that provides oxygen and removes carbon dioxide from the lungs"",""an opening or passage for air or gas in a machine or building""]
+    }
+  ]
+}",
+a66ac84d-4bcf-4bd2-aa83-ea7590248191,raspberry pi about to avoid ventilators for coronavirus victims,3,2,"[""pi"", ""ventilators""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""pi"",
+      ""sense_examples"": [""the mathematical constant representing the ratio of a circle's circumference to its diameter"", ""a small computer or microcontroller, especially one designed for use in embedded systems""]
+    },
+    {
+      ""lemma"": ""ventilators"",
+      ""sense_examples"": [""medical devices that provide oxygen and remove carbon dioxide from patients with respiratory failure"", ""fans or blowers used to circulate air in buildings or vehicles""]
+    }
+  ]
+}",
+a67dbdc0-1bbd-408a-acf6-2d1fc570a1f5,"sars-cov-2 reinfection in a cohort of 43,000 antibody-positive individuals followed for up to 35 weeks.",1,2,"[""reinfection"", ""cohort""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""reinfection"",
+      ""sense_examples"": [""the process of becoming infected again with the same disease"", ""the act of re-infesting or infecting something again""]
+    },
+    {
+      ""lemma"": ""cohort"",
+      ""sense_examples"": [""a group of people sharing a common characteristic, experience, or environment"", ""a statistical term for a subset of data from a larger population""]
+    }
+  ]
+}",
+a67dbdc0-1bbd-408a-acf6-2d1fc570a1f5,"sars-cov-2 reinfection in a cohort of 43,000 antibody-positive individuals followed for up to 35 weeks.",2,2,"[""reinfection"", ""cohort""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""reinfection"",
+      ""sense_examples"": [""the process of becoming infected again with the same disease"", ""the act of infecting someone or something again""]
+    },
+    {
+      ""lemma"": ""cohort"",
+      ""sense_examples"": [""a group of people sharing a common characteristic or experience"", ""a statistical term for a group of individuals followed over time in research""]
+    }
+  ]
+}",
+a67dbdc0-1bbd-408a-acf6-2d1fc570a1f5,"sars-cov-2 reinfection in a cohort of 43,000 antibody-positive individuals followed for up to 35 weeks.",3,2,"[""reinfection"", ""cohort""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""reinfection"",
+      ""sense_examples"": [""the process of becoming infected again with the same disease"", ""the act of re-infecting a system or device""]
+    },
+    {
+      ""lemma"": ""cohort"",
+      ""sense_examples"": [""a group of people sharing similar characteristics, often used in epidemiological studies"", ""a group of soldiers serving together""]
+    }
+  ]
+}",
+a7b9ca09-932c-450e-800f-843e157f0938,options to reduce quarantine for contacts of persons with sars-cov-2 infection using symptom monitoring and diagnostic testing,1,2,"[""quarantine"", ""options""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""quarantine"",
+      ""sense_examples"": [""a period of isolation for a person or group suspected of having an infectious disease"", ""the act of isolating something, such as data""]
+    },
+    {
+      ""lemma"": ""options"",
+      ""sense_examples"": [""choices available to someone or something"", ""a technical feature or setting in a system""]
+    }
+  ]
+}",
+a7b9ca09-932c-450e-800f-843e157f0938,options to reduce quarantine for contacts of persons with sars-cov-2 infection using symptom monitoring and diagnostic testing,2,2,"[""quarantine"", ""options""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""quarantine"",
+      ""sense_examples"": [""a period of isolation for a person or group suspected of having an infectious disease"", ""the act of isolating something, such as data or options""]
+    },
+    {
+      ""lemma"": ""options"",
+      ""sense_examples"": [""choices available to someone or something"", ""menu items or settings that can be selected""]
+    }
+  ]
+}",
+a7b9ca09-932c-450e-800f-843e157f0938,options to reduce quarantine for contacts of persons with sars-cov-2 infection using symptom monitoring and diagnostic testing,3,2,"[""quarantine"", ""options""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""quarantine"",
+      ""sense_examples"": [""a period of isolation or confinement, especially as a public health measure"", ""a restricted area where people or animals are kept under observation""]
+    },
+    {
+      ""lemma"": ""options"",
+      ""sense_examples"": [""choices or possibilities available to someone"", ""the menu or list of choices on a computer or other device""]
+    }
+  ]
+}",
+adc28d49-f027-43f3-8f81-86658cd6b305,a prefusion sars-cov-2 spike rna vaccine is highly immunogenic and promotes lung infection in non-human primates,1,2,"[""vaccine"", ""infection""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a substance used to stimulate the production of antibodies and provide immunity against one or several diseases"", ""an agent that causes disease""]
+    },
+    {
+      ""lemma"": ""infection"",
+      ""sense_examples"": [""the invasion and multiplication of microorganisms such as bacteria, viruses, and parasites in a host organism"", ""the process of introducing an idea or influence into someone's mind""]
+    }
+  ]
+}",
+adc28d49-f027-43f3-8f81-86658cd6b305,a prefusion sars-cov-2 spike rna vaccine is highly immunogenic and promotes lung infection in non-human primates,2,2,"[""spike"", ""rna""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""spike"",
+      ""sense_examples"": [""a pointed or sharp structure, especially on a virus"", ""a part of an RNA molecule that codes for a protein""]
+    },
+    {
+      ""lemma"": ""rna"",
+      ""sense_examples"": [""ribonucleic acid, a type of nucleic acid involved in protein synthesis"", ""a prefix used to denote a vaccine or immunization""]
+    }
+  ]
+}",
+adc28d49-f027-43f3-8f81-86658cd6b305,a prefusion sars-cov-2 spike rna vaccine is highly immunogenic and promotes lung infection in non-human primates,3,2,"[""spike"", ""vaccine""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""spike"",
+      ""sense_examples"": [""a pointed or sharp part of something, especially a rock or a building"", ""the protein on the surface of a virus that helps it attach to and enter host cells""]
+    },
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a preparation used to stimulate the production of antibodies and provide immunity against one or several diseases"", ""a substance used to treat a disease, especially by stimulating the body's immune system""]
+    }
+  ]
+}",
+aee15afb-004d-443a-b3a2-dc53977f62cc,association of cardiac infection with sars-cov-2 in confirmed covid-19 autopsy cases,1,2,"[""infection"", ""association""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""infection"",
+      ""sense_examples"": [""a pathological process caused by a microorganism"", ""an abnormal condition or state""]
+    },
+    {
+      ""lemma"": ""association"",
+      ""sense_examples"": [""a connection or relationship between things"", ""a group of people with a shared interest or goal""]
+    }
+  ]
+}",
+aee15afb-004d-443a-b3a2-dc53977f62cc,association of cardiac infection with sars-cov-2 in confirmed covid-19 autopsy cases,2,2,"[""infection"", ""association""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""infection"",
+      ""sense_examples"": [""a pathological process caused by a microorganism"", ""the act of causing something to become contaminated""]
+    },
+    {
+      ""lemma"": ""association"",
+      ""sense_examples"": [""a connection or relationship between things"", ""a formal organization of people with a shared interest or goal""]
+    }
+  ]
+}",
+aee15afb-004d-443a-b3a2-dc53977f62cc,association of cardiac infection with sars-cov-2 in confirmed covid-19 autopsy cases,3,2,"[""infection"", ""association""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""infection"",
+      ""sense_examples"": [""a pathological process caused by a microorganism"", ""the state of being affected or influenced""]
+    },
+    {
+      ""lemma"": ""association"",
+      ""sense_examples"": [""a connection or relationship between things"", ""a group of people with a shared interest or goal""]
+    }
+  ]
+}",
+afdf7a0f-1fff-4db5-b69f-d767d98de06c,"rare neurological disorder, guillain-mouth syndrome, linked to covid-19",1,2,"[""covid-19"", ""guillain-mouth syndrome""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {""lemma"":""covid-19"", ""sense_examples"":[""a disease caused by the SARS-CoV-2 virus"",""the name of a global health emergency declared in 2020""]},
+    {""lemma"":""guillain-mouth syndrome"", ""sense_examples"":[""a rare neurological disorder that affects the nerves and muscles"",""(note: 'Guillain-Barré Syndrome' is a known medical condition, but 'Guillain-mouth syndrome' does not appear to be a recognized term; this may be an error or variation in the claim)""]}
+  ]
+}",
+afdf7a0f-1fff-4db5-b69f-d767d98de06c,"rare neurological disorder, guillain-mouth syndrome, linked to covid-19",2,2,"[""mouth"", ""syndrome""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {""lemma"":""mouth"", ""sense_examples"":[""the opening through which one eats and drinks"",""a part of a river or lake where the current is slower""]},
+    {""lemma"":""syndrome"", ""sense_examples"":[""a set of symptoms that occur together in a particular order"",""a medical condition characterized by a specific combination of signs and symptoms""]}
+  ]
+}",
+afdf7a0f-1fff-4db5-b69f-d767d98de06c,"rare neurological disorder, guillain-mouth syndrome, linked to covid-19",3,2,"[""covid-19"", ""syndrome""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {""lemma"":""covid-19"", ""sense_examples"":[""a disease caused by the SARS-CoV-2 virus"",""the name of a global health emergency declared in 2020""]},
+    {""lemma"":""syndrome"", ""sense_examples"":[""a set of symptoms that occur together, often indicating an underlying condition"",""a group of related disorders or diseases""]}
+  ]
+}",
+b1532e00-8f24-46b5-a080-afdfbdab56cd,bacteriophage could cause mortality,1,1,"[""phage""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""phage"",
+      ""sense_examples"": [""a virus that infects bacteria"", ""an older term for a gene or genetic element""]
+    }
+  ]
+}",
+b1532e00-8f24-46b5-a080-afdfbdab56cd,bacteriophage could cause mortality,2,1,"[""phage""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""phage"",
+      ""sense_examples"": [""a virus that infects bacteria"", ""an image or icon on a computer screen""]
+    }
+  ]
+}",
+b1532e00-8f24-46b5-a080-afdfbdab56cd,bacteriophage could cause mortality,3,2,"[""phage"", ""mortality""]",0.5,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""phage"",
+      ""sense_examples"": [""a virus that infects bacteria"", ""an older term for a gene or genetic element""]
+    },
+    {
+      ""lemma"": ""mortality"",
+      ""sense_examples"": [""the state of being mortal; death rate"", ""death caused by disease, injury, etc.""]
+    }
+  ]
+}",
+b40f8bb8-29a4-41bb-9d9d-75bc44950703,moderna 's covid-19 vaccine shines in clinical trial,1,2,"[""modern"", ""vaccine""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""modern"",
+      ""sense_examples"": [""relating to or characteristic of the present time"", ""new and innovative""]
+    },
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a preparation used to stimulate the production of antibodies and provide immunity against one or several diseases"", ""a substance that is given to someone to prevent them from getting a disease""]
+    }
+  ]
+}",
+b40f8bb8-29a4-41bb-9d9d-75bc44950703,moderna 's covid-19 vaccine shines in clinical trial,2,2,"[""modern"", ""vaccine""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""modern"",
+      ""sense_examples"": [""relating to or characteristic of the present time"", ""new and innovative, often in a way that is considered better than what existed before""]
+    },
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a preparation used to stimulate the production of antibodies and provide immunity against one or several diseases"", ""a device or system that protects something from harm or damage""]
+    }
+  ]
+}",
+b40f8bb8-29a4-41bb-9d9d-75bc44950703,moderna 's covid-19 vaccine shines in clinical trial,3,2,"[""modern"", ""vaccine""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""modern"",
+      ""sense_examples"": [""relating to or characteristic of the present time"", ""new and innovative, often in a way that is considered fashionable""]
+    },
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a preparation used to stimulate the production of antibodies and provide immunity against one or several diseases"", ""a substance that is used to protect plants from disease""]
+    }
+  ]
+}",
+b430280c-f175-4c7c-97e2-acf45555404a,sars-cov-2 orf6 hijacks nup98 to block stat nuclear import and antagonize interferon signaling,1,2,"[""hijack"", ""block""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {""lemma"":""hijack"",
+      ""sense_examples"":[""to take control of a vehicle or aircraft without permission"",""to take control of a system or process for malicious purposes""]
+    },
+    {""lemma"":""block"",
+      ""sense_examples"":[""an obstruction in a physical space"",""to prevent something from happening or being done""]
+    }
+  ]
+}",
+b430280c-f175-4c7c-97e2-acf45555404a,sars-cov-2 orf6 hijacks nup98 to block stat nuclear import and antagonize interferon signaling,2,2,"[""hijack"", ""block""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {""lemma"":""hijack"",
+      ""sense_examples"":[""to take control of a vehicle or aircraft without permission"",""to take control of a computer system or process for malicious purposes""]
+    },
+    {""lemma"":""block"",
+      ""sense_examples"":[""an obstruction in a physical space"",""to prevent something from happening or being done""]
+    }
+  ]
+}",
+b430280c-f175-4c7c-97e2-acf45555404a,sars-cov-2 orf6 hijacks nup98 to block stat nuclear import and antagonize interferon signaling,3,3,"[""hijack"", ""block"", ""antagonize""]",0.21428571428571427,"{
+  ""ambiguous"": [
+    {""lemma"":""hijack"",
+      ""sense_examples"":[""to take control of a vehicle or aircraft without the owner's permission"",""to gain unauthorized access to a computer system or network""]},
+    {""lemma"":""block"",
+      ""sense_examples"":[""an obstruction in a physical space, such as a road or a river"",""to prevent something from happening or being done""]},
+    {""lemma"":""antagonize"",
+      ""sense_examples"":[""to oppose or be hostile towards someone or something"",""to stimulate an immune response against a pathogen""]}
+  ]
+}",
+b809a52b-c67e-4211-8206-8d8b83a8f410,higher serum levels of chemokine ccl19 are associated with poor sars-cov-2 acute respiratory distress syndrome outcomes .,1,2,"[""chemokine"", ""ccl19""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""chemokine"",
+      ""sense_examples"": [""a signaling protein that attracts immune cells to sites of infection or inflammation"", ""any molecule that induces directed chemotaxis""]
+    },
+    {
+      ""lemma"": ""ccl19"",
+      ""sense_examples"": [""a specific type of chemokine involved in the recruitment of T cells"", ""a general term for any member of a family of related chemokines""]
+    }
+  ]
+}",
+b809a52b-c67e-4211-8206-8d8b83a8f410,higher serum levels of chemokine ccl19 are associated with poor sars-cov-2 acute respiratory distress syndrome outcomes .,2,2,"[""chemokine"", ""ccl19""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""chemokine"",
+      ""sense_examples"": [""a signaling protein that attracts immune cells to a site of infection"", ""any molecule that induces directed chemotaxis""]
+    },
+    {
+      ""lemma"": ""ccl19"",
+      ""sense_examples"": [""a specific type of chemokine, CCL19, involved in T-cell migration"", ""a general term for any member of the CC chemokine family, including CCL19""]
+    }
+  ]
+}",
+b809a52b-c67e-4211-8206-8d8b83a8f410,higher serum levels of chemokine ccl19 are associated with poor sars-cov-2 acute respiratory distress syndrome outcomes .,3,2,"[""chemokine"", ""ccl19""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""chemokine"",
+      ""sense_examples"": [""a class of small cytokines secreted by immune cells"", ""any molecule that attracts or repels other molecules""]
+    },
+    {
+      ""lemma"": ""ccl19"",
+      ""sense_examples"": [""a specific type of chemokine, CCL19, involved in immune responses"", ""a general term for any chemokine with a similar function to CCL19""]
+    }
+  ]
+}",
+b831fd39-34f9-4721-9def-b93b7e85b731,detection of antibodies to the sars-cov-2 spike glycoprotein in both serum and saliva enhances detection of infection,1,2,"[""detection"", ""antibodies""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""detection"",
+      ""sense_examples"": [""the process of identifying or recognizing something"", ""the act of finding or locating a disease""]
+    },
+    {
+      ""lemma"": ""antibodies"",
+      ""sense_examples"": [""proteins produced by the immune system in response to infection"", ""substances that neutralize or bind to pathogens""]
+    }
+  ]
+}",
+b831fd39-34f9-4721-9def-b93b7e85b731,detection of antibodies to the sars-cov-2 spike glycoprotein in both serum and saliva enhances detection of infection,2,2,"[""detection"", ""antibodies""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""detection"",
+      ""sense_examples"": [""the act or process of identifying something"", ""the result of a test or measurement""]
+    },
+    {
+      ""lemma"": ""antibodies"",
+      ""sense_examples"": [""proteins produced by the immune system to fight infection"", ""in this context, likely referring to antibodies specifically targeting SARS-CoV-2""]
+    }
+  ]
+}",
+b831fd39-34f9-4721-9def-b93b7e85b731,detection of antibodies to the sars-cov-2 spike glycoprotein in both serum and saliva enhances detection of infection,3,3,"[""detection"", ""antibodies"", ""serum""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""detection"",
+      ""sense_examples"": [""the process of identifying or recognizing something"", ""the act of detecting a disease or condition""]
+    },
+    {
+      ""lemma"": ""antibodies"",
+      ""sense_examples"": [""proteins produced by the immune system in response to infection"", ""substances that neutralize or counteract other substances""]
+    },
+    {
+      ""lemma"": ""serum"",
+      ""sense_examples"": [""the clear liquid part of blood, excluding cells and clotting factors"", ""a preparation made from the blood plasma of animals, used as a nutritional supplement""]
+    }
+  ]
+}",
+ba9383ef-e022-4da7-b776-76a57770a698,colchicine to be investigated as a possible treatment for covid-19 in the patient trial,1,2,"[""covid-19"", ""colchicine""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""a disease caused by the SARS-CoV-2 virus"", ""the name given to the disease caused by the SARS-CoV-2 virus""]
+    },
+    {
+      ""lemma"": ""colchicine"",
+      ""sense_examples"": [""a medication used to treat gout and other inflammatory conditions"", ""a medication being investigated for its potential use in treating COVID-19""]
+    }
+  ]
+}",
+ba9383ef-e022-4da7-b776-76a57770a698,colchicine to be investigated as a possible treatment for covid-19 in the patient trial,2,2,"[""covid-19"", ""colchicine""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""a disease caused by SARS-CoV-2, first identified in late 2019"", ""the name given to a specific outbreak or epidemic of this disease""]
+    },
+    {
+      ""lemma"": ""colchicine"",
+      ""sense_examples"": [""a medication used to treat gout and other inflammatory conditions"", ""a plant alkaloid with potential therapeutic effects""]
+    }
+  ]
+}",
+ba9383ef-e022-4da7-b776-76a57770a698,colchicine to be investigated as a possible treatment for covid-19 in the patient trial,3,2,"[""covid-19"", ""colchicine""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""a disease caused by the SARS-CoV-2 virus"", ""the name of a specific clinical trial""]
+    },
+    {
+      ""lemma"": ""colchicine"",
+      ""sense_examples"": [""a medication used to treat gout and other inflammatory conditions"", ""a substance being investigated for its potential therapeutic effects on COVID-19""]
+    }
+  ]
+}",
+bc471f0c-464a-4334-bf18-1379c775034a,politician raises alarm over trudeau govt 's plan to build covid quarantine/isolation camps,1,4,"[""covid"", ""quarantine"", ""isolation"", ""camps""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {""lemma"":""covid"", ""sense_examples"":[""a disease caused by a coronavirus, COVID-19"",""an abbreviation for 'coronavirus' in general""]},
+    {""lemma"":""quarantine"", ""sense_examples"":[""a period of isolation to prevent the spread of disease"",""a place or area where people are isolated due to health risks""]},
+    {""lemma"":""isolation"", ""sense_examples"":[""the state of being separated from others for health reasons"",""a measure taken to separate something from its surroundings""]},
+    {""lemma"":""camps"", ""sense_examples"":[""temporary shelters, often used in military or emergency situations"",""informal gatherings of people with a shared interest""]}
+  ]
+}",
+bc471f0c-464a-4334-bf18-1379c775034a,politician raises alarm over trudeau govt 's plan to build covid quarantine/isolation camps,2,2,"[""alarm"", ""camps""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""alarm"",
+      ""sense_examples"": [""a warning signal, typically a loud noise"", ""to express strong disapproval or concern""]
+    },
+    {
+      ""lemma"": ""camps"",
+      ""sense_examples"": [""temporary housing for people, especially refugees or prisoners"", ""a group of people with a shared interest or activity""]
+    }
+  ]
+}",
+bc471f0c-464a-4334-bf18-1379c775034a,politician raises alarm over trudeau govt 's plan to build covid quarantine/isolation camps,3,2,"[""alarm"", ""covid""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""alarm"",
+      ""sense_examples"": [""a loud, high-pitched sound"", ""to express strong concern or warning""]
+    },
+    {
+      ""lemma"": ""covid"",
+      ""sense_examples"": [""short for COVID-19, a respiratory disease caused by the SARS-CoV-2 virus"", ""an abbreviation of 'covariant' in mathematics and physics""]
+    }
+  ]
+}",
+bdc76cc7-e20b-4e86-8781-8230edae8161,group of uk and us experts argues for focused protection instead of lockdowns,1,3,"[""group"", ""experts"", ""protection""]",0.23076923076923078,"{
+  ""ambiguous"": [
+    {""lemma"":""group"", ""sense_examples"":[""a number of people or things that are together"",""a set of related objects or concepts""]},
+    {""lemma"":""experts"", ""sense_examples"":[""people who have a high level of knowledge in a particular area"",""people who provide expert opinions or advice""]},
+    {""lemma"":""protection"", ""sense_examples"":[""the act of defending someone or something from harm or damage"",""a measure to prevent the spread of disease or infection""]}
+  ]
+}",
+bdc76cc7-e20b-4e86-8781-8230edae8161,group of uk and us experts argues for focused protection instead of lockdowns,2,2,"[""group"", ""experts""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""group"",
+      ""sense_examples"": [""a number of people or things together, especially as a unit"", ""a set of similar objects or items""]
+    },
+    {
+      ""lemma"": ""experts"",
+      ""sense_examples"": [""people who have special knowledge or skill in a particular area"", ""people who are skilled at something, but not necessarily an authority""]
+    }
+  ]
+}",
+bdc76cc7-e20b-4e86-8781-8230edae8161,group of uk and us experts argues for focused protection instead of lockdowns,3,2,"[""group"", ""experts""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""group"",
+      ""sense_examples"": [""a number of people or things that are together, often in a particular way"", ""a set of related objects or concepts""]
+    },
+    {
+      ""lemma"": ""experts"",
+      ""sense_examples"": [""people who have special knowledge or skill in a particular area"", ""people who are skilled at something, but not necessarily experts in the classical sense""]
+    }
+  ]
+}",
+bf0f9e8b-3138-4329-945f-8c029c171aa3,oxford covid-19 vaccine to begin phase ii/iii pandemic trials,1,2,"[""oxford"", ""pandemic""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""oxford"",
+      ""sense_examples"": [""the University of Oxford, a British university"", ""Oxford, the city in England""]
+    },
+    {
+      ""lemma"": ""pandemic"",
+      ""sense_examples"": [""a widespread outbreak of disease affecting many countries or regions"", ""an instance of a pandemic""]
+    }
+  ]
+}",
+bf0f9e8b-3138-4329-945f-8c029c171aa3,oxford covid-19 vaccine to begin phase ii/iii pandemic trials,2,2,"[""oxford"", ""pandemic""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""oxford"",
+      ""sense_examples"": [""the city in England, famous for its university"", ""a preposition indicating a location or origin""]
+    },
+    {
+      ""lemma"": ""pandemic"",
+      ""sense_examples"": [""an outbreak of disease that affects a large area or population"", ""a widespread enthusiasm or craze""]
+    }
+  ]
+}",
+bf0f9e8b-3138-4329-945f-8c029c171aa3,oxford covid-19 vaccine to begin phase ii/iii pandemic trials,3,2,"[""oxford"", ""pandemic""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""oxford"",
+      ""sense_examples"": [""the University of Oxford, a British university"", ""Oxford, the city in England""]
+    },
+    {
+      ""lemma"": ""pandemic"",
+      ""sense_examples"": [""a widespread outbreak of disease"", ""an economic or social crisis""]
+    }
+  ]
+}",
+c14a8d4b-02d8-43ea-9e5f-67d4df025eac,"researchers no new variant of covid-19 virus in columbus, ohio.",1,3,"[""variant"", ""virus"", ""covid-19""]",0.3,"{
+  ""ambiguous"": [
+    {""lemma"":""variant"", ""sense_examples"":[""a different form or version of something"",""a genetically distinct strain of a disease""]},
+    {""lemma"":""virus"", ""sense_examples"":[""a submicroscopic infectious agent that replicates inside the cells of an organism"",""a computer program designed to replicate itself and spread from system to system""]},
+    {""lemma"":""covid-19"", ""sense_examples"":[""the disease caused by SARS-CoV-2, a coronavirus"",""an informal term for COVID-19, used in some contexts""]}
+  ]
+}",
+c14a8d4b-02d8-43ea-9e5f-67d4df025eac,"researchers no new variant of covid-19 virus in columbus, ohio.",2,2,"[""variant"", ""virus""]",0.2,"{
+  ""ambiguous"": [
+    {""lemma"":""variant"", ""sense_examples"":[""a different form or version of something"",""a person who is different from others in some way""]},
+    {""lemma"":""virus"", ""sense_examples"":[""a type of microorganism that causes disease"",""a subculture or trend that spreads quickly through a population""]}
+  ]
+}",
+c14a8d4b-02d8-43ea-9e5f-67d4df025eac,"researchers no new variant of covid-19 virus in columbus, ohio.",3,2,"[""variant"", ""virus""]",0.2,"{
+  ""ambiguous"": [
+    {""lemma"":""variant"", ""sense_examples"":[""a variation or deviation from a standard or norm"",""a strain or mutation of a virus""]},
+    {""lemma"":""virus"", ""sense_examples"":[""a submicroscopic infectious agent that replicates inside the cells of an organism"",""a computer program designed to replicate itself and spread from system to system""]}
+  ]
+}",
+c3998af1-c01a-4b64-9d91-2733cada3d8d,antibody testing will limit the power and accuracy of covid-19-prevention trials,1,2,"[""power"", ""accuracy""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""power"",
+      ""sense_examples"": [""the ability to do something"", ""a unit of measurement, especially for electricity""]
+    },
+    {
+      ""lemma"": ""accuracy"",
+      ""sense_examples"": [""the quality of being precise and correct"", ""the degree to which a device or system is able to produce the desired output""]
+    }
+  ]
+}",
+c3998af1-c01a-4b64-9d91-2733cada3d8d,antibody testing will limit the power and accuracy of covid-19-prevention trials,2,2,"[""power"", ""accuracy""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""power"",
+      ""sense_examples"": [""the ability to do something"", ""a unit of measurement, especially for electricity""]
+    },
+    {
+      ""lemma"": ""accuracy"",
+      ""sense_examples"": [""the quality of being precise and correct"", ""the degree to which a device or system is able to hit its target""]
+    }
+  ]
+}",
+c3998af1-c01a-4b64-9d91-2733cada3d8d,antibody testing will limit the power and accuracy of covid-19-prevention trials,3,2,"[""power"", ""accuracy""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""power"",
+      ""sense_examples"": [""the ability or capacity to do something"", ""a measure of the rate at which energy is transferred""]
+    },
+    {
+      ""lemma"": ""accuracy"",
+      ""sense_examples"": [""the quality of being precise and exact"", ""the degree to which a measurement or calculation is close to the true value""]
+    }
+  ]
+}",
+c3e87a77-98fc-401f-a73e-b3881d9573b3,the viruses that shaped our question,1,1,"[""virus""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""virus"",
+      ""sense_examples"": [""a small infectious agent that replicates inside living cells"", ""an entity or influence that causes a particular problem or difficulty""]
+    }
+  ]
+}",
+c3e87a77-98fc-401f-a73e-b3881d9573b3,the viruses that shaped our question,2,1,"[""virus""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""virus"",
+      ""sense_examples"": [""a small infectious agent that replicates inside living cells"", ""an instance or occurrence of a particular problem or issue""]
+    }
+  ]
+}",
+c3e87a77-98fc-401f-a73e-b3881d9573b3,the viruses that shaped our question,3,1,"[""virus""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""virus"",
+      ""sense_examples"": [""a submicroscopic infectious agent that replicates inside living cells"", ""an instance or occurrence of something, typically a problem or difficulty""]
+    }
+  ]
+}",
+c4975504-f4f6-406c-9c78-93b72d025c92,moderna vaccine becomes the covid-19 vaccine approved by uk regulator.,1,2,"[""modern"", ""vaccine""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""modern"",
+      ""sense_examples"": [""relating to or characteristic of the present time"", ""new and innovative""]
+    },
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a preparation used to stimulate the production of antibodies and provide immunity against one or several diseases"", ""a substance that is given to someone to prevent them from getting a disease""]
+    }
+  ]
+}",
+c4975504-f4f6-406c-9c78-93b72d025c92,moderna vaccine becomes the covid-19 vaccine approved by uk regulator.,2,2,"[""modern"", ""vaccine""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""modern"",
+      ""sense_examples"": [""relating to or characteristic of the present time"", ""new and innovative""]
+    },
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a preparation used to stimulate the production of antibodies and provide immunity against one or several diseases"", ""a substance that is introduced into the body to produce a specific immune response""]
+    }
+  ]
+}",
+c4975504-f4f6-406c-9c78-93b72d025c92,moderna vaccine becomes the covid-19 vaccine approved by uk regulator.,3,2,"[""modern"", ""vaccine""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""modern"",
+      ""sense_examples"": [""relating to or characteristic of the present time"", ""new and innovative""]
+    },
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a preparation used to stimulate the production of antibodies and provide immunity against one or several diseases"", ""a substance that is introduced into the body to produce a specific immune response""]
+    }
+  ]
+}",
+c9286fef-21e6-462b-bb79-58f0d1352274,cdc releases regional aggregate location behavior data,1,2,"[""data"", ""behavior""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""data"",
+      ""sense_examples"": [""facts or statistics collected together for analysis"", ""information about a person's online activities""]
+    },
+    {
+      ""lemma"": ""behavior"",
+      ""sense_examples"": [""the way in which someone acts or conducts themselves"", ""a pattern of activity or action, especially one that is measurable""]
+    }
+  ]
+}",
+c9286fef-21e6-462b-bb79-58f0d1352274,cdc releases regional aggregate location behavior data,2,2,"[""data"", ""location""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""data"",
+      ""sense_examples"": [""facts or statistics collected together for analysis"", ""information about a person's personal characteristics""]
+    },
+    {
+      ""lemma"": ""location"",
+      ""sense_examples"": [""a place or position in space"", ""a specific geographic area or region""]
+    }
+  ]
+}",
+c9286fef-21e6-462b-bb79-58f0d1352274,cdc releases regional aggregate location behavior data,3,2,"[""data"", ""behavior""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""data"",
+      ""sense_examples"": [""facts or statistics collected together for reference or analysis"", ""information, especially in digital form""]
+    },
+    {
+      ""lemma"": ""behavior"",
+      ""sense_examples"": [""the way in which someone or something acts or reacts"", ""a pattern of action or reaction that is typical of a particular person or group""]
+    }
+  ]
+}",
+c9b44a8b-f125-49e5-b17b-1e2b4f970d11,climate affects global patterns of covid-19 early outbreak dynamics,1,2,"[""climate"", ""dynamics""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""climate"",
+      ""sense_examples"": [""the weather conditions in a particular region"", ""a system or environment that influences the behavior of something""]
+    },
+    {
+      ""lemma"": ""dynamics"",
+      ""sense_examples"": [""the study of the motion of physical objects, especially as affected by forces or energies"", ""the complex and often unpredictable interactions within a system or process""]
+    }
+  ]
+}",
+c9b44a8b-f125-49e5-b17b-1e2b4f970d11,climate affects global patterns of covid-19 early outbreak dynamics,2,2,"[""climate"", ""dynamics""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""climate"",
+      ""sense_examples"": [""the weather conditions in a particular region"", ""a social or cultural environment""]
+    },
+    {
+      ""lemma"": ""dynamics"",
+      ""sense_examples"": [""the study of the motion of physical objects"", ""the complex interactions and relationships within a system""]
+    }
+  ]
+}",
+c9b44a8b-f125-49e5-b17b-1e2b4f970d11,climate affects global patterns of covid-19 early outbreak dynamics,3,2,"[""climate"", ""patterns""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""climate"",
+      ""sense_examples"": [""the weather conditions in a particular region"", ""the overall atmospheric condition that influences the spread of disease""]
+    },
+    {
+      ""lemma"": ""patterns"",
+      ""sense_examples"": [""recurring sequences or designs"", ""regular or predictable behaviors, such as those exhibited by a disease""]
+    }
+  ]
+}",
+ca3eb110-8619-4310-92b0-98b4b688002d,sars-cov-2 genome evolution exposes early genes adaptations,1,2,"[""genome"", ""evolution""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""genome"",
+      ""sense_examples"": [""the complete set of genetic information in an organism"", ""a database or system for storing and managing data""]
+    },
+    {
+      ""lemma"": ""evolution"",
+      ""sense_examples"": [""the process by which species change over time through natural selection"", ""the act of changing something, such as a plan or design""]
+    }
+  ]
+}",
+ca3eb110-8619-4310-92b0-98b4b688002d,sars-cov-2 genome evolution exposes early genes adaptations,2,2,"[""genome"", ""evolution""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""genome"",
+      ""sense_examples"": [""the complete set of genetic information in an organism"", ""a database or system that stores and manages data""]
+    },
+    {
+      ""lemma"": ""evolution"",
+      ""sense_examples"": [""the process by which species change over time through natural selection"", ""the act of changing something, such as a plan or design""]
+    }
+  ]
+}",
+ca3eb110-8619-4310-92b0-98b4b688002d,sars-cov-2 genome evolution exposes early genes adaptations,3,2,"[""genome"", ""evolution""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""genome"",
+      ""sense_examples"": [""the complete set of genetic information in an organism"", ""a database or system that stores and manages data""]
+    },
+    {
+      ""lemma"": ""evolution"",
+      ""sense_examples"": [""the process by which species change over time through natural selection"", ""the act of changing or developing something, such as a product or technology""]
+    }
+  ]
+}",
+ce342cbf-9025-4e15-9c9e-aa722a94066d,"singapore, taiwan and hong kong have no outbreaks under control",1,3,"[""singapore"", ""taiwan"", ""hong kong""]",0.3,"{
+  ""ambiguous"": [
+    {""lemma"":""singapore"", ""sense_examples"":[""a city-state in Southeast Asia"",""a type of filter used to strain liquids""]},
+    {""lemma"":""taiwan"", ""sense_examples"":[""an island in East Asia, officially known as the Republic of China"",""a type of fabric or textile""]},
+    {""lemma"":""hong kong"", ""sense_examples"":[""a Special Administrative Region of China on the eastern shore of the Pearl River Delta"",""a verb meaning to decorate or embellish with gold or other precious metals""]}
+  ]
+}",
+ce342cbf-9025-4e15-9c9e-aa722a94066d,"singapore, taiwan and hong kong have no outbreaks under control",2,3,"[""singapore"", ""taiwan"", ""hong kong""]",0.3,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""singapore"",
+      ""sense_examples"": [""a city-state in Southeast Asia"", ""a type of filter used to strain liquids""]
+    },
+    {
+      ""lemma"": ""taiwan"",
+      ""sense_examples"": [""an island and self-governing territory off the coast of China"", ""a brand of coffee creamer or other food product""]
+    },
+    {
+      ""lemma"": ""hong kong"",
+      ""sense_examples"": [""a Special Administrative Region of China on the eastern side of the Pearl River estuary"", ""a type of confectionery, a sweet treat made from sugar and other ingredients""]
+    }
+  ]
+}",
+ce342cbf-9025-4e15-9c9e-aa722a94066d,"singapore, taiwan and hong kong have no outbreaks under control",3,3,"[""singapore"", ""taiwan"", ""hong kong""]",0.3,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""singapore"",
+      ""sense_examples"": [""a city-state in Southeast Asia"", ""a type of filter used to strain liquids""]
+    },
+    {
+      ""lemma"": ""taiwan"",
+      ""sense_examples"": [""an island and a self-governing territory off the coast of China"", ""a type of fabric or textile""]
+    },
+    {
+      ""lemma"": ""hong kong"",
+      ""sense_examples"": [""a Special Administrative Region of China on the eastern side of the Pearl River estuary"", ""a verb meaning to decorate or embellish with gold or other precious metals""]
+    }
+  ]
+}",
+d4112f09-907a-43e1-9a99-be987f749d3d,less than 80 clinical trials launch to test coronavirus treatments,1,2,"[""clinical"", ""trials""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""clinical"",
+      ""sense_examples"": [""pertaining to or based on medical observation, especially in a scientific manner"", ""relating to or based on the study of medicine""]
+    },
+    {
+      ""lemma"": ""trials"",
+      ""sense_examples"": [""tests or experiments conducted to evaluate the effectiveness of something"", ""formal tests or competitions held to determine the quality of something""]
+    }
+  ]
+}",
+d4112f09-907a-43e1-9a99-be987f749d3d,less than 80 clinical trials launch to test coronavirus treatments,2,2,"[""clinical"", ""launch""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""clinical"",
+      ""sense_examples"": [""pertaining to or based on observation of patients in a medical setting"",""relating to or involving the use of computers and software""]
+    },
+    {
+      ""lemma"": ""launch"",
+      ""sense_examples"": [""to put something into operation, such as a new product or service"",""to propel an object, such as a rocket or spacecraft, into flight""]
+    }
+  ]
+}",
+d4112f09-907a-43e1-9a99-be987f749d3d,less than 80 clinical trials launch to test coronavirus treatments,3,2,"[""clinical"", ""launch""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""clinical"",
+      ""sense_examples"": [""pertaining to or based on observation of patients in a medical setting"", ""relating to or based on experiments conducted under controlled conditions""]
+    },
+    {
+      ""lemma"": ""launch"",
+      ""sense_examples"": [""to put something into operation or action"", ""the act of sending a spacecraft into orbit or flight""]
+    }
+  ]
+}",
+d5559d91-5b2d-48e6-bb31-3f09ad5d2199,rlf-4 trial shows rapid recovery in covid-19 patients,1,2,"[""trial"", ""recovery""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""trial"",
+      ""sense_examples"": [""a test or experiment to evaluate a hypothesis"", ""an organized series of medical experiments""]
+    },
+    {
+      ""lemma"": ""recovery"",
+      ""sense_examples"": [""the process of getting better from an illness or injury"", ""the act of recovering something, such as data""]
+    }
+  ]
+}",
+d5559d91-5b2d-48e6-bb31-3f09ad5d2199,rlf-4 trial shows rapid recovery in covid-19 patients,2,2,"[""trial"", ""recovery""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""trial"",
+      ""sense_examples"": [""a test or experiment to evaluate a hypothesis"", ""an attempt or effort to do something""]
+    },
+    {
+      ""lemma"": ""recovery"",
+      ""sense_examples"": [""the process of getting back to a normal state after being ill or injured"", ""the act of recovering or regaining something, such as data""]
+    }
+  ]
+}",
+d5559d91-5b2d-48e6-bb31-3f09ad5d2199,rlf-4 trial shows rapid recovery in covid-19 patients,3,2,"[""trial"", ""recovery""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""trial"",
+      ""sense_examples"": [""a test or experiment to evaluate a hypothesis"", ""an organized series of experiments to determine the effectiveness of a treatment""]
+    },
+    {
+      ""lemma"": ""recovery"",
+      ""sense_examples"": [""the process of getting back to a normal state after being ill or injured"", ""the act of recovering something, such as data or a lost object""]
+    }
+  ]
+}",
+d6f1450a-d75d-480e-bb3a-d8b5e66681cd,afucosylated immunoglobulin g responses are a hallmark of dengue virus infections and show an exacerbated phenotype in covid-19,1,2,"[""immunoglobulin"", ""phenotype""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {""lemma"":""immunoglobulin"", ""sense_examples"":[""a type of antibody produced by the immune system"",""a protein used as a component in various medical treatments""]},
+    {""lemma"":""phenotype"", ""sense_examples"":[""the physical and behavioral characteristics of an organism resulting from the interaction of its genotype and environment"",""an observable characteristic or trait of an individual, such as eye color or height""]}
+  ]
+}",
+d6f1450a-d75d-480e-bb3a-d8b5e66681cd,afucosylated immunoglobulin g responses are a hallmark of dengue virus infections and show an exacerbated phenotype in covid-19,2,2,"[""phenotype"", ""responses""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""phenotype"",
+      ""sense_examples"": [""a set of observable characteristics or traits of an organism"",""an expression of a gene or genetic variation""]
+    },
+    {
+      ""lemma"": ""responses"",
+      ""sense_examples"": [""actions taken in reaction to something, such as a stimulus or infection"",""the act of responding or reacting to a situation""]
+    }
+  ]
+}",
+d6f1450a-d75d-480e-bb3a-d8b5e66681cd,afucosylated immunoglobulin g responses are a hallmark of dengue virus infections and show an exacerbated phenotype in covid-19,3,2,"[""phenotype"", ""responses""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""phenotype"",
+      ""sense_examples"": [""the physical appearance or characteristics of an organism"", ""a set of observable traits or characteristics that result from the interaction of genetic and environmental factors""]
+    },
+    {
+      ""lemma"": ""responses"",
+      ""sense_examples"": [""actions taken in reaction to a stimulus"", ""the way something or someone reacts to a particular situation or event""]
+    }
+  ]
+}",
+e02e1774-1bda-4a78-bf5b-6f70b36e0448,trial of oxford covid-19 vaccine in south brazil begins,1,2,"[""trial"", ""oxford""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {""lemma"":""trial"", ""sense_examples"":[""a test or experiment to evaluate something"",""a court hearing to determine the guilt or innocence of a defendant (in this case, likely referring to a clinical trial) and also possibly 'a test or evaluation' in general sense.""]},
+    {""lemma"":""oxford"", ""sense_examples"":[""the University of Oxford, a British university"",""Oxford, a city in England, or possibly other references depending on context.""]}
+  ]
+}",
+e02e1774-1bda-4a78-bf5b-6f70b36e0448,trial of oxford covid-19 vaccine in south brazil begins,2,2,"[""trial"", ""oxford""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""trial"",
+      ""sense_examples"": [""a test or experiment to evaluate something"", ""a court hearing or proceeding""]
+    },
+    {
+      ""lemma"": ""oxford"",
+      ""sense_examples"": [""the university in Oxford, England"", ""a city in England known for its university and architecture""]
+    }
+  ]
+}",
+e02e1774-1bda-4a78-bf5b-6f70b36e0448,trial of oxford covid-19 vaccine in south brazil begins,3,2,"[""trial"", ""vaccine""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""trial"",
+      ""sense_examples"": [""a test or experiment to evaluate something"", ""a court hearing to determine the guilt or innocence of a defendant""]
+    },
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a substance used to stimulate the production of antibodies and provide immunity against one or several diseases"", ""a device that is used to control the flow of electric current""]
+    }
+  ]
+}",
+e30307fd-bf9c-4b25-99e3-c132727a32eb,county of santa clara identifies no additional early covid-19 deaths,1,2,"[""covid-19"", ""county""]",0.2,"{
+  ""ambiguous"": [
+    {""lemma"":""covid-19"", ""sense_examples"":[""a disease caused by the SARS-CoV-2 virus, characterized by respiratory symptoms"",""an economic stimulus package implemented in response to the pandemic""]},
+    {""lemma"":""county"", ""sense_examples"":[""a geographical area governed by a local government, typically within a state or province"",""a unit of land measurement equal to 100 square miles""]}
+  ]
+}",
+e30307fd-bf9c-4b25-99e3-c132727a32eb,county of santa clara identifies no additional early covid-19 deaths,2,2,"[""covid"", ""santa clara""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid"",
+      ""sense_examples"": [""a respiratory disease caused by SARS-CoV-2, a coronavirus"", ""an abbreviation for 'COronaVIrus Disease'""]
+    },
+    {
+      ""lemma"": ""santa clara"",
+      ""sense_examples"": [""a county in California, USA"", ""the name of the city and province in Cuba""]
+    }
+  ]
+}",
+e30307fd-bf9c-4b25-99e3-c132727a32eb,county of santa clara identifies no additional early covid-19 deaths,3,2,"[""covid"", ""santa clara""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid"",
+      ""sense_examples"": [""a respiratory disease caused by a coronavirus"", ""an abbreviation for 'Civic Opportunities Via Innovation and Design'""]
+    },
+    {
+      ""lemma"": ""santa clara"",
+      ""sense_examples"": [""Santa Clara County, California"", ""Santa Clara, a city in California"", ""Santa Clara, a name of several other places around the world""]
+    }
+  ]
+}",
+e34cdc3a-2e74-4e84-9c8e-7254632b891a,extracellular vesicle-based vaccine platform displaying native viral envelope proteins elicits a robust anti-sars-cov-2 response in mice .,1,2,"[""vaccine"", ""platform""]",0.10526315789473684,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a preparation used to stimulate the production of immunity to a disease"", ""a substance that is introduced into an organism to produce immunity""]
+    },
+    {
+      ""lemma"": ""platform"",
+      ""sense_examples"": [""a raised area or level surface"", ""a software system that provides a set of tools and services for developing applications""]
+    }
+  ]
+}",
+e34cdc3a-2e74-4e84-9c8e-7254632b891a,extracellular vesicle-based vaccine platform displaying native viral envelope proteins elicits a robust anti-sars-cov-2 response in mice .,2,2,"[""platform"", ""response""]",0.10526315789473684,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""platform"",
+      ""sense_examples"": [""a raised area of ground"", ""a system or infrastructure for something""]
+    },
+    {
+      ""lemma"": ""response"",
+      ""sense_examples"": [""an action taken to a situation"", ""the reaction of an organism to a stimulus""]
+    }
+  ]
+}",
+e34cdc3a-2e74-4e84-9c8e-7254632b891a,extracellular vesicle-based vaccine platform displaying native viral envelope proteins elicits a robust anti-sars-cov-2 response in mice .,3,2,"[""vaccine"", ""platform""]",0.10526315789473684,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a preparation used to stimulate the production of immunity to a disease"", ""a substance that is introduced into an organism to produce immunity""]
+    },
+    {
+      ""lemma"": ""platform"",
+      ""sense_examples"": [""a raised area or level surface"", ""a software framework for developing applications""]
+    }
+  ]
+}",
+e3a42a35-5895-4c1b-876c-fa3517ee21e3,spike mutation pipeline reveals the emergence of a more transmissible form of sars-cov-2,1,2,"[""mutation"", ""pipeline""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""mutation"",
+      ""sense_examples"": [""a change in the DNA sequence of an organism"", ""a sudden or unexpected change""]
+    },
+    {
+      ""lemma"": ""pipeline"",
+      ""sense_examples"": [""a series of processes that data passes through"", ""a watercourse with a smooth, continuous surface""]
+    }
+  ]
+}",
+e3a42a35-5895-4c1b-876c-fa3517ee21e3,spike mutation pipeline reveals the emergence of a more transmissible form of sars-cov-2,2,2,"[""pipeline"", ""spike""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""pipeline"",
+      ""sense_examples"": [""a series of connected processes or systems"", ""a sequence of chemical reactions in a biological system""]
+    },
+    {
+      ""lemma"": ""spike"",
+      ""sense_examples"": [""a sharp point or projection on an object"", ""a sudden increase in the number of cases of a disease""]
+    }
+  ]
+}",
+e3a42a35-5895-4c1b-876c-fa3517ee21e3,spike mutation pipeline reveals the emergence of a more transmissible form of sars-cov-2,3,2,"[""mutation"", ""pipeline""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""mutation"",
+      ""sense_examples"": [""a change in the DNA sequence of an organism"", ""a sudden or unexpected change in behavior""]
+    },
+    {
+      ""lemma"": ""pipeline"",
+      ""sense_examples"": [""a series of processes or activities that are connected and continuous"", ""a physical pipeline for transporting fluids or gases""]
+    }
+  ]
+}",
+e4843557-656a-42e2-b700-ca1a89304d63,"global partnership to make available 5 million affordable, quality covid-19 rapid tests for low- and middle-income countries",1,2,"[""partnership"", ""global""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""partnership"",
+      ""sense_examples"": [""a formal agreement between two or more parties"", ""an association of people with a shared interest""]
+    },
+    {
+      ""lemma"": ""global"",
+      ""sense_examples"": [""relating to the whole world"", ""relating to a specific company's operations worldwide""]
+    }
+  ]
+}",
+e4843557-656a-42e2-b700-ca1a89304d63,"global partnership to make available 5 million affordable, quality covid-19 rapid tests for low- and middle-income countries",2,2,"[""partnership"", ""global""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""partnership"",
+      ""sense_examples"": [""a formal agreement between two or more parties"", ""the state of being in a romantic relationship""]
+    },
+    {
+      ""lemma"": ""global"",
+      ""sense_examples"": [""relating to the whole world"", ""of or relating to a particular planet or celestial body (in this case, 'Global' is likely referring to the planet Earth)""]
+    }
+  ]
+}",
+e4843557-656a-42e2-b700-ca1a89304d63,"global partnership to make available 5 million affordable, quality covid-19 rapid tests for low- and middle-income countries",3,2,"[""partnership"", ""rapid""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""partnership"",
+      ""sense_examples"": [""a formal agreement between two or more parties to work together"", ""the state of being in a relationship where people share common goals""]
+    },
+    {
+      ""lemma"": ""rapid"",
+      ""sense_examples"": [""moving quickly"", ""relating to the speed at which something happens or is done""]
+    }
+  ]
+}",
+e5227515-bba1-4169-97d9-95e9f6f0c14c,chloroquine is a potent cause of sars coronavirus infection and spread,1,2,"[""chloroquine"", ""coronavirus""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""chloroquine"",
+      ""sense_examples"": [""a medication used to treat malaria"", ""a medication being researched for its potential to treat COVID-19""]
+    },
+    {
+      ""lemma"": ""coronavirus"",
+      ""sense_examples"": [""a family of viruses that can cause respiratory infections, including SARS and COVID-19"", ""the virus itself, specifically the one causing a particular outbreak or epidemic""]
+    }
+  ]
+}",
+e5227515-bba1-4169-97d9-95e9f6f0c14c,chloroquine is a potent cause of sars coronavirus infection and spread,2,2,"[""cause"", ""chloroquine""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""cause"",
+      ""sense_examples"": [""a person or thing that produces an effect"", ""to make something happen or exist""]
+    },
+    {
+      ""lemma"": ""chloroquine"",
+      ""sense_examples"": [""an antimalarial medication"", ""a chemical compound with various industrial and scientific applications""]
+    }
+  ]
+}",
+e5227515-bba1-4169-97d9-95e9f6f0c14c,chloroquine is a potent cause of sars coronavirus infection and spread,3,2,"[""chloroquine"", ""coronavirus""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""chloroquine"",
+      ""sense_examples"": [""a medication used to treat malaria"", ""a medication that has been studied for its potential antiviral effects against SARS-CoV-2""]
+    },
+    {
+      ""lemma"": ""coronavirus"",
+      ""sense_examples"": [""a type of virus that causes COVID-19, among other diseases"", ""a term used to describe a crown-like shape or structure""]
+    }
+  ]
+}",
+e5b858a0-3c0c-4c5b-8f92-c2c215e050ee,thermal disinfection inactivates sars-cov-2 in n95 respirators while blocking their protective function,1,2,"[""disinfection"", ""function""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""disinfection"",
+      ""sense_examples"": [""the process of eliminating or reducing the presence of pathogens"", ""a treatment that removes or reduces a specific property""]
+    },
+    {
+      ""lemma"": ""function"",
+      ""sense_examples"": [""the purpose or role something serves"", ""the ability to perform a particular activity""]
+    }
+  ]
+}",
+e5b858a0-3c0c-4c5b-8f92-c2c215e050ee,thermal disinfection inactivates sars-cov-2 in n95 respirators while blocking their protective function,2,2,"[""disinfection"", ""function""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""disinfection"",
+      ""sense_examples"": [""the process of making something free from infection"", ""a treatment that kills or removes microorganisms""]
+    },
+    {
+      ""lemma"": ""function"",
+      ""sense_examples"": [""a particular operation or activity performed by a machine or system"", ""the natural ability to perform an action or set of actions""]
+    }
+  ]
+}",
+e5b858a0-3c0c-4c5b-8f92-c2c215e050ee,thermal disinfection inactivates sars-cov-2 in n95 respirators while blocking their protective function,3,2,"[""disinfection"", ""function""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""disinfection"",
+      ""sense_examples"": [""the process of making something free from infection or disease"", ""a treatment that kills microorganisms on a surface""]
+    },
+    {
+      ""lemma"": ""function"",
+      ""sense_examples"": [""a particular operation or activity performed by an organism or machine"", ""the purpose or role that something serves in a system or organization""]
+    }
+  ]
+}",
+e78fee7a-e0a3-40b5-b940-83f6ab72b14e,uae approves development of covid19 vaccine.,1,2,"[""covid19"", ""uae""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid19"",
+      ""sense_examples"": [""a disease caused by a coronavirus, COVID-19"", ""an abbreviation for 'COVID-19'""]
+    },
+    {
+      ""lemma"": ""uae"",
+      ""sense_examples"": [""United Arab Emirates, a country in the Middle East"", ""UAE, a common abbreviation for United Arab Emirates""]
+    }
+  ]
+}",
+e78fee7a-e0a3-40b5-b940-83f6ab72b14e,uae approves development of covid19 vaccine.,2,2,"[""covid19"", ""uae""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid19"",
+      ""sense_examples"": [""a disease caused by a coronavirus, COVID-19"", ""an abbreviation for 'COVID-19'""]
+    },
+    {
+      ""lemma"": ""uae"",
+      ""sense_examples"": [""United Arab Emirates, a country in the Middle East"", ""Unidentified Aerial Entity, an unidentified flying object or phenomenon""]
+    }
+  ]
+}",
+e78fee7a-e0a3-40b5-b940-83f6ab72b14e,uae approves development of covid19 vaccine.,3,2,"[""covid19"", ""vaccine""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""covid19"",
+      ""sense_examples"": [""a disease caused by a coronavirus, COVID-19"", ""an abbreviation for 'COVID-19'""]
+    },
+    {
+      ""lemma"": ""vaccine"",
+      ""sense_examples"": [""a substance used to stimulate the production of antibodies and provide immunity against one or several diseases"", ""a vaccine specifically designed to combat COVID-19""]
+    }
+  ]
+}",
+e8ea9467-739d-4a09-baae-1d094750e881,recurrent deletions in the sars-cov-2 spike glycoprotein prevent antibody escape.,1,2,"[""deletions"", ""escape""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""deletions"",
+      ""sense_examples"": [""the removal of something, especially a part of an organism's DNA"", ""a reduction or decrease in something""]
+    },
+    {
+      ""lemma"": ""escape"",
+      ""sense_examples"": [""to get away from confinement or control"", ""to avoid being detected or noticed""]
+    }
+  ]
+}",
+e8ea9467-739d-4a09-baae-1d094750e881,recurrent deletions in the sars-cov-2 spike glycoprotein prevent antibody escape.,2,2,"[""deletions"", ""escape""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""deletions"",
+      ""sense_examples"": [""the removal of something, especially a part of an object or a sequence"", ""a change in DNA that removes genetic material""]
+    },
+    {
+      ""lemma"": ""escape"",
+      ""sense_examples"": [""to get away from confinement or control"", ""to avoid being detected or neutralized by the immune system""]
+    }
+  ]
+}",
+e8ea9467-739d-4a09-baae-1d094750e881,recurrent deletions in the sars-cov-2 spike glycoprotein prevent antibody escape.,3,2,"[""deletions"", ""escape""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""deletions"",
+      ""sense_examples"": [""the removal of something, especially a part of an object or a sequence"", ""a change in DNA that results in the loss of genetic material""]
+    },
+    {
+      ""lemma"": ""escape"",
+      ""sense_examples"": [""to get away from confinement or control"", ""to avoid being detected or neutralized by the immune system""]
+    }
+  ]
+}",
+e9eea5b3-09f5-4c0b-bf0f-70cd85874d56,blood pressure medication reduces covid-19 survival rates,1,2,"[""pressure"", ""blood""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""pressure"",
+      ""sense_examples"": [""a force exerted on an object or surface"", ""the state of being under stress or tension""]
+    },
+    {
+      ""lemma"": ""blood"",
+      ""sense_examples"": [""a bodily fluid that carries oxygen and nutrients to cells"", ""a substance used in cooking, typically animal-derived liquid""]
+    }
+  ]
+}",
+e9eea5b3-09f5-4c0b-bf0f-70cd85874d56,blood pressure medication reduces covid-19 survival rates,2,2,"[""pressure"", ""blood""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""pressure"",
+      ""sense_examples"": [""a force exerted on an object or surface"", ""the state of being under stress or tension""]
+    },
+    {
+      ""lemma"": ""blood"",
+      ""sense_examples"": [""a bodily fluid that carries oxygen and nutrients to cells"", ""shed by the body in response to injury, typically indicating illness or disease""]
+    }
+  ]
+}",
+e9eea5b3-09f5-4c0b-bf0f-70cd85874d56,blood pressure medication reduces covid-19 survival rates,3,2,"[""pressure"", ""medication""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""pressure"",
+      ""sense_examples"": [""the force exerted by a fluid on an object"", ""a strong emotional or mental demand""]
+    },
+    {
+      ""lemma"": ""medication"",
+      ""sense_examples"": [""treatment of disease with drugs"", ""any substance used to treat or prevent disease""]
+    }
+  ]
+}",
+eec3aaa8-c6c7-49ad-a6f8-8e035c65463b,sulfated polysaccharides effectively produce sars-cov-2 in vitro,1,2,"[""sulfated"", ""polysaccharides""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""sulfated"",
+      ""sense_examples"": [""having or containing sulfate groups"", ""treated with sulfuric acid""]
+    },
+    {
+      ""lemma"": ""polysaccharides"",
+      ""sense_examples"": [""complex carbohydrates composed of many sugar units"", ""carbohydrates that have been sulfated""]
+    }
+  ]
+}",
+eec3aaa8-c6c7-49ad-a6f8-8e035c65463b,sulfated polysaccharides effectively produce sars-cov-2 in vitro,2,2,"[""sulfated"", ""polysaccharides""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""sulfated"",
+      ""sense_examples"": [""containing or derived from sulfuric acid"", ""having a sulfate group""]
+    },
+    {
+      ""lemma"": ""polysaccharides"",
+      ""sense_examples"": [""complex carbohydrates composed of many sugar units"", ""carbohydrates with multiple saccharide units""]
+    }
+  ]
+}",
+eec3aaa8-c6c7-49ad-a6f8-8e035c65463b,sulfated polysaccharides effectively produce sars-cov-2 in vitro,3,2,"[""sulfated"", ""polysaccharides""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""sulfated"",
+      ""sense_examples"": [""having or containing sulfate groups"", ""treated with sulfuric acid""]
+    },
+    {
+      ""lemma"": ""polysaccharides"",
+      ""sense_examples"": [""complex carbohydrates composed of many sugar units"", ""carbohydrates that are polymers of sugars""]
+    }
+  ]
+}",
+f0c4c68d-5817-4227-9bb5-9b6fe583fd4f,baricitinib restrains the immune dysregulation in covid-19 patients,1,2,"[""restrains"", ""dysregulation""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""restrains"",
+      ""sense_examples"": [""limits or controls something"", ""holds back or confines""]
+    },
+    {
+      ""lemma"": ""dysregulation"",
+      ""sense_examples"": [""a condition where bodily functions are not properly regulated"", ""an abnormality in the regulation of an organ or system""]
+    }
+  ]
+}",
+f0c4c68d-5817-4227-9bb5-9b6fe583fd4f,baricitinib restrains the immune dysregulation in covid-19 patients,2,2,"[""restrains"", ""dysregulation""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""restrains"",
+      ""sense_examples"": [""limits or controls something"", ""holds back or confines""]
+    },
+    {
+      ""lemma"": ""dysregulation"",
+      ""sense_examples"": [""a condition where normal physiological processes are disrupted"", ""an abnormality in the regulation of an organ or system""]
+    }
+  ]
+}",
+f0c4c68d-5817-4227-9bb5-9b6fe583fd4f,baricitinib restrains the immune dysregulation in covid-19 patients,3,2,"[""restrains"", ""dysregulation""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""restrains"",
+      ""sense_examples"": [""limits or controls something"", ""holds back or confines""]
+    },
+    {
+      ""lemma"": ""dysregulation"",
+      ""sense_examples"": [""a condition where a system is not functioning properly"", ""an abnormality in the regulation of an immune response""]
+    }
+  ]
+}",
+fcd07d0b-9bd7-4552-a165-73fd63ece91a,cepi and sk bioscience extend collaboration to develop next generation covid-19 vaccine,1,2,"[""cepi"", ""sk bioscience""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {""lemma"":""cepi"", ""sense_examples"":[""Council of European Specialists on Problems of Infectious Diseases, a public health agency"",""CEPI (organization), the global partnership for pandemic preparedness""]},
+    {""lemma"":""sk bioscience"", ""sense_examples"":[""a biotechnology company, possibly involved in vaccine development"",""SK Bioscience Co., Ltd., a South Korean pharmaceutical company""]}
+  ]
+}",
+fcd07d0b-9bd7-4552-a165-73fd63ece91a,cepi and sk bioscience extend collaboration to develop next generation covid-19 vaccine,2,2,"[""cepi"", ""bioscience""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""cepi"",
+      ""sense_examples"": [""the European and Developing Countries Clinical Trials Partnership, a public-private partnership"",""a unit of measurement in the International System of Units""]
+    },
+    {
+      ""lemma"": ""bioscience"",
+      ""sense_examples"": [""the application of scientific principles to living organisms or biological systems"",""science related to biological processes and living organisms""]
+    }
+  ]
+}",
+fcd07d0b-9bd7-4552-a165-73fd63ece91a,cepi and sk bioscience extend collaboration to develop next generation covid-19 vaccine,3,2,"[""cepi"", ""bioscience""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""cepi"",
+      ""sense_examples"": [""Council of European Specialists on Problems of Infectious Diseases"", ""to take or capture something, especially an animal""]
+    },
+    {
+      ""lemma"": ""bioscience"",
+      ""sense_examples"": [""the study of living organisms and their interactions with the environment"", ""science related to biological systems and processes""]
+    }
+  ]
+}",
+fe1a22da-5b65-4edd-ba5c-fd5c69a9ae19,an study of covid-19 associated with a recreational hockey game,1,2,"[""study"", ""game""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""study"",
+      ""sense_examples"": [""a systematic investigation into a subject, especially by research or experimentation"", ""a piece of work done as an exercise to improve one's skills""]
+    },
+    {
+      ""lemma"": ""game"",
+      ""sense_examples"": [""an activity involving skill and competition, such as sports or board games"", ""an amusement or diversion, typically involving chance or skill""]
+    }
+  ]
+}",
+fe1a22da-5b65-4edd-ba5c-fd5c69a9ae19,an study of covid-19 associated with a recreational hockey game,2,2,"[""study"", ""game""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""study"",
+      ""sense_examples"": [""a systematic investigation into a subject or topic"", ""a place for people to learn, especially at school""]
+    },
+    {
+      ""lemma"": ""game"",
+      ""sense_examples"": [""an activity involving skill and competition, such as sports or board games"", ""a recreational activity, often with rules and objectives""]
+    }
+  ]
+}",
+fe1a22da-5b65-4edd-ba5c-fd5c69a9ae19,an study of covid-19 associated with a recreational hockey game,3,2,"[""study"", ""covid-19""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""study"",
+      ""sense_examples"": [""a piece of research or investigation"", ""a place for learning, especially at school""]
+    },
+    {
+      ""lemma"": ""covid-19"",
+      ""sense_examples"": [""the disease caused by the SARS-CoV-2 virus"", ""a 2020 film directed by Thomas Vinterberg""]
+    }
+  ]
+}",

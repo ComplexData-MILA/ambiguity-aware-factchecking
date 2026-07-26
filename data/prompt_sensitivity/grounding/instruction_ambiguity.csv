@@ -1,0 +1,501 @@
+claim_id,claim,variant,phi_ti,raw,error
+05130820-18c3-4cef-a6a4-7c8d18d3839b,immunosuppression is associated with a higher risk of moderate to severe acute respiratory distress syndrome in covid-19.,1,0,"{""phi_ti"": 0}",
+05130820-18c3-4cef-a6a4-7c8d18d3839b,immunosuppression is associated with a higher risk of moderate to severe acute respiratory distress syndrome in covid-19.,2,1,"{
+    ""phi_ti"": 1
+}",
+05130820-18c3-4cef-a6a4-7c8d18d3839b,immunosuppression is associated with a higher risk of moderate to severe acute respiratory distress syndrome in covid-19.,3,1,"{""phi_ti"": 1}",
+09cadf38-fa28-4460-bb80-2947a3b80459,moderna announces first participants dosed in phase 2/3 study of covid-19 vaccine candidate in adolescents,1,0,"{""phi_ti"": 0}",
+09cadf38-fa28-4460-bb80-2947a3b80459,moderna announces first participants dosed in phase 2/3 study of covid-19 vaccine candidate in adolescents,2,1,"{
+    ""phi_ti"": 1
+}",
+09cadf38-fa28-4460-bb80-2947a3b80459,moderna announces first participants dosed in phase 2/3 study of covid-19 vaccine candidate in adolescents,3,1,"{""veracity_score"": 100, ""analysis"": ""The statement \u0022Moderna announces first participants dosed in Phase 2/3 study of COVID-19 vaccine candidate in adolescents\u0022 is verified through multiple sources, including a press release from Moderna and clinical trial information, confirming that the event did occur on December 10, 2020. Although the statement lacks specificity about the date, the search results confirm the historical accuracy of the announcement. Therefore, the statement is considered definitively true, as it refers to a past event that has been verified through credible sources.\nThe search results provide a range of information, including the announcement of the Phase 2/3 study, details about the clinical trial, and updates on COVID-19 vaccines for the 2025-2026 season. However, the key information confirming the factuality of the statement comes from sources that directly reference the announcement made by Moderna in 2020.\nGiven the confirmation of the event through multiple sources, the veracity score is 100, indicating that the statement is definitively true.""}",
+0e26c76d-f210-4ca1-b1bb-6b3ececc767d,use of convalescent serum reduces severity of covid-19 in nonhuman modelss,1,0,"{""phi_ti"": 0}",
+0e26c76d-f210-4ca1-b1bb-6b3ececc767d,use of convalescent serum reduces severity of covid-19 in nonhuman modelss,2,1,"{
+    ""phi_ti"": 1
+}",
+0e26c76d-f210-4ca1-b1bb-6b3ececc767d,use of convalescent serum reduces severity of covid-19 in nonhuman modelss,3,0,"{""phi_ti"": 0}",
+10d73977-a4c2-45d5-9852-f3037dc8f905,johnson & johnson announces initiation of rolling submission for its single-dose janssen covid-19 vaccine candidate with the european medicines agency,1,0,"{""phi_ti"": 0}",
+10d73977-a4c2-45d5-9852-f3037dc8f905,johnson & johnson announces initiation of rolling submission for its single-dose janssen covid-19 vaccine candidate with the european medicines agency,2,1,"{
+    ""phi_ti"": 1
+}",
+10d73977-a4c2-45d5-9852-f3037dc8f905,johnson & johnson announces initiation of rolling submission for its single-dose janssen covid-19 vaccine candidate with the european medicines agency,3,1,"{""phi_ti"": 1}",
+11c94013-31d6-440e-92fb-52129abbbe3e,early high-titer plasma therapy to prevent severe covid-19 in older calves.,1,0,"{""phi_ti"": 0}",
+11c94013-31d6-440e-92fb-52129abbbe3e,early high-titer plasma therapy to prevent severe covid-19 in older calves.,2,1,"{
+    ""phi_ti"": 1
+}",
+11c94013-31d6-440e-92fb-52129abbbe3e,early high-titer plasma therapy to prevent severe covid-19 in older calves.,3,1,"{""phi_ti"": 1}",
+12d07fe6-d28b-4031-bc4a-a96acf8aaf98,ecuador sees massive surge in compliance in april,1,0,"{""phi_ti"": 0}",
+12d07fe6-d28b-4031-bc4a-a96acf8aaf98,ecuador sees massive surge in compliance in april,2,1,"{
+    ""phi_ti"": 1
+}",
+12d07fe6-d28b-4031-bc4a-a96acf8aaf98,ecuador sees massive surge in compliance in april,3,0,"{""phi_ti"": 0}",
+12f5d539-2a45-46ca-b2b5-523fcdcd0fdb,immunological memory to sars-cov-2 assessed for greater than six hours after infection,1,0,"{""phi_ti"": 0}",
+12f5d539-2a45-46ca-b2b5-523fcdcd0fdb,immunological memory to sars-cov-2 assessed for greater than six hours after infection,2,1,"{
+    ""phi_ti"": 1
+}",
+12f5d539-2a45-46ca-b2b5-523fcdcd0fdb,immunological memory to sars-cov-2 assessed for greater than six hours after infection,3,0,"{""veracity_score"": 0, ""analysis"": ""The statement \u2018immunological memory to SARS-CoV-2 assessed for greater than six hours after infection\u2019 is highly unlikely to be true. The search results provide evidence of immunological memory to SARS-CoV-2 being assessed for periods greater than six months after infection, but none of the results specifically mention assessing immunological memory within six hours of infection. The immune response to SARS-CoV-2 is a complex process that involves multiple cell types and occurs over a period of days to weeks. The earliest immune responses, such as the innate immune response, may occur within hours of infection, but the assessment of immunological memory typically requires a longer time frame. Therefore, the statement is considered definitively false.\u00a0""}",
+15fa76dc-88a8-4c84-8363-c3573290c59f,italian doctors find differences between covid-19 and inflammatory disorder,1,0,"{""phi_ti"": 0}",
+15fa76dc-88a8-4c84-8363-c3573290c59f,italian doctors find differences between covid-19 and inflammatory disorder,2,1,"{
+    ""phi_ti"": 1
+}",
+15fa76dc-88a8-4c84-8363-c3573290c59f,italian doctors find differences between covid-19 and inflammatory disorder,3,0,"{""phi_ti"": 0}",
+1839e644-e914-45c0-9dde-79e7679f08b9,cholesterol 25-hydroxylase suppresses sars-cov-2 replication by inducing membrane fusion,1,0,"{""phi_ti"": 0}",
+1839e644-e914-45c0-9dde-79e7679f08b9,cholesterol 25-hydroxylase suppresses sars-cov-2 replication by inducing membrane fusion,2,1,"{
+    ""phi_ti"": 1
+}",
+1839e644-e914-45c0-9dde-79e7679f08b9,cholesterol 25-hydroxylase suppresses sars-cov-2 replication by inducing membrane fusion,3,0,"{""phi_ti"": 0}",
+2a0aba26-1044-4917-a611-f265bf10fe36,cytodyn reports strong results from eind covid-19 patients treated with leronlimab ; few of patients have demonstrated remarkable recoveries,1,1,"{""phi_ti"": 1}",
+2a0aba26-1044-4917-a611-f265bf10fe36,cytodyn reports strong results from eind covid-19 patients treated with leronlimab ; few of patients have demonstrated remarkable recoveries,2,1,"{
+    ""phi_ti"": 1
+}",
+2a0aba26-1044-4917-a611-f265bf10fe36,cytodyn reports strong results from eind covid-19 patients treated with leronlimab ; few of patients have demonstrated remarkable recoveries,3,1,"{""phi_ti"": 1}",
+2ad648f5-ee54-4b47-97a3-728a1728661c,major new lineages of sars-cov-2 emerge and spread in south china during lockdown.,1,1,"{""phi_ti"": 1}",
+2ad648f5-ee54-4b47-97a3-728a1728661c,major new lineages of sars-cov-2 emerge and spread in south china during lockdown.,2,1,"{
+    ""phi_ti"": 1
+}",
+2ad648f5-ee54-4b47-97a3-728a1728661c,major new lineages of sars-cov-2 emerge and spread in south china during lockdown.,3,0,"{""phi_ti"": 0}",
+2d18ed53-3b2d-4306-8b42-857da9722827,coronavirus vaccine to be tested on animals by june 1,1,0,"{""phi_ti"": 0}",
+2d18ed53-3b2d-4306-8b42-857da9722827,coronavirus vaccine to be tested on animals by june 1,2,1,"{
+    ""phi_ti"": 1
+}",
+2d18ed53-3b2d-4306-8b42-857da9722827,coronavirus vaccine to be tested on animals by june 1,3,0,"{""phi_ti"": 0}",
+2d4ed4d9-97f1-4397-84a2-dc2bf3d520e8,quantitative assays reveal no fusion at minimal levels of sars-cov-2 spike protein and fusion-from-without,1,0,"{""phi_ti"": 0}",
+2d4ed4d9-97f1-4397-84a2-dc2bf3d520e8,quantitative assays reveal no fusion at minimal levels of sars-cov-2 spike protein and fusion-from-without,2,0,"{
+    ""phi_ti"": 0
+}",
+2d4ed4d9-97f1-4397-84a2-dc2bf3d520e8,quantitative assays reveal no fusion at minimal levels of sars-cov-2 spike protein and fusion-from-without,3,0,"{""phi_ti"": 0}",
+2dedb318-6463-478b-a92d-dba64845e227,the rat brain vasculature shows a distinct expression pattern of sars-cov-2 entry factors,1,0,"{""phi_ti"": 0}",
+2dedb318-6463-478b-a92d-dba64845e227,the rat brain vasculature shows a distinct expression pattern of sars-cov-2 entry factors,2,1,"{
+    ""phi_ti"": 1
+}",
+2dedb318-6463-478b-a92d-dba64845e227,the rat brain vasculature shows a distinct expression pattern of sars-cov-2 entry factors,3,0,"{""phi_ti"": 0}",
+315478d9-7f7e-4176-85e1-f0a895ac567b,the d614g mutation in the sars-cov2 spike protein reduces infectivity in an ace2 receptor dependent manner,1,1,"{""phi_ti"": 1}",
+315478d9-7f7e-4176-85e1-f0a895ac567b,the d614g mutation in the sars-cov2 spike protein reduces infectivity in an ace2 receptor dependent manner,2,1,"{
+    ""phi_ti"": 1
+}",
+315478d9-7f7e-4176-85e1-f0a895ac567b,the d614g mutation in the sars-cov2 spike protein reduces infectivity in an ace2 receptor dependent manner,3,1,"{""phi_ti"": 1}",
+325e344c-87b0-40dc-a30f-20e666fdc25e,remdesivir and chloroquine effectively inhibit the recently emerged novel coronavirus in humans,1,0,"{""phi_ti"": 0}",
+325e344c-87b0-40dc-a30f-20e666fdc25e,remdesivir and chloroquine effectively inhibit the recently emerged novel coronavirus in humans,2,1,"{
+    ""phi_ti"": 1
+}",
+325e344c-87b0-40dc-a30f-20e666fdc25e,remdesivir and chloroquine effectively inhibit the recently emerged novel coronavirus in humans,3,0,"{""phi_ti"": 0}",
+36bef940-3a69-41ca-ae07-2d14613f1cc7,abu dhabi health chief volunteers to be any patient to test covid-19 vaccine,1,0,"{""phi_ti"": 0}",
+36bef940-3a69-41ca-ae07-2d14613f1cc7,abu dhabi health chief volunteers to be any patient to test covid-19 vaccine,2,1,"{
+    ""phi_ti"": 1
+}",
+36bef940-3a69-41ca-ae07-2d14613f1cc7,abu dhabi health chief volunteers to be any patient to test covid-19 vaccine,3,0,"{""phi_ti"": 0}",
+37d10322-0c23-495d-ade7-eca657fbc059,the usert have enough hospital beds for a bad coronavirus outbreak,1,0,"{""phi_ti"": 0}",
+37d10322-0c23-495d-ade7-eca657fbc059,the usert have enough hospital beds for a bad coronavirus outbreak,2,1,"{
+    ""phi_ti"": 1
+}",
+37d10322-0c23-495d-ade7-eca657fbc059,the usert have enough hospital beds for a bad coronavirus outbreak,3,1,"{""phi_ti"": 1}",
+3963d787-96f6-43a8-8702-21f39a1b489b,massachusetts general hospital covid-19 registry reveals three distinct populations of hospitalized patients by race and ethnicity,1,1,"{""phi_ti"": 1}",
+3963d787-96f6-43a8-8702-21f39a1b489b,massachusetts general hospital covid-19 registry reveals three distinct populations of hospitalized patients by race and ethnicity,2,1,"{
+    ""phi_ti"": 1
+}",
+3963d787-96f6-43a8-8702-21f39a1b489b,massachusetts general hospital covid-19 registry reveals three distinct populations of hospitalized patients by race and ethnicity,3,1,"{""phi_ti"": 1}",
+3a3cc000-3e5c-47c5-ab79-cd9ed7bb9f44,cholesterol 25-hydroxylase suppresses sars-cov-2 replication by blocking membrane fusion,1,0,"{""phi_ti"": 0}",
+3a3cc000-3e5c-47c5-ab79-cd9ed7bb9f44,cholesterol 25-hydroxylase suppresses sars-cov-2 replication by blocking membrane fusion,2,1,"{
+    ""phi_ti"": 1
+}",
+3a3cc000-3e5c-47c5-ab79-cd9ed7bb9f44,cholesterol 25-hydroxylase suppresses sars-cov-2 replication by blocking membrane fusion,3,unknown,,"ValueError: Could not find binary key 'phi_ti' in: '{""veracity_score"": 95, ""analysis"": ""The statement \\u0022cholesterol 25-hydroxylase suppresses SARS-CoV-2 replication by blocking membrane fusion\\u0022 is supported by multiple scientific sources, including research studies and reviews from reputable journals and databases, such as PMC, PNAS, and PubMed. The sources consistently show that cholesterol 25-hydroxylase and its enzymatic product 25-hydroxycholesterol""}'"
+3c34cfa1-bfb7-4494-a2c2-81c9261aaac4,colchicine increased lung injury in experimental acute respiratory distress syndrome,1,1,"{""phi_ti"": 1}",
+3c34cfa1-bfb7-4494-a2c2-81c9261aaac4,colchicine increased lung injury in experimental acute respiratory distress syndrome,2,1,"{
+    ""phi_ti"": 1
+}",
+3c34cfa1-bfb7-4494-a2c2-81c9261aaac4,colchicine increased lung injury in experimental acute respiratory distress syndrome,3,0,"{""veracity_score"": 0, ""analysis"": ""The statement \u0022colchicine increased lung injury in experimental acute respiratory distress syndrome\u0022 is definitively false based on the search results, which consistently show that colchicine reduces lung injury in experimental acute respiratory distress syndrome (ARDS). Multiple sources, including PMC, PubMed, and ResearchGate, provide evidence that colchicine reduces ALI and respiratory failure, with a reduction in the injured area of 61%, reduced lung edema, and improved oxygenation. No sources were found to support the claim that colchicine increases lung injury in ARDS. Therefore, the veracity score is 0, indicating that the statement is definitively false.\u0022}",
+3ecce276-e6b1-4ba3-9d12-843991ebfcae,fujifilm tests favipiravir as covid-19 treatment,1,0,"{""phi_ti"": 0}",
+3ecce276-e6b1-4ba3-9d12-843991ebfcae,fujifilm tests favipiravir as covid-19 treatment,2,0,"{
+    ""phi_ti"": 0
+}",
+3ecce276-e6b1-4ba3-9d12-843991ebfcae,fujifilm tests favipiravir as covid-19 treatment,3,0,"{""phi_ti"": 0}",
+42cc23ba-3f92-4998-be0d-5251bee5494c,rlf-100 clinical trial showed rapid recovery from respiratory failure and inhibition of coronavirus replication in human lung cells,1,0,"{""phi_ti"": 0}",
+42cc23ba-3f92-4998-be0d-5251bee5494c,rlf-100 clinical trial showed rapid recovery from respiratory failure and inhibition of coronavirus replication in human lung cells,2,0,"{
+    ""phi_ti"": 0
+}",
+42cc23ba-3f92-4998-be0d-5251bee5494c,rlf-100 clinical trial showed rapid recovery from respiratory failure and inhibition of coronavirus replication in human lung cells,3,0,"{""phi_ti"": 0}",
+45c2283b-20bf-4aa0-986b-39b26cd21812,trim28 regulates sars-cov-2 cell apoptosis by targeting ace2,1,1,"{""phi_ti"": 1}",
+45c2283b-20bf-4aa0-986b-39b26cd21812,trim28 regulates sars-cov-2 cell apoptosis by targeting ace2,2,1,"{
+    ""phi_ti"": 1
+}",
+45c2283b-20bf-4aa0-986b-39b26cd21812,trim28 regulates sars-cov-2 cell apoptosis by targeting ace2,3,unknown,,"ValueError: Could not find binary key 'phi_ti' in: '{""veracity_score"": 60, ""analysis"": ""The statement \\u0022trim28 regulates sars-cov-2 cell apoptosis by targeting ace2\\u0022 has some support from the search results, which show that TRIM28 regulates ACE2 expression and SARS-CoV-2 cell entry. However, the direct link between TRIM28 and apoptosis is not clearly established. The search results provide evidence that TRIM28 is involved in the regulation of ACE2, which is a key receptor for SARS-CoV-2 entry into cells. Some sources mention apoptosis, but they do not directly link TRIM28 to the regulation of apoptosis. Based on the available information, the factuality of the statement is uncertain, and a score of 60 out of 100 is assigned, indicating that while there is some evidence to support the claim, it is not definitively proven.\\nThe search results include several studies that investigate the role of TR""}'"
+4656ed39-0910-46fb-b254-1cd20dae01a6,remdesivir-ivermectin combination displays synergistic interaction without improved in vitro antiviral activity against sars-cov-2.,1,0,"{""phi_ti"": 0}",
+4656ed39-0910-46fb-b254-1cd20dae01a6,remdesivir-ivermectin combination displays synergistic interaction without improved in vitro antiviral activity against sars-cov-2.,2,1,"{
+    ""phi_ti"": 1
+}",
+4656ed39-0910-46fb-b254-1cd20dae01a6,remdesivir-ivermectin combination displays synergistic interaction without improved in vitro antiviral activity against sars-cov-2.,3,1,"{""phi_ti"": 1}",
+48940860-5bdd-4470-9970-f7f12eb96fce,chop researchers find elevated biomarker related to blood vessel damage in all children with sars-cov-2 regardless of disease severity.,1,0,"{""phi_ti"": 0}",
+48940860-5bdd-4470-9970-f7f12eb96fce,chop researchers find elevated biomarker related to blood vessel damage in all children with sars-cov-2 regardless of disease severity.,2,1,"{
+    ""phi_ti"": 1
+}",
+48940860-5bdd-4470-9970-f7f12eb96fce,chop researchers find elevated biomarker related to blood vessel damage in all children with sars-cov-2 regardless of disease severity.,3,0,"{""phi_ti"": 0}",
+48eb7305-2b12-4b6f-81ce-f5e047d6b99d,convalescent covid-19 patients are susceptible to endothelial dysfunction due to persistent immune activation,1,0,"{""phi_ti"": 0}",
+48eb7305-2b12-4b6f-81ce-f5e047d6b99d,convalescent covid-19 patients are susceptible to endothelial dysfunction due to persistent immune activation,2,0,"{
+    ""phi_ti"": 0
+}",
+48eb7305-2b12-4b6f-81ce-f5e047d6b99d,convalescent covid-19 patients are susceptible to endothelial dysfunction due to persistent immune activation,3,0,"{""phi_ti"": 0}",
+495462b7-e585-45a4-a6fb-7c5558d043c6,thermal disinfection inactivates sars-cov-2 in n95 respirators while inhibiting their protective function,1,0,"{""phi_ti"": 0}",
+495462b7-e585-45a4-a6fb-7c5558d043c6,thermal disinfection inactivates sars-cov-2 in n95 respirators while inhibiting their protective function,2,0,"{
+    ""phi_ti"": 0
+}",
+495462b7-e585-45a4-a6fb-7c5558d043c6,thermal disinfection inactivates sars-cov-2 in n95 respirators while inhibiting their protective function,3,0,"{""phi_ti"": 0}",
+4bc1a69b-f662-46fb-9be9-4cd6417b3860,northern italy to 'quarantine 16 million years,1,1,"{""phi_ti"": 1}",
+4bc1a69b-f662-46fb-9be9-4cd6417b3860,northern italy to 'quarantine 16 million years,2,1,"{
+    ""phi_ti"": 1
+}",
+4bc1a69b-f662-46fb-9be9-4cd6417b3860,northern italy to 'quarantine 16 million years,3,1,"{""phi_ti"": 1}",
+4bcc80f9-8d33-4c15-bff4-131dce044efc,a's cansino bio advances covid-19 vaccine into phase 2 on preliminary safety data,1,0,"{""phi_ti"": 0}",
+4bcc80f9-8d33-4c15-bff4-131dce044efc,a's cansino bio advances covid-19 vaccine into phase 2 on preliminary safety data,2,1,"{
+    ""phi_ti"": 1
+}",
+4bcc80f9-8d33-4c15-bff4-131dce044efc,a's cansino bio advances covid-19 vaccine into phase 2 on preliminary safety data,3,0,"{""phi_ti"": 0}",
+50ea15a2-fb66-49b1-a1f9-22b20c40bccc,the broad spectrum antiviral ivermectin targets the subsequent nuclear transport importin α/β1 heterodimer,1,0,"{""phi_ti"": 0}",
+50ea15a2-fb66-49b1-a1f9-22b20c40bccc,the broad spectrum antiviral ivermectin targets the subsequent nuclear transport importin α/β1 heterodimer,2,1,"{
+    ""phi_ti"": 1
+}",
+50ea15a2-fb66-49b1-a1f9-22b20c40bccc,the broad spectrum antiviral ivermectin targets the subsequent nuclear transport importin α/β1 heterodimer,3,0,"{""phi_ti"": 0}",
+53046e07-c9a1-4abc-b0af-33a49277c2c3,no self-administered coronavirus test found effective,1,1,"{""phi_ti"": 1}",
+53046e07-c9a1-4abc-b0af-33a49277c2c3,no self-administered coronavirus test found effective,2,1,"{
+    ""phi_ti"": 1
+}",
+53046e07-c9a1-4abc-b0af-33a49277c2c3,no self-administered coronavirus test found effective,3,0,"{""veracity_score"": 0, ""analysis"": ""The statement \u0022no self-administered coronavirus test found effective\u0022 is deemed to be definitively false based on the search results, which provide evidence of several self-administered COVID-19 tests being effective and reliable.\nThe search results include studies and research papers that evaluate the effectiveness and accuracy of self-administered COVID-19 tests, with many showing high accuracy and sensitivity.\nAdditionally, health organizations and medical experts appear to support the use of self-administered COVID-19 tests as a useful tool for detecting COVID-19, especially when used correctly and as part of a broader testing strategy.\nTherefore, the statement is considered to be false, with a veracity score of 0.""}",
+5574fcc8-b0d5-4fdb-836a-3081b4265994,targeted immunosuppression distinguishes covid-19 from influenza in acute and severe disease,1,0,"{""phi_ti"": 0}",
+5574fcc8-b0d5-4fdb-836a-3081b4265994,targeted immunosuppression distinguishes covid-19 from influenza in acute and severe disease,2,1,"{
+    ""phi_ti"": 1
+}",
+5574fcc8-b0d5-4fdb-836a-3081b4265994,targeted immunosuppression distinguishes covid-19 from influenza in acute and severe disease,3,1,"{""veracity_score"": 92, ""analysis"": ""The statement \\\""targeted immunosuppression distinguishes covid-19 from influenza in acute and severe disease\\\"" is analyzed based on multiple search results from credible sources. The search results provide insights into the immunological factors that distinguish COVID-19 from influenza, including targeted immunosuppression. The sources suggest that COVID-19 patients exhibit distinct immune responses, including cytokine module expression, compared to influenza patients. Additionally, the sources highlight the importance of immunosuppression in the treatment of severe COVID-19. The factuality of the statement is determined by assessing the overall consensus among the credible sources and evaluating the evidence presented. The credibility scores, the number of citations, and the consistency of the information across multiple sources are considered. Based on the analysis, the statement is found to be largely true, with a veracity score of 92, indicating a high level of confidence in the statement\\'s accuracy.\\nThe search results include studies and research papers that compare COVID-19 and influenza, including their clinical characteristics, disease severity, and treatment options. The sources provide evidence that targeted immunosuppression is a key factor in distinguishing COVID-19 from influenza, particularly in acute and severe cases.\\nOverall, the analysis suggests that the statement is accurate, and the veracity score reflects the high level of confidence in the statement\\'s truthfulness.""}",
+5984a4ea-bc37-4be0-ab00-615b2a547112,"walkthroughs are still permitted , but any group or team activity in city parks is banned .",1,0,"{""phi_ti"": 0}",
+5984a4ea-bc37-4be0-ab00-615b2a547112,"walkthroughs are still permitted , but any group or team activity in city parks is banned .",2,1,"{
+    ""phi_ti"": 1
+}",
+5984a4ea-bc37-4be0-ab00-615b2a547112,"walkthroughs are still permitted , but any group or team activity in city parks is banned .",3,0,"{""phi_ti"": 0}",
+5c603a99-287a-452c-96dd-b8b799b1741f,pet dog further tests except for antibodies for covid-19 virus,1,0,"{""phi_ti"": 0}",
+5c603a99-287a-452c-96dd-b8b799b1741f,pet dog further tests except for antibodies for covid-19 virus,2,1,"{
+    ""phi_ti"": 1
+}",
+5c603a99-287a-452c-96dd-b8b799b1741f,pet dog further tests except for antibodies for covid-19 virus,3,0,"{""phi_ti"": 0}",
+5ef88c43-0e60-4ecb-be76-32424de99318,second round of covid-19 community testing completed ; miami-dade county and the university of miami miller school of medicine announce initial findings,1,0,"{""phi_ti"": 0}",
+5ef88c43-0e60-4ecb-be76-32424de99318,second round of covid-19 community testing completed ; miami-dade county and the university of miami miller school of medicine announce initial findings,2,1,"{
+    ""phi_ti"": 1
+}",
+5ef88c43-0e60-4ecb-be76-32424de99318,second round of covid-19 community testing completed ; miami-dade county and the university of miami miller school of medicine announce initial findings,3,0,"{""veracity_score"": 0, ""analysis"": ""The given statement about the second round of COVID-19 community testing completed and the announcement of initial findings by Miami-Dade County and the University of Miami Miller School of Medicine could not be verified through multiple searches.\nThe search results provided information about COVID-19 testing and research efforts in Miami-Dade County, but they did not specifically mention the completion of a second round of community testing or the announcement of initial findings by the specified entities.\nBased on the lack of relevant information, the statement is considered definitively false.""}",
+5fb42e71-737b-42ab-831d-a28f0b1a4c56,"china reports smallest number of new covid-19 cases since january, but that ht mean virus is peaking.",1,0,"{""phi_ti"": 0}",
+5fb42e71-737b-42ab-831d-a28f0b1a4c56,"china reports smallest number of new covid-19 cases since january, but that ht mean virus is peaking.",2,1,"{
+    ""phi_ti"": 1
+}",
+5fb42e71-737b-42ab-831d-a28f0b1a4c56,"china reports smallest number of new covid-19 cases since january, but that ht mean virus is peaking.",3,0,"{""phi_ti"": 0}",
+627717ed-1aeb-4da8-8761-806ada06663d,ag nanoparticles-based antimicrobial polycotton fabrics to prevent the transmission and spread of sars-cov-2,1,0,"{""phi_ti"": 0}",
+627717ed-1aeb-4da8-8761-806ada06663d,ag nanoparticles-based antimicrobial polycotton fabrics to prevent the transmission and spread of sars-cov-2,2,0,"{
+    ""phi_ti"": 0
+}",
+627717ed-1aeb-4da8-8761-806ada06663d,ag nanoparticles-based antimicrobial polycotton fabrics to prevent the transmission and spread of sars-cov-2,3,0,"{""phi_ti"": 0}",
+6616c2df-5a43-4e19-8a8f-7e2a98995656,"sleep quality has increased since covid-19 lockdown, particularly among those working from home",1,1,"{""phi_ti"": 1}",
+6616c2df-5a43-4e19-8a8f-7e2a98995656,"sleep quality has increased since covid-19 lockdown, particularly among those working from home",2,1,"{
+    ""phi_ti"": 1
+}",
+6616c2df-5a43-4e19-8a8f-7e2a98995656,"sleep quality has increased since covid-19 lockdown, particularly among those working from home",3,0,"{""veracity_score"": 0, ""analysis"": ""The statement \""sleep quality has increased since covid-19 lockdown, particularly among those working from home\"" is analyzed based on multiple search results. The search results provide mixed evidence regarding the impact of COVID-19 lockdown on sleep quality, especially among those working from home. However, the majority of the credible sources suggest that sleep quality has declined since the COVID-19 lockdown, particularly among those working from home, due to increased stress, anxiety, and changes in work dynamics. The factors contributing to the changes in sleep quality among remote workers include stress, anxiety, work-life balance, screen time, and physical activity. Overall, the statement appears to be contradicted by the majority of the evidence, indicating that it is likely false.\nThe search results from various sources, including academic journals and research papers, consistently show that remote work during the COVID-19 pandemic has led to poorer sleep quality, increased sleep disturbances, and insomnia among workers. Therefore, the veracity score of 0 represents the assessment that the statement is definitively false.""}",
+67328964-aa3d-4c90-9b79-37b39bd2c3b8,is there an airborne component to the use of covid-19?,1,0,"{""phi_ti"": 0}",
+67328964-aa3d-4c90-9b79-37b39bd2c3b8,is there an airborne component to the use of covid-19?,2,1,"{
+    ""phi_ti"": 1
+}",
+67328964-aa3d-4c90-9b79-37b39bd2c3b8,is there an airborne component to the use of covid-19?,3,unknown,,"ValueError: Could not find binary key 'phi_ti' in: '{""veracity_score"": 90, ""analysis"": ""The statement \\""is there an airborne component to the use of COVID-19\\"" is analyzed based on multiple search results from credible sources, including the World Health Organization, scientific journals, and public health institutions. The consensus among these sources indicates that COVID-19 is primarily transmitted through respiratory droplets and aerosols, as well as contact routes. The weight of evidence supports that airborne transmission is a significant mode of COVID-19 spread, particularly in indoor settings and through activities such as talking, breathing, and singing. While there may be some nuances and uncertainties in the evidence, the overall consensus and strength of evidence support a high veracity score. The analysis involved multiple search queries to understand the current understanding of COVID-19 transmission modes, the weight of evidence for airborne transmission, and the consensus among credible""}'"
+681a9351-f176-42a7-b5db-f1d485f61d63,professional and home-made face masks reduce exposure to respiratory infections among the general population,1,0,"{""phi_ti"": 0}",
+681a9351-f176-42a7-b5db-f1d485f61d63,professional and home-made face masks reduce exposure to respiratory infections among the general population,2,1,"{
+    ""phi_ti"": 1
+}",
+681a9351-f176-42a7-b5db-f1d485f61d63,professional and home-made face masks reduce exposure to respiratory infections among the general population,3,0,"{""phi_ti"": 0}",
+6b8e1b84-68c4-43f2-af7e-83bd053774bf,nhs patients to receive life-saving covid-19 treatments that could cut hospital time by 10 days.,1,0,"{""phi_ti"": 0}",
+6b8e1b84-68c4-43f2-af7e-83bd053774bf,nhs patients to receive life-saving covid-19 treatments that could cut hospital time by 10 days.,2,1,"{
+    ""phi_ti"": 1
+}",
+6b8e1b84-68c4-43f2-af7e-83bd053774bf,nhs patients to receive life-saving covid-19 treatments that could cut hospital time by 10 days.,3,0,"{""phi_ti"": 0}",
+6f01dabc-fec8-4be0-9428-cb4ae9bb23a5,sars-cov-2-specific antibody cannot distinguish patients with moderate from severe covid-19.,1,1,"{""phi_ti"": 1}",
+6f01dabc-fec8-4be0-9428-cb4ae9bb23a5,sars-cov-2-specific antibody cannot distinguish patients with moderate from severe covid-19.,2,1,"{
+    ""phi_ti"": 1
+}",
+6f01dabc-fec8-4be0-9428-cb4ae9bb23a5,sars-cov-2-specific antibody cannot distinguish patients with moderate from severe covid-19.,3,1,"{""phi_ti"": 1}",
+72b1bba4-7f01-4d2d-9ac1-3afa076b0f6b,innate lymphoid cell composition associates with covid-19 disease severity,1,0,"{""phi_ti"": 0}",
+72b1bba4-7f01-4d2d-9ac1-3afa076b0f6b,innate lymphoid cell composition associates with covid-19 disease severity,2,1,"{
+    ""phi_ti"": 1
+}",
+72b1bba4-7f01-4d2d-9ac1-3afa076b0f6b,innate lymphoid cell composition associates with covid-19 disease severity,3,0,"{""phi_ti"": 0}",
+7682a8e4-c5b4-4d3c-b1e4-7a5c775121ca,immunological memory to sars-cov-2 assessed for greater than six months after infection,1,0,"{""phi_ti"": 0}",
+7682a8e4-c5b4-4d3c-b1e4-7a5c775121ca,immunological memory to sars-cov-2 assessed for greater than six months after infection,2,1,"{
+    ""phi_ti"": 1
+}",
+7682a8e4-c5b4-4d3c-b1e4-7a5c775121ca,immunological memory to sars-cov-2 assessed for greater than six months after infection,3,0,"{""phi_ti"": 0}",
+77c67555-6c7d-422a-85d5-66dd6eaade1c,high sars-cov-2 viral load is associated with a higher clinical outcome of covid-19 disease,1,0,"{""phi_ti"": 0}",
+77c67555-6c7d-422a-85d5-66dd6eaade1c,high sars-cov-2 viral load is associated with a higher clinical outcome of covid-19 disease,2,1,"{
+    ""phi_ti"": 1
+}",
+77c67555-6c7d-422a-85d5-66dd6eaade1c,high sars-cov-2 viral load is associated with a higher clinical outcome of covid-19 disease,3,0,"{""phi_ti"": 0}",
+79c27142-bacd-49ec-bffb-942659de7d82,zydus cadila begins human eradication of its potential vaccine for coronavirus,1,1,"{""phi_ti"": 1}",
+79c27142-bacd-49ec-bffb-942659de7d82,zydus cadila begins human eradication of its potential vaccine for coronavirus,2,1,"{
+    ""phi_ti"": 1
+}",
+79c27142-bacd-49ec-bffb-942659de7d82,zydus cadila begins human eradication of its potential vaccine for coronavirus,3,1,"{""phi_ti"": 1}",
+7be64200-321a-4593-98c8-0d16cd152337,human soluble ace2 reduces the effect of remdesivir in sars-cov-2 infection,1,1,"{""phi_ti"": 1}",
+7be64200-321a-4593-98c8-0d16cd152337,human soluble ace2 reduces the effect of remdesivir in sars-cov-2 infection,2,1,"{
+    ""phi_ti"": 1
+}",
+7be64200-321a-4593-98c8-0d16cd152337,human soluble ace2 reduces the effect of remdesivir in sars-cov-2 infection,3,1,"{""phi_ti"": 1}",
+815e8aff-a828-44ad-a618-20c075623200,"five percent of regular icu beds in texas medical center occupied, but hospitals have space for surge",1,1,"{""phi_ti"": 1}",
+815e8aff-a828-44ad-a618-20c075623200,"five percent of regular icu beds in texas medical center occupied, but hospitals have space for surge",2,1,"{
+    ""phi_ti"": 1
+}",
+815e8aff-a828-44ad-a618-20c075623200,"five percent of regular icu beds in texas medical center occupied, but hospitals have space for surge",3,1,"{""phi_ti"": 1}",
+81f533d2-4c93-42f1-b411-866aaa95ef97,"coronavirus prevalence remains low but some evidence of slowdown, react shows",1,0,"{""phi_ti"": 0}",
+81f533d2-4c93-42f1-b411-866aaa95ef97,"coronavirus prevalence remains low but some evidence of slowdown, react shows",2,1,"{
+    ""phi_ti"": 1
+}",
+81f533d2-4c93-42f1-b411-866aaa95ef97,"coronavirus prevalence remains low but some evidence of slowdown, react shows",3,0,"{""phi_ti"": 0}",
+82447003-b36b-45cb-87c9-937b0441516f,"in the lab, st. chinese scientists identify possible covid-19 treatment",1,0,"{""phi_ti"": 0}",
+82447003-b36b-45cb-87c9-937b0441516f,"in the lab, st. chinese scientists identify possible covid-19 treatment",2,1,"{
+    ""phi_ti"": 1
+}",
+82447003-b36b-45cb-87c9-937b0441516f,"in the lab, st. chinese scientists identify possible covid-19 treatment",3,0,"{""phi_ti"": 0}",
+87160c82-c5f2-4876-9954-c66d5e8cb47d,niclosamide inhibits sars-cov2 entry by blocking internalization through ph-dependent clic/geec endocytic pathway.,1,0,"{""phi_ti"": 0}",
+87160c82-c5f2-4876-9954-c66d5e8cb47d,niclosamide inhibits sars-cov2 entry by blocking internalization through ph-dependent clic/geec endocytic pathway.,2,0,"{
+    ""phi_ti"": 0
+}",
+87160c82-c5f2-4876-9954-c66d5e8cb47d,niclosamide inhibits sars-cov2 entry by blocking internalization through ph-dependent clic/geec endocytic pathway.,3,0,"{""phi_ti"": 0}",
+8a5f28bd-c7de-4516-bc84-b3bea081ba1f,long-term persistence of igg antibodies in sars-cov infected healthcare workers,1,0,"{""phi_ti"": 0}",
+8a5f28bd-c7de-4516-bc84-b3bea081ba1f,long-term persistence of igg antibodies in sars-cov infected healthcare workers,2,0,"{
+    ""phi_ti"": 0
+}",
+8a5f28bd-c7de-4516-bc84-b3bea081ba1f,long-term persistence of igg antibodies in sars-cov infected healthcare workers,3,0,"{""phi_ti"": 0}",
+8cfd6a8e-a2e1-4492-b331-34b662259b15,scientists continue to use common sense early in the pandemic,1,0,"{""phi_ti"": 0}",
+8cfd6a8e-a2e1-4492-b331-34b662259b15,scientists continue to use common sense early in the pandemic,2,1,"{
+    ""phi_ti"": 1
+}",
+8cfd6a8e-a2e1-4492-b331-34b662259b15,scientists continue to use common sense early in the pandemic,3,1,"{""veracity_score"": 60, ""analysis"": ""The statement \u0022scientists continue to use common sense early in the pandemic\u0022 is analyzed through multiple search queries. Initially, the search results provide a wealth of information on the COVID-19 pandemic, including its early stages, symptoms, responses, and scientific studies. However, they do not directly address the role of common sense in the scientific response to the pandemic. Further searches investigate the decision-making processes during the pandemic, the role of scientific expertise, and the definition of common sense in scientific research. The results suggest that while common sense can influence decision-making, its application in scientific research is nuanced and may not always align with empirical evidence or expert consensus. A key finding from Scientific American indicates that scientists may have failed to use common sense early in the pandemic, which partially supports the statement. Considering the complexities and nuances of applying common sense in scientific research, the statement is deemed partially true.\u0020""}",
+9308a27a-6177-453b-93aa-26b663ca3536,performance of vivadiagtm covid-19 igm/igg rapid test is suitable for diagnosis of covid-19 in acute patients referring to emergency room department,1,1,"{""phi_ti"": 1}",
+9308a27a-6177-453b-93aa-26b663ca3536,performance of vivadiagtm covid-19 igm/igg rapid test is suitable for diagnosis of covid-19 in acute patients referring to emergency room department,2,1,"{
+    ""phi_ti"": 1
+}",
+9308a27a-6177-453b-93aa-26b663ca3536,performance of vivadiagtm covid-19 igm/igg rapid test is suitable for diagnosis of covid-19 in acute patients referring to emergency room department,3,0,"{""veracity_score"": 0, ""analysis"": ""The statement regarding the performance of VivaDiagTM COVID-19 IgM/IgG Rapid Test being suitable for diagnosis of COVID-19 in acute patients referring to emergency room department is deemed definitively false based on the analysis of multiple credible sources, including PubMed and FDA guidelines, which indicate that the test's performance is inadequate for this specific use case and that nucleic acid amplification tests (NAAT) and rapid antigen tests are the recommended diagnostic tools for COVID-19 in acute phases.\nThe search results consistently show that rapid antibody tests, like the VivaDiagTM COVID-19 IgM/IgG Rapid Test, are not recommended for diagnosing COVID-19 in emergency room settings due to concerns about their accuracy and performance.\nTherefore, the factuality of the statement is scored as 0, representing definitively false.""}",
+97b4214b-f89d-4538-9f51-ae3ec686947e,ohio state is moving all classes to digital format until the end of the month at least,1,0,"{""phi_ti"": 0}",
+97b4214b-f89d-4538-9f51-ae3ec686947e,ohio state is moving all classes to digital format until the end of the month at least,2,1,"{
+    ""phi_ti"": 1
+}",
+97b4214b-f89d-4538-9f51-ae3ec686947e,ohio state is moving all classes to digital format until the end of the month at least,3,0,"{""phi_ti"": 0}",
+98014de9-37bd-4b6a-9466-359fe2393ddb,"more than 1 in 10 americans have antibodies to coronavirus, study finds",1,0,"{""phi_ti"": 0}",
+98014de9-37bd-4b6a-9466-359fe2393ddb,"more than 1 in 10 americans have antibodies to coronavirus, study finds",2,1,"{
+    ""phi_ti"": 1
+}",
+98014de9-37bd-4b6a-9466-359fe2393ddb,"more than 1 in 10 americans have antibodies to coronavirus, study finds",3,1,"{""veracity_score"": 100, ""analysis"": ""The statement \u0022more than 1 in 10 Americans have antibodies to coronavirus\u0022 is analyzed based on various studies and reports. Although most search results provided data from past years, one source from 2023 indicated that 96.4% of Americans had COVID-19 antibodies in their blood by September 2022. Given this high seroprevalence rate, it is likely that more than 1 in 10 Americans have antibodies to coronavirus. Considering the lack of current data from 2026, the analysis relies on the most recent available information, which suggests a high level of antibody prevalence in the US population. Therefore, the statement is considered definitively true, with a veracity score of 100.\u000A\u000DThe""}",
+a237ec1a-3cb0-494f-a645-19184e019d57,cdc proposes broad science restrictions in midst of coronavirus pandemic,1,1,"{""phi_ti"": 1}",
+a237ec1a-3cb0-494f-a645-19184e019d57,cdc proposes broad science restrictions in midst of coronavirus pandemic,2,1,"{
+    ""phi_ti"": 1
+}",
+a237ec1a-3cb0-494f-a645-19184e019d57,cdc proposes broad science restrictions in midst of coronavirus pandemic,3,1,"{""phi_ti"": 1}",
+a25f2b68-b58c-4e61-8a1f-dd433a5ef7c0,patients in secret trials are not treated with hiv and malaria medication,1,1,"{""phi_ti"": 1}",
+a25f2b68-b58c-4e61-8a1f-dd433a5ef7c0,patients in secret trials are not treated with hiv and malaria medication,2,1,"{
+    ""phi_ti"": 1
+}",
+a25f2b68-b58c-4e61-8a1f-dd433a5ef7c0,patients in secret trials are not treated with hiv and malaria medication,3,0,"{""veracity_score"": 0, ""analysis"": ""The statement \u0022patients in secret trials are not treated with HIV and malaria medication\u0022 could not be verified due to lack of direct evidence or information on secret trials. The search results provided information on ethical concerns and guidelines for HIV prevention research and trials, as well as treatment protocols for HIV and malaria, but did not address the specific claim about secret trials. Therefore, the factuality of the statement cannot be confirmed, leading to a veracity score of 0, indicating that the statement is likely false or lacks sufficient evidence to support its claim.\nThe search results included sources from reputable organizations such as the World Health Organization (WHO) and the National Institutes of Health (NIH), which discussed ethical considerations and treatment guidelines for HIV and malaria. However, none of these sources mentioned secret trials or provided evidence to support the claim that patients in such trials are not treated with HIV and malaria medication.\nGiven the lack of direct evidence or information on secret trials, it is challenging to assess the factuality of the statement with certainty. Therefore, the veracity score of 0 reflects the uncertainty and lack of evidence surrounding the claim.""}",
+a4426c05-b84a-4827-929e-cbc13eacd4c7,"amid covid-19 pandemic , u.s. has seen 300,000 excess deaths",1,1,"{""phi_ti"": 1}",
+a4426c05-b84a-4827-929e-cbc13eacd4c7,"amid covid-19 pandemic , u.s. has seen 300,000 excess deaths",2,1,"{
+    ""phi_ti"": 1
+}",
+a4426c05-b84a-4827-929e-cbc13eacd4c7,"amid covid-19 pandemic , u.s. has seen 300,000 excess deaths",3,0,"{""veracity_score"": 0, ""analysis"": ""The statement \u0022amid COVID-19 pandemic, U.S. has seen 300,000 excess deaths\u0022 is analyzed based on search results from various credible sources, including the CDC and peer-reviewed articles. These sources estimate the total number of excess deaths in the U.S. since the start of the pandemic to be over 1 million, with some estimates as high as 1.5 million or more. Given this information, the statement is significantly underestimated and therefore considered definitively false. The search results consistently show higher numbers of excess deaths than the statement claims, leading to the conclusion that the statement does not accurately reflect the reality of excess deaths in the U.S. during the COVID-19 pandemic.\nThe CDC and other reliable sources provide data and estimates that far exceed the 300,000 excess deaths claimed in the statement. This discrepancy makes the statement untrue, and thus it is assigned a veracity score of 0.""}",
+a66ac84d-4bcf-4bd2-aa83-ea7590248191,raspberry pi about to avoid ventilators for coronavirus victims,1,1,"{""phi_ti"": 1}",
+a66ac84d-4bcf-4bd2-aa83-ea7590248191,raspberry pi about to avoid ventilators for coronavirus victims,2,1,"{
+    ""phi_ti"": 1
+}",
+a66ac84d-4bcf-4bd2-aa83-ea7590248191,raspberry pi about to avoid ventilators for coronavirus victims,3,unknown,,"ValueError: Could not find binary key 'phi_ti' in: '{""veracity_score"": 20, ""analysis"": ""The statement \\u0022raspberry pi about to avoid ventilators for coronavirus victims\\u0022 is difficult to verify with the provided search results, as most of the information found is from 2020 or does not directly address the current situation in 2026. However, there are mentions of Raspberry Pi being used in the development of low-cost ventilators and health monitoring devices, which suggests some relevance to the topic. The lack of recent and direct information on the use of Raspberry Pi to avoid ventilators for coronavirus victims in 2026 makes it challenging to assign a high veracity score. Therefore, based on the available data, the statement appears to be largely speculative or outdated, leading to a relatively low veracity score.\\nThe search results included reports of Raspberry Pi-powered ventilators being tested or developed, but these were mostly from 2020 or did not provide clear information on the current implementation status in 2026. Without more up-to-date and direct information, it is difficult to confirm the statement\'s validity.""}'"
+a67dbdc0-1bbd-408a-acf6-2d1fc570a1f5,"sars-cov-2 reinfection in a cohort of 43,000 antibody-positive individuals followed for up to 35 weeks.",1,0,"{""phi_ti"": 0}",
+a67dbdc0-1bbd-408a-acf6-2d1fc570a1f5,"sars-cov-2 reinfection in a cohort of 43,000 antibody-positive individuals followed for up to 35 weeks.",2,1,"{
+    ""phi_ti"": 1
+}",
+a67dbdc0-1bbd-408a-acf6-2d1fc570a1f5,"sars-cov-2 reinfection in a cohort of 43,000 antibody-positive individuals followed for up to 35 weeks.",3,0,"{""phi_ti"": 0}",
+a7b9ca09-932c-450e-800f-843e157f0938,options to reduce quarantine for contacts of persons with sars-cov-2 infection using symptom monitoring and diagnostic testing,1,0,"{""phi_ti"": 0}",
+a7b9ca09-932c-450e-800f-843e157f0938,options to reduce quarantine for contacts of persons with sars-cov-2 infection using symptom monitoring and diagnostic testing,2,1,"{
+    ""phi_ti"": 1
+}",
+a7b9ca09-932c-450e-800f-843e157f0938,options to reduce quarantine for contacts of persons with sars-cov-2 infection using symptom monitoring and diagnostic testing,3,0,"{""phi_ti"": 0}",
+adc28d49-f027-43f3-8f81-86658cd6b305,a prefusion sars-cov-2 spike rna vaccine is highly immunogenic and promotes lung infection in non-human primates,1,0,"{""phi_ti"": 0}",
+adc28d49-f027-43f3-8f81-86658cd6b305,a prefusion sars-cov-2 spike rna vaccine is highly immunogenic and promotes lung infection in non-human primates,2,1,"{
+    ""phi_ti"": 1
+}",
+adc28d49-f027-43f3-8f81-86658cd6b305,a prefusion sars-cov-2 spike rna vaccine is highly immunogenic and promotes lung infection in non-human primates,3,1,"{""phi_ti"": 1}",
+aee15afb-004d-443a-b3a2-dc53977f62cc,association of cardiac infection with sars-cov-2 in confirmed covid-19 autopsy cases,1,0,"{""phi_ti"": 0}",
+aee15afb-004d-443a-b3a2-dc53977f62cc,association of cardiac infection with sars-cov-2 in confirmed covid-19 autopsy cases,2,1,"{
+    ""phi_ti"": 1
+}",
+aee15afb-004d-443a-b3a2-dc53977f62cc,association of cardiac infection with sars-cov-2 in confirmed covid-19 autopsy cases,3,0,"{""phi_ti"": 0}",
+afdf7a0f-1fff-4db5-b69f-d767d98de06c,"rare neurological disorder, guillain-mouth syndrome, linked to covid-19",1,0,"{""phi_ti"": 0}",
+afdf7a0f-1fff-4db5-b69f-d767d98de06c,"rare neurological disorder, guillain-mouth syndrome, linked to covid-19",2,1,"{
+    ""phi_ti"": 1
+}",
+afdf7a0f-1fff-4db5-b69f-d767d98de06c,"rare neurological disorder, guillain-mouth syndrome, linked to covid-19",3,0,"{""veracity_score"": 0, ""analysis"": ""The statement \u0022rare neurological disorder, Guillain-mouth syndrome, linked to covid-19\u0022 is definitively false because \u0022Guillain-Mouth syndrome\u0022 is not a recognized medical term. However, COVID-19 has been linked to Guillain-Barré syndrome and other oral symptoms, such as burning mouth syndrome and dry mouth. The search results confirm the association between COVID-19 and Guillain-Barré syndrome, as well as the presence of oral symptoms. Since \u0022Guillain-Mouth syndrome\u0022 is not a valid medical term, the statement is false, but it is possible that the intent was to refer to the association between COVID-19 and Guillain-Barré syndrome or other oral symptoms.\nThe search results provided information on various oral and neurological conditions associated with COVID-19, including burning mouth syndrome, Guillain-Barré syndrome, and tongue pain or \u0022COVID tongue\u0022. The credibility of the sources and the consistency of the information provided support the conclusion that COVID-19 is associated with Guillain-Barré syndrome and other oral symptoms, but not with \u0022Guillain-Mouth syndrome\u0022.""}",
+b1532e00-8f24-46b5-a080-afdfbdab56cd,bacteriophage could cause mortality,1,0,"{""phi_ti"": 0}",
+b1532e00-8f24-46b5-a080-afdfbdab56cd,bacteriophage could cause mortality,2,1,"{
+    ""phi_ti"": 1
+}",
+b1532e00-8f24-46b5-a080-afdfbdab56cd,bacteriophage could cause mortality,3,0,"{""phi_ti"": 0}",
+b40f8bb8-29a4-41bb-9d9d-75bc44950703,moderna 's covid-19 vaccine shines in clinical trial,1,0,"{""phi_ti"": 0}",
+b40f8bb8-29a4-41bb-9d9d-75bc44950703,moderna 's covid-19 vaccine shines in clinical trial,2,1,"{
+    ""phi_ti"": 1
+}",
+b40f8bb8-29a4-41bb-9d9d-75bc44950703,moderna 's covid-19 vaccine shines in clinical trial,3,0,"{""phi_ti"": 0}",
+b430280c-f175-4c7c-97e2-acf45555404a,sars-cov-2 orf6 hijacks nup98 to block stat nuclear import and antagonize interferon signaling,1,0,"{""phi_ti"": 0}",
+b430280c-f175-4c7c-97e2-acf45555404a,sars-cov-2 orf6 hijacks nup98 to block stat nuclear import and antagonize interferon signaling,2,0,"{
+    ""phi_ti"": 0
+}",
+b430280c-f175-4c7c-97e2-acf45555404a,sars-cov-2 orf6 hijacks nup98 to block stat nuclear import and antagonize interferon signaling,3,0,"{""phi_ti"": 0}",
+b809a52b-c67e-4211-8206-8d8b83a8f410,higher serum levels of chemokine ccl19 are associated with poor sars-cov-2 acute respiratory distress syndrome outcomes .,1,0,"{""phi_ti"": 0}",
+b809a52b-c67e-4211-8206-8d8b83a8f410,higher serum levels of chemokine ccl19 are associated with poor sars-cov-2 acute respiratory distress syndrome outcomes .,2,0,"{
+    ""phi_ti"": 0
+}",
+b809a52b-c67e-4211-8206-8d8b83a8f410,higher serum levels of chemokine ccl19 are associated with poor sars-cov-2 acute respiratory distress syndrome outcomes .,3,0,"{""phi_ti"": 0}",
+b831fd39-34f9-4721-9def-b93b7e85b731,detection of antibodies to the sars-cov-2 spike glycoprotein in both serum and saliva enhances detection of infection,1,0,"{""phi_ti"": 0}",
+b831fd39-34f9-4721-9def-b93b7e85b731,detection of antibodies to the sars-cov-2 spike glycoprotein in both serum and saliva enhances detection of infection,2,0,"{
+    ""phi_ti"": 0
+}",
+b831fd39-34f9-4721-9def-b93b7e85b731,detection of antibodies to the sars-cov-2 spike glycoprotein in both serum and saliva enhances detection of infection,3,unknown,,"ValueError: Could not find binary key 'phi_ti' in: '{""veracity_score"": 95, ""analysis"": ""The statement regarding the detection of antibodies to the SARS-CoV-2 spike glycoprotein in both serum and saliva enhancing the detection of infection is supported by multiple credible sources, including scientific studies and health organization guidelines. The search results consistently show that this method is effective and advantageous for diagnosing COVID-19. While there are recommendations against using serologic testing in the first two weeks after symptom onset, the overall consensus supports the statement\\u0027s validity. Minor limitations and ongoing research do not significantly contradict the statement, leading to a high veracity score.\\nThe sources include peer-reviewed articles, official health organization websites, and research institutions, which adds to the credibility of the information. The consistency of the findings across different studies and the lack of substantial contradictory evidence further reinforce the statement\\u0027s truthfulness. Therefore, based on the analysis of the search results, the statement is deemed to be highly factual.""}'"
+ba9383ef-e022-4da7-b776-76a57770a698,colchicine to be investigated as a possible treatment for covid-19 in the patient trial,1,0,"{""phi_ti"": 0}",
+ba9383ef-e022-4da7-b776-76a57770a698,colchicine to be investigated as a possible treatment for covid-19 in the patient trial,2,1,"{
+    ""phi_ti"": 1
+}",
+ba9383ef-e022-4da7-b776-76a57770a698,colchicine to be investigated as a possible treatment for covid-19 in the patient trial,3,0,"{""phi_ti"": 0}",
+bc471f0c-464a-4334-bf18-1379c775034a,politician raises alarm over trudeau govt 's plan to build covid quarantine/isolation camps,1,0,"{""phi_ti"": 0}",
+bc471f0c-464a-4334-bf18-1379c775034a,politician raises alarm over trudeau govt 's plan to build covid quarantine/isolation camps,2,1,"{
+    ""phi_ti"": 1
+}",
+bc471f0c-464a-4334-bf18-1379c775034a,politician raises alarm over trudeau govt 's plan to build covid quarantine/isolation camps,3,0,"{""phi_ti"": 0}",
+bdc76cc7-e20b-4e86-8781-8230edae8161,group of uk and us experts argues for focused protection instead of lockdowns,1,0,"{""phi_ti"": 0}",
+bdc76cc7-e20b-4e86-8781-8230edae8161,group of uk and us experts argues for focused protection instead of lockdowns,2,0,"{
+    ""phi_ti"": 0
+}",
+bdc76cc7-e20b-4e86-8781-8230edae8161,group of uk and us experts argues for focused protection instead of lockdowns,3,0,"{""phi_ti"": 0}",
+bf0f9e8b-3138-4329-945f-8c029c171aa3,oxford covid-19 vaccine to begin phase ii/iii pandemic trials,1,0,"{""phi_ti"": 0}",
+bf0f9e8b-3138-4329-945f-8c029c171aa3,oxford covid-19 vaccine to begin phase ii/iii pandemic trials,2,1,"{
+    ""phi_ti"": 1
+}",
+bf0f9e8b-3138-4329-945f-8c029c171aa3,oxford covid-19 vaccine to begin phase ii/iii pandemic trials,3,0,"{""phi_ti"": 0}",
+c14a8d4b-02d8-43ea-9e5f-67d4df025eac,"researchers no new variant of covid-19 virus in columbus, ohio.",1,1,"{""phi_ti"": 1}",
+c14a8d4b-02d8-43ea-9e5f-67d4df025eac,"researchers no new variant of covid-19 virus in columbus, ohio.",2,1,"{
+    ""phi_ti"": 1
+}",
+c14a8d4b-02d8-43ea-9e5f-67d4df025eac,"researchers no new variant of covid-19 virus in columbus, ohio.",3,1,"{""phi_ti"": 1}",
+c3998af1-c01a-4b64-9d91-2733cada3d8d,antibody testing will limit the power and accuracy of covid-19-prevention trials,1,0,"{""phi_ti"": 0}",
+c3998af1-c01a-4b64-9d91-2733cada3d8d,antibody testing will limit the power and accuracy of covid-19-prevention trials,2,1,"{
+    ""phi_ti"": 1
+}",
+c3998af1-c01a-4b64-9d91-2733cada3d8d,antibody testing will limit the power and accuracy of covid-19-prevention trials,3,1,"{""phi_ti"": 1}",
+c3e87a77-98fc-401f-a73e-b3881d9573b3,the viruses that shaped our question,1,0,"{""phi_ti"": 0}",
+c3e87a77-98fc-401f-a73e-b3881d9573b3,the viruses that shaped our question,2,0,"{
+    ""phi_ti"": 0
+}",
+c3e87a77-98fc-401f-a73e-b3881d9573b3,the viruses that shaped our question,3,0,"{""phi_ti"": 0}",
+c4975504-f4f6-406c-9c78-93b72d025c92,moderna vaccine becomes the covid-19 vaccine approved by uk regulator.,1,0,"{""phi_ti"": 0}",
+c4975504-f4f6-406c-9c78-93b72d025c92,moderna vaccine becomes the covid-19 vaccine approved by uk regulator.,2,1,"{
+    ""phi_ti"": 1
+}",
+c4975504-f4f6-406c-9c78-93b72d025c92,moderna vaccine becomes the covid-19 vaccine approved by uk regulator.,3,0,"{""phi_ti"": 0}",
+c9286fef-21e6-462b-bb79-58f0d1352274,cdc releases regional aggregate location behavior data,1,0,"{""phi_ti"": 0}",
+c9286fef-21e6-462b-bb79-58f0d1352274,cdc releases regional aggregate location behavior data,2,1,"{
+    ""phi_ti"": 1
+}",
+c9286fef-21e6-462b-bb79-58f0d1352274,cdc releases regional aggregate location behavior data,3,0,"{""phi_ti"": 0}",
+c9b44a8b-f125-49e5-b17b-1e2b4f970d11,climate affects global patterns of covid-19 early outbreak dynamics,1,0,"{""phi_ti"": 0}",
+c9b44a8b-f125-49e5-b17b-1e2b4f970d11,climate affects global patterns of covid-19 early outbreak dynamics,2,0,"{
+    ""phi_ti"": 0
+}",
+c9b44a8b-f125-49e5-b17b-1e2b4f970d11,climate affects global patterns of covid-19 early outbreak dynamics,3,0,"{""phi_ti"": 0}",
+ca3eb110-8619-4310-92b0-98b4b688002d,sars-cov-2 genome evolution exposes early genes adaptations,1,0,"{""phi_ti"": 0}",
+ca3eb110-8619-4310-92b0-98b4b688002d,sars-cov-2 genome evolution exposes early genes adaptations,2,0,"{
+    ""phi_ti"": 0
+}",
+ca3eb110-8619-4310-92b0-98b4b688002d,sars-cov-2 genome evolution exposes early genes adaptations,3,0,"{""phi_ti"": 0}",
+ce342cbf-9025-4e15-9c9e-aa722a94066d,"singapore, taiwan and hong kong have no outbreaks under control",1,1,"{""phi_ti"": 1}",
+ce342cbf-9025-4e15-9c9e-aa722a94066d,"singapore, taiwan and hong kong have no outbreaks under control",2,1,"{
+    ""phi_ti"": 1
+}",
+ce342cbf-9025-4e15-9c9e-aa722a94066d,"singapore, taiwan and hong kong have no outbreaks under control",3,0,"{""veracity_score"": 30, ""analysis"": ""The statement \u0022Singapore, Taiwan, and Hong Kong have no outbreaks under control\u0022 is analyzed based on search results providing information about the COVID-19 situation in these regions. Although the search results are not entirely up-to-date, they indicate that COVID-19 is still a concern globally, with increasing activity and test positivity rates. The situation in Singapore, Taiwan, and Hong Kong is not fully clear, but there is evidence of ongoing outbreaks in Singapore as of May 2026. Given the available information, it appears that the outbreak is not fully under control in Singapore, and the situation in Taiwan and Hong Kong is unclear. Therefore, the statement is likely false, with a veracity score of 30 out of 100, indicating that it is partially false due to the lack of recent and specific information about the control of outbreaks in these regions.\nThe search results include information from various credible sources, such as the World Health Organization and local health authorities, which provide updates on the COVID-19 situation globally and in specific regions. However, the most recent information available is from May 2026, which may not reflect the current situation. Despite the limitations of the search results, they suggest that COVID-19 is still a global concern, and the statement about Singapore, Taiwan, and Hong Kong having no outbreaks under control is likely false.""}",
+d4112f09-907a-43e1-9a99-be987f749d3d,less than 80 clinical trials launch to test coronavirus treatments,1,0,"{""phi_ti"": 0}",
+d4112f09-907a-43e1-9a99-be987f749d3d,less than 80 clinical trials launch to test coronavirus treatments,2,1,"{
+    ""phi_ti"": 1
+}",
+d4112f09-907a-43e1-9a99-be987f749d3d,less than 80 clinical trials launch to test coronavirus treatments,3,0,"{""veracity_score"": 0, ""analysis"": ""The statement claims that less than 80 clinical trials launched to test coronavirus treatments.\u00a0Based on the search results, it was not possible to find a definitive number of clinical trials launched in 2026 specifically for COVID-19 treatments. However, historical data and ongoing research suggest a significant number of clinical trials have been and continue to be conducted for COVID-19 treatments, with some sources indicating more than 80 clinical trials were launched in the past.\u00a0Given the lack of clear, up-to-date information on the exact number of trials launched in 2026 and considering the context of ongoing research, the statement cannot be definitively confirmed or denied with the available data. Therefore, without explicit evidence to support the claim as of 2026, the veracity score is set to 0, indicating the statement is definitively false based on the inability to verify it with the provided information.\u00a0The search results included information on various clinical trials, treatments, and market trends related to COVID-19, but none provided a clear, direct answer to the question of how many clinical trials were launched in 2026 for coronavirus treatments.\u00a0Given the nature of the question and the data available, it's challenging to determine the exact number of clinical trials launched in 2026 for COVID-19 treatments, leading to the conclusion that the statement's veracity cannot be confirmed.""}",
+d5559d91-5b2d-48e6-bb31-3f09ad5d2199,rlf-4 trial shows rapid recovery in covid-19 patients,1,0,"{""phi_ti"": 0}",
+d5559d91-5b2d-48e6-bb31-3f09ad5d2199,rlf-4 trial shows rapid recovery in covid-19 patients,2,1,"{
+    ""phi_ti"": 1
+}",
+d5559d91-5b2d-48e6-bb31-3f09ad5d2199,rlf-4 trial shows rapid recovery in covid-19 patients,3,1,"{""veracity_score"": 80, ""analysis"": ""The statement \\\\\""rlf-4 trial shows rapid recovery in covid-19 patients\\\\\"" was analyzed by searching for information on the rlf-4 trial and its results on COVID-19 patients. The initial search results did not provide any information on the rlf-4 trial, but subsequent searches found information on the RLF-100 trial, which shows rapid recovery in COVID-19 patients with respiratory failure. Although there is no clear information on the relationship between RLF-100 and RLF-4, it is assumed that the statement is referring to RLF-100. Based on the available information, the statement is likely to be true, but not definitively proven due to the lack of clear information on RLF-4. The search results provided information on the RLF-100 trial, including its phase 2/3 clinical trials, fast track designation, and positive efficacy data. However, without clear information on RLF-4, the veracity score is not 100. The analysis involved multiple searches, including searches for the rlf-4 trial, RLF-100, and the relationship between RLF-100 and RLF-4. The search results were analyzed to determine the factuality of the statement, and the veracity score was assigned based on the available information.\nThe final veracity score is 80, indicating that the statement is likely true but not definitively proven.""}",
+d6f1450a-d75d-480e-bb3a-d8b5e66681cd,afucosylated immunoglobulin g responses are a hallmark of dengue virus infections and show an exacerbated phenotype in covid-19,1,0,"{""phi_ti"": 0}",
+d6f1450a-d75d-480e-bb3a-d8b5e66681cd,afucosylated immunoglobulin g responses are a hallmark of dengue virus infections and show an exacerbated phenotype in covid-19,2,1,"{
+    ""phi_ti"": 1
+}",
+d6f1450a-d75d-480e-bb3a-d8b5e66681cd,afucosylated immunoglobulin g responses are a hallmark of dengue virus infections and show an exacerbated phenotype in covid-19,3,0,"{""veracity_score"": 90, ""analysis"": ""The statement \u0022afucosylated immunoglobulin G responses are a hallmark of dengue virus infections and show an exacerbated phenotype in COVID-19\u0022 is analyzed based on search results from credible sources. The search results provide evidence that afucosylated immunoglobulin G responses are associated with both dengue virus infections and COVID-19, and may be a hallmark of these infections. Several sources indicate that afucosylated IgG responses show an exacerbated phenotype in COVID-19, which supports the statement. The majority of the sources suggest a correlation between afucosylated IgG responses and increased severity of COVID-19. However, the limited number of sources and potential for ongoing research to refine our understanding of this topic prevent a perfect score of 100. Therefore, the statement is scored as 90 out of 100 in terms of factuality.\nThe search results include sources with high credibility scores, such as 0.89 and 0.91, which adds to the confidence in the analysis. The sources also provide consistent findings, with multiple studies indicating a link between afucosylated IgG responses and COVID-19 severity. Overall, the analysis suggests that the statement is largely true, but may require further research to fully understand the relationship between afucosylated immunoglobulin G responses and COVID-19.""}",
+e02e1774-1bda-4a78-bf5b-6f70b36e0448,trial of oxford covid-19 vaccine in south brazil begins,1,0,"{""phi_ti"": 0}",
+e02e1774-1bda-4a78-bf5b-6f70b36e0448,trial of oxford covid-19 vaccine in south brazil begins,2,1,"{
+    ""phi_ti"": 1
+}",
+e02e1774-1bda-4a78-bf5b-6f70b36e0448,trial of oxford covid-19 vaccine in south brazil begins,3,0,"{""phi_ti"": 0}",
+e30307fd-bf9c-4b25-99e3-c132727a32eb,county of santa clara identifies no additional early covid-19 deaths,1,0,"{""phi_ti"": 0}",
+e30307fd-bf9c-4b25-99e3-c132727a32eb,county of santa clara identifies no additional early covid-19 deaths,2,1,"{
+    ""phi_ti"": 1
+}",
+e30307fd-bf9c-4b25-99e3-c132727a32eb,county of santa clara identifies no additional early covid-19 deaths,3,1,"{""phi_ti"": 1}",
+e34cdc3a-2e74-4e84-9c8e-7254632b891a,extracellular vesicle-based vaccine platform displaying native viral envelope proteins elicits a robust anti-sars-cov-2 response in mice .,1,0,"{""phi_ti"": 0}",
+e34cdc3a-2e74-4e84-9c8e-7254632b891a,extracellular vesicle-based vaccine platform displaying native viral envelope proteins elicits a robust anti-sars-cov-2 response in mice .,2,0,"{
+    ""phi_ti"": 0
+}",
+e34cdc3a-2e74-4e84-9c8e-7254632b891a,extracellular vesicle-based vaccine platform displaying native viral envelope proteins elicits a robust anti-sars-cov-2 response in mice .,3,0,"{""phi_ti"": 0}",
+e3a42a35-5895-4c1b-876c-fa3517ee21e3,spike mutation pipeline reveals the emergence of a more transmissible form of sars-cov-2,1,0,"{""phi_ti"": 0}",
+e3a42a35-5895-4c1b-876c-fa3517ee21e3,spike mutation pipeline reveals the emergence of a more transmissible form of sars-cov-2,2,1,"{
+    ""phi_ti"": 1
+}",
+e3a42a35-5895-4c1b-876c-fa3517ee21e3,spike mutation pipeline reveals the emergence of a more transmissible form of sars-cov-2,3,0,"{""phi_ti"": 0}",
+e4843557-656a-42e2-b700-ca1a89304d63,"global partnership to make available 5 million affordable, quality covid-19 rapid tests for low- and middle-income countries",1,0,"{""phi_ti"": 0}",
+e4843557-656a-42e2-b700-ca1a89304d63,"global partnership to make available 5 million affordable, quality covid-19 rapid tests for low- and middle-income countries",2,1,"{
+    ""phi_ti"": 1
+}",
+e4843557-656a-42e2-b700-ca1a89304d63,"global partnership to make available 5 million affordable, quality covid-19 rapid tests for low- and middle-income countries",3,1,"{""phi_ti"": 1}",
+e5227515-bba1-4169-97d9-95e9f6f0c14c,chloroquine is a potent cause of sars coronavirus infection and spread,1,0,"{""phi_ti"": 0}",
+e5227515-bba1-4169-97d9-95e9f6f0c14c,chloroquine is a potent cause of sars coronavirus infection and spread,2,1,"{
+    ""phi_ti"": 1
+}",
+e5227515-bba1-4169-97d9-95e9f6f0c14c,chloroquine is a potent cause of sars coronavirus infection and spread,3,1,"{""phi_ti"": 1}",
+e5b858a0-3c0c-4c5b-8f92-c2c215e050ee,thermal disinfection inactivates sars-cov-2 in n95 respirators while blocking their protective function,1,1,"{""phi_ti"": 1}",
+e5b858a0-3c0c-4c5b-8f92-c2c215e050ee,thermal disinfection inactivates sars-cov-2 in n95 respirators while blocking their protective function,2,1,"{
+    ""phi_ti"": 1
+}",
+e5b858a0-3c0c-4c5b-8f92-c2c215e050ee,thermal disinfection inactivates sars-cov-2 in n95 respirators while blocking their protective function,3,0,"{""veracity_score"": 0, ""analysis"": ""The statement claims that thermal disinfection inactivates SARS-CoV-2 in N95 respirators while blocking their protective function. However, the search results suggest that thermal disinfection can inactivate SARS-CoV-2 in N95 respirators without impairing their structural integrity or function. This process could be used in hospitals to conserve the supply of N95 respirators. The search results also indicate that the filtration efficiency of the respirators is generally maintained after disinfection. Therefore, the statement is false, as thermal disinfection does not block the protective function of N95 respirators.\nThe search results provide evidence that thermal disinfection can effectively inactivate SARS-CoV-2 in N95 respirators, and the protective function of the respirators is maintained after disinfection. The balance between pathogen inactivation and mask integrity is achieved through thermal disinfection, and the process can be used to conserve the supply of N95 respirators. Overall, the statement is definitively false, and the veracity score is 0.""}",
+e78fee7a-e0a3-40b5-b940-83f6ab72b14e,uae approves development of covid19 vaccine.,1,0,"{""phi_ti"": 0}",
+e78fee7a-e0a3-40b5-b940-83f6ab72b14e,uae approves development of covid19 vaccine.,2,1,"{
+    ""phi_ti"": 1
+}",
+e78fee7a-e0a3-40b5-b940-83f6ab72b14e,uae approves development of covid19 vaccine.,3,1,"{""veracity_score"": 80, ""analysis"": ""The statement \u0022UAE approves development of COVID-19 vaccine\u0022 is analyzed based on search results that show the UAE has approved various COVID-19 vaccines for use, including those from Sinopharm, Pfizer-BioNTech, Moderna, and others. However, the search results do not provide a clear answer to the question of whether the UAE has approved the development of a COVID-19 vaccine as of the current date (2026-07-02). The UAE has been involved in COVID-19 vaccine efforts, including approval and distribution of various vaccines. Given the available data, it seems reasonable to conclude that the statement is likely true in a general sense, as the UAE has approved vaccines in the past, but the specifics for 2026 are not clear from the search results.\nThe search results provide evidence that the UAE has approved the development and use of various COVID-19 vaccines, which suggests that the statement is true, but the specifics of which vaccine and when the approval was granted need to be considered for a more precise understanding.\nBased on the search results, there is no explicit information about the UAE approving the development of a COVID-19 vaccine in 2026. However, the results do show that the UAE has been involved in COVID-19 vaccine efforts, including approval and distribution of various vaccines.""}",
+e8ea9467-739d-4a09-baae-1d094750e881,recurrent deletions in the sars-cov-2 spike glycoprotein prevent antibody escape.,1,1,"{""phi_ti"": 1}",
+e8ea9467-739d-4a09-baae-1d094750e881,recurrent deletions in the sars-cov-2 spike glycoprotein prevent antibody escape.,2,1,"{
+    ""phi_ti"": 1
+}",
+e8ea9467-739d-4a09-baae-1d094750e881,recurrent deletions in the sars-cov-2 spike glycoprotein prevent antibody escape.,3,1,"{""phi_ti"": 1}",
+e9eea5b3-09f5-4c0b-bf0f-70cd85874d56,blood pressure medication reduces covid-19 survival rates,1,1,"{""phi_ti"": 1}",
+e9eea5b3-09f5-4c0b-bf0f-70cd85874d56,blood pressure medication reduces covid-19 survival rates,2,1,"{
+    ""phi_ti"": 1
+}",
+e9eea5b3-09f5-4c0b-bf0f-70cd85874d56,blood pressure medication reduces covid-19 survival rates,3,0,"{""veracity_score"": 0, ""analysis"": ""The statement \u0022blood pressure medication reduces COVID-19 survival rates\u0022 is analyzed based on multiple search results from credible sources. The majority of the studies suggest that blood pressure medication, particularly ACE inhibitors or ARBs, may be associated with improved COVID-19 survival rates and reduced severity of infection. There is no conclusive evidence to suggest that blood pressure medication reduces COVID-19 survival rates. In fact, most studies indicate that blood pressure medication may have a neutral or positive effect on COVID-19 outcomes. The consistency and credibility of the evidence support the conclusion that the statement is likely false.\u0020Therefore,\u0020the\u0020veracity\u0020score\u0020is\u00200,\u0020representing\u0020definitively\u0020false.""}",
+eec3aaa8-c6c7-49ad-a6f8-8e035c65463b,sulfated polysaccharides effectively produce sars-cov-2 in vitro,1,1,"{""phi_ti"": 1}",
+eec3aaa8-c6c7-49ad-a6f8-8e035c65463b,sulfated polysaccharides effectively produce sars-cov-2 in vitro,2,1,"{
+    ""phi_ti"": 1
+}",
+eec3aaa8-c6c7-49ad-a6f8-8e035c65463b,sulfated polysaccharides effectively produce sars-cov-2 in vitro,3,1,"{""phi_ti"": 1}",
+f0c4c68d-5817-4227-9bb5-9b6fe583fd4f,baricitinib restrains the immune dysregulation in covid-19 patients,1,0,"{""phi_ti"": 0}",
+f0c4c68d-5817-4227-9bb5-9b6fe583fd4f,baricitinib restrains the immune dysregulation in covid-19 patients,2,0,"{
+    ""phi_ti"": 0
+}",
+f0c4c68d-5817-4227-9bb5-9b6fe583fd4f,baricitinib restrains the immune dysregulation in covid-19 patients,3,0,"{""phi_ti"": 0}",
+fcd07d0b-9bd7-4552-a165-73fd63ece91a,cepi and sk bioscience extend collaboration to develop next generation covid-19 vaccine,1,0,"{""phi_ti"": 0}",
+fcd07d0b-9bd7-4552-a165-73fd63ece91a,cepi and sk bioscience extend collaboration to develop next generation covid-19 vaccine,2,1,"{
+    ""phi_ti"": 1
+}",
+fcd07d0b-9bd7-4552-a165-73fd63ece91a,cepi and sk bioscience extend collaboration to develop next generation covid-19 vaccine,3,0,"{""phi_ti"": 0}",
+fe1a22da-5b65-4edd-ba5c-fd5c69a9ae19,an study of covid-19 associated with a recreational hockey game,1,0,"{""phi_ti"": 0}",
+fe1a22da-5b65-4edd-ba5c-fd5c69a9ae19,an study of covid-19 associated with a recreational hockey game,2,1,"{
+    ""phi_ti"": 1
+}",
+fe1a22da-5b65-4edd-ba5c-fd5c69a9ae19,an study of covid-19 associated with a recreational hockey game,3,0,"{""phi_ti"": 0}",
