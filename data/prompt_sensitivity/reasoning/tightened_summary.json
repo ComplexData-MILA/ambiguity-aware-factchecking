@@ -1,0 +1,16 @@
+{
+  "temporal_reasoning_failure": {
+    "metric": "temporal_reasoning_failure",
+    "n_claims_complete": 100,
+    "n_rows_with_errors": 0,
+    "pct_unanimous": 0.6,
+    "fleiss_kappa": 0.45382549724637017
+  },
+  "evidence_reasoning_failure": {
+    "metric": "evidence_reasoning_failure",
+    "n_claims_complete": 100,
+    "n_rows_with_errors": 0,
+    "pct_unanimous": 0.6,
+    "fleiss_kappa": 0.4651453021929042
+  }
+}

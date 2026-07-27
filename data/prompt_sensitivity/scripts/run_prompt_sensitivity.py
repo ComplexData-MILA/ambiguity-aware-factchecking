@@ -1,16 +1,18 @@
 """Run the prompt-sensitivity sweep for one, several, or all ambiguity judges.
 
-For each selected metric, scores every claim in ``sample_100.csv`` under 3
-prompt variants — see ``metrics/<name>.py`` for each metric's variant texts.
-(Originally 4 variants per metric; each metric's ``PROMPT_VARIANTS`` was
-pruned to its best-agreeing 3 of 4 per Fleiss' kappa/ICC(2,1) -- see
-data/prompt_sensitivity/RESULTS.md.) Model is fixed at ``llama3.1:8b`` (or
+For each selected metric, scores every claim in ``sample_100.csv`` under that
+metric's ``PROMPT_VARIANTS`` — see ``metrics/<name>.py`` for each metric's
+variant texts and count (originally 4 variants per metric, pruned per-metric
+to whichever number is best-agreeing per Fleiss' kappa/ICC(2,1) -- most
+metrics kept 3, ``instruction_ambiguity`` kept 2 -- see
+data/prompt_sensitivity/RESULTS.md). Model is fixed at ``llama3.1:8b`` (or
 ``--ollama-model``); only the judge instruction wording changes between
 variants, everything else (evidence, veracity_score, analysis_text) is reused
 as-is from the existing veracity run.
 
 Output: one CSV per metric at ``data/prompt_sensitivity/<type>/<metric>.csv``,
-with one row per (claim, variant) — i.e. 300 rows for a full 100-claim run.
+with one row per (claim, variant) — i.e. ``n_claims * len(PROMPT_VARIANTS)``
+rows per metric.
 
 Usage:
     python3 run_prompt_sensitivity.py --metric false_attribution --limit 5
@@ -69,7 +71,6 @@ METRIC_MODULES = {
 }
 
 DEFAULT_INPUT = _REPO_ROOT / "sample_100.csv"
-N_VARIANTS = 3
 
 
 def _output_path(module: Any) -> Path:
@@ -123,16 +124,17 @@ def run_metric(
     output_path = _output_path(module)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     fieldnames = _fieldnames(module)
+    n_variants = len(module.PROMPT_VARIANTS)
 
     existing_keys = _load_existing_keys(output_path) if resume else set()
     mode = "a" if (resume and output_path.exists()) else "w"
     write_header = mode == "w"
 
-    total_calls = len(rows) * N_VARIANTS
+    total_calls = len(rows) * n_variants
     done = 0
     print(
         f"=== {module.METRIC_NAME} ({module.AMBIGUITY_TYPE}) === "
-        f"{len(rows)} claims x {N_VARIANTS} variants = {total_calls} calls | "
+        f"{len(rows)} claims x {n_variants} variants = {total_calls} calls | "
         f"model={model} | output={output_path}",
         flush=True,
     )
@@ -150,7 +152,7 @@ def run_metric(
             evidence = parse_evidence_json(str(row.get("evidence_json") or ""))
             cache: dict[str, Any] = {}
 
-            for variant_idx in range(N_VARIANTS):
+            for variant_idx in range(n_variants):
                 variant = str(variant_idx + 1)
                 done += 1
                 if (claim_id, variant) in existing_keys:

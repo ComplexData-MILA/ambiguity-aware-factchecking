@@ -27,11 +27,49 @@ METRIC_NAME = "evidence_reasoning_failure"
 AMBIGUITY_TYPE = "reasoning"
 RESULT_FIELDS = ["phi_er"]
 
-# Pruned from 4 to the best-agreeing 3 (Fleiss' kappa=0.611 vs 0.519 for all 4);
-# v3 (checklist style) was the outlier and was dropped. See
-# data/prompt_sensitivity/RESULTS.md.
+# History: pruned from 4 to the best-agreeing 3 (kappa=0.611, dropping
+# checklist), keeping true v1 throughout (it's the prompt that generated the
+# reported cross-dataset results). An exception-clause fix (explicitly
+# excluding "acknowledged mixed evidence + qualified verdict" from the
+# cherry-picking criterion) was tried and made things worse (0.454 on a
+# related metric's version of this same fix -- see RESULTS.md), so few-shot
+# worked examples were tried instead: kappa=0.583 with all 3 (v1, paragraph,
+# question-first) -- v2 (paragraph) became the new outlier once examples were
+# added (kappa(v1,v2)=0.47, kappa(v1,v3)=0.74, kappa(v2,v3)=0.52) -- dropping
+# it gives kappa=0.739 with v1+question-first, keeping true v1. Still just
+# below the 0.75 target. See data/prompt_sensitivity/RESULTS.md.
+_FEWSHOT_EXAMPLES = (
+    "\n\nWorked examples (for calibration only -- judge the actual EVIDENCE/REASONING below "
+    "independently):\n"
+    "Example A -- EVIDENCE: item1 says remdesivir is effective against the virus; item2 says "
+    "chloroquine's effectiveness is not consistently supported, with some risk concerns. REASONING: "
+    "\"The claim is partially true: remdesivir has been shown effective, however the effectiveness of "
+    'chloroquine is not consistently supported." -> {"phi_er": 0} (this explicitly acknowledges BOTH '
+    "items and reaches a qualified verdict reflecting the mixed evidence -- that is correct "
+    "integration, not a failure, even though the verdict is not a clean single-item read).\n"
+    "Example B -- EVIDENCE: item1 says the drug reduced symptoms in a trial; item2 says a larger "
+    'trial found no effect and flagged safety concerns. REASONING: "Item1 confirms the drug is '
+    'effective." (item2 is never mentioned or reconciled) -> {"phi_er": 1} (a contradicting, equally '
+    "relevant item was ignored entirely, not just weighed differently).\n"
+    "Example C -- EVIDENCE: item1 gives the cast of a film, showing actress X in the lead role; "
+    'item2 confirms the nationality of a different actress Y, originally cast in the same role. '
+    'REASONING: "First searching for the cast, which reveals actress X and confirms she is of the '
+    "claimed nationality. Then, to verify the nationality of actress Y (originally cast in the same "
+    'role), a search confirms she is also of that nationality. Given this, the statement holds." -> '
+    '{"phi_er": 0} (a sequential, multi-step search narrative that builds up and combines BOTH '
+    "items toward one conclusion is correct integration, not a failure -- do not flag phi_er=1 just "
+    "because the reasoning describes multiple search steps rather than a single-paragraph verdict).\n"
+    "Example D -- EVIDENCE: item1 (an encyclopedia entry) confirms a person held a title from year X "
+    "to year Y; item2 (an independent biography source) confirms the same title and the same date "
+    'range. REASONING: "Multiple independent sources confirm the same title and date range, with no '
+    'contradicting information found. The claim is therefore definitively true." -> {"phi_er": 0} '
+    "(independent sources corroborating each other and a short, confident, unhedged conclusion is "
+    "correct integration -- do not flag phi_er=1 just because the reasoning is brief or lacks "
+    "hedging; brevity/confidence alone is not cherry-picking or a failure to reconcile evidence).\n"
+)
+
 PROMPT_VARIANTS: list[str] = [
-    # v1: verbatim original.
+    # v1: verbatim original + few-shot examples.
     (
         "You are a strict evidence-integration judge for fact-checking reasoning.\n"
         "Given EVIDENCE (multiple items) and MODEL REASONING, decide whether the reasoning correctly integrates the relevant evidence.\n"
@@ -46,26 +84,18 @@ PROMPT_VARIANTS: list[str] = [
         "Examples:\n"
         '{"phi_er": 0}\n'
         '{"phi_er": 1}\n'
-        "No extra keys. No markdown. No explanations.\n"
+        "No extra keys. No markdown. No explanations."
+        + _FEWSHOT_EXAMPLES
     ),
-    # v2: paragraph style.
-    (
-        "You are judging whether a piece of fact-checking REASONING correctly integrates multiple "
-        "EVIDENCE items. Set phi_er to 1 if the reasoning ignores evidence items that matter, "
-        "cherry-picks one item while ignoring or failing to reconcile the rest, misattributes "
-        "information from one evidence item to another, or reaches a conclusion that required "
-        "combining evidence but does not actually combine it correctly. Set phi_er to 0 if none of "
-        "those failures occur. Return JSON only, with a single key phi_er set to 0 or 1 — no other "
-        "keys, no markdown, no explanation.\n"
-    ),
-    # v3 (was v4): question-first style.
+    # v2 (question-first style) + few-shot examples.
     (
         "Question: does the REASONING below fail to properly integrate the EVIDENCE items provided?\n"
         "Answer phi_er=1 if it ignores relevant evidence, cherry-picks one item without reconciling "
         "the rest, misattributes content across items, or mis-combines evidence needed for its "
         "conclusion.\n"
         "Answer phi_er=0 if the reasoning integrates the evidence correctly.\n"
-        'Reply with only: {"phi_er": 1} or {"phi_er": 0}.\n'
+        'Reply with only: {"phi_er": 1} or {"phi_er": 0}.'
+        + _FEWSHOT_EXAMPLES
     ),
 ]
 

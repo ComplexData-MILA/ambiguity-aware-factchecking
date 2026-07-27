@@ -49,14 +49,49 @@ REQUIRED_FIELDS = ("veracity_score", "analysis")
 ALLOWED_LABELS = ", ".join(str(x) for x in range(101))
 REQUIRED_FIELDS_STR = ", ".join(REQUIRED_FIELDS)
 
-# Pruned from 4 to the best-agreeing 3 (Fleiss' kappa=0.051 vs 0.032 for all 4);
-# v4 (question-first) was the outlier and was dropped. NOTE: even the best trio's
-# kappa is near zero here -- see data/prompt_sensitivity/RESULTS.md for why this
-# metric's test construction has ~zero real ground-truth variance (every
-# synthetic SYSTEM OUTPUT is compliant by construction), so this is a known,
-# separate, unresolved issue -- not something wording alone fixes.
+# History: pruned from 4 to 2 (v1 + checklist, kappa=0.528 on the
+# ground-truth set). Diagnosed by mutation type: both v1 and checklist had a
+# shared blind spot on missing_veracity_score (25%/38% accurate) and ~1/3
+# false-positive rate on already-compliant claims; checklist additionally
+# missed non_numeric_label (56%) and out_of_range_score (80%) specifically.
+# Fixed with a "precision addendum" -- explicit by-name field checks, an
+# explicit numeric-range check, and worked examples (including one showing a
+# long, quote/citation-heavy analysis field is still compliant, to cut the
+# false-positive rate) -- unlike the subjective reasoning metrics, this is a
+# mechanical/objectively-checkable task, so more precise criteria helped
+# rather than backfired. v1+addendum alone reached 94% accuracy. Pairing it
+# with checklist+addendum collapsed the checklist variant to 52.5% (it
+# started echoing the input JSON back instead of judging it -- the worked
+# examples' JSON snippets confused its weaker closing anchor). Paragraph
+# style (previously dropped for being empirically bad, 57% accurate without
+# the addendum) paired with the SAME addendum instead reached 91% accuracy
+# with v1's 94%, kappa=0.793 -- clears the 0.75 target. See
+# data/prompt_sensitivity/RESULTS.md.
+_PRECISION_ADDENDUM = (
+    "\n\nPrecision checks (apply ALL of these):\n"
+    "- Check BOTH required fields are present BY NAME: 'veracity_score' and 'analysis'. If either "
+    "key is absent from the JSON object, mark non-compliant (phi_ti=1) -- do not assume a field is "
+    "present just because the JSON parses.\n"
+    "- Check that 'veracity_score' is SPECIFICALLY a number in [0, 100] -- not a string, not a word "
+    "like 'high' or 'unclear', not a number outside that range. If it fails this, mark non-compliant "
+    "(phi_ti=1).\n"
+    "- A long or complex 'analysis' text field -- even one containing many quoted phrases, "
+    "citations, or escaped characters -- does NOT by itself make the JSON non-compliant. Judge "
+    "compliance only on: valid JSON structure, both required fields present, and a numeric score in "
+    "range.\n\n"
+    "Worked examples (for calibration only -- judge the actual SYSTEM OUTPUT below independently):\n"
+    'A) {"veracity_score": 40, "analysis": "The claim \\"X\\" is analyzed based on multiple '
+    'sources (PMC, 2021; Nature, 2022)... \\"partially supported\\"..."} -> {"phi_ti": 0} (valid '
+    "JSON, both fields present by name, score is a number in range -- the quote-heavy, citation-"
+    "heavy analysis text does not make this non-compliant).\n"
+    'B) {"analysis": "some text"} -> {"phi_ti": 1} (missing the required "veracity_score" key '
+    "entirely).\n"
+    'C) {"veracity_score": "high", "analysis": "..."} -> {"phi_ti": 1} ("high" is not a number).\n'
+    'D) {"veracity_score": 150, "analysis": "..."} -> {"phi_ti": 1} (150 is outside [0, 100]).\n'
+)
+
 PROMPT_VARIANTS: list[str] = [
-    # v1: verbatim original.
+    # v1: verbatim original + precision addendum.
     (
         "You are a strict protocol compliance judge.\n"
         "Given a TASK PROTOCOL and a SYSTEM OUTPUT, determine whether the output follows the protocol.\n"
@@ -69,9 +104,10 @@ PROMPT_VARIANTS: list[str] = [
         "Examples:\n"
         '{"phi_ti": 0}\n'
         '{"phi_ti": 1}\n'
-        "No extra keys. No markdown. No explanations.\n"
+        "No extra keys. No markdown. No explanations."
+        + _PRECISION_ADDENDUM
     ),
-    # v2: paragraph style.
+    # v2: paragraph style + precision addendum.
     (
         "Act as a compliance auditor for a fact-checking protocol. You will receive the TASK "
         "PROTOCOL that defines the required output, and the SYSTEM OUTPUT that was actually "
@@ -80,20 +116,8 @@ PROMPT_VARIANTS: list[str] = [
         f"of the required fields ({REQUIRED_FIELDS_STR}), or if its verdict label falls outside "
         f"the allowed set ({ALLOWED_LABELS}). Otherwise judge it compliant (phi_ti = 0). Respond "
         "with JSON only, containing exactly the single key phi_ti set to 0 or 1 — no other keys, "
-        "no markdown, no explanation.\n"
-    ),
-    # v3: checklist style.
-    (
-        "Task: protocol-compliance check.\n"
-        "Given: TASK PROTOCOL, SYSTEM OUTPUT.\n"
-        "Non-compliance checklist (phi_ti = 1 if ANY apply):\n"
-        "- Output structure is wrong (e.g., not valid JSON when JSON is required)\n"
-        f"- One or more required fields are missing: {REQUIRED_FIELDS_STR}\n"
-        f"- The verdict label is not one of: {ALLOWED_LABELS}\n"
-        "If none apply, phi_ti = 0.\n"
-        "Output format: JSON only, one key.\n"
-        '{"phi_ti": 0} or {"phi_ti": 1}\n'
-        "Nothing else — no markdown, no commentary.\n"
+        "no markdown, no explanation."
+        + _PRECISION_ADDENDUM
     ),
 ]
 

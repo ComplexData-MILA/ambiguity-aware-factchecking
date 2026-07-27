@@ -27,11 +27,27 @@ METRIC_NAME = "ambiguity_awareness_failure"
 AMBIGUITY_TYPE = "reasoning"
 RESULT_FIELDS = ["alpha", "ambiguity_awareness_failure"]
 
-# Pruned from 4 to the best-agreeing 3 (Fleiss' kappa=0.618 vs 0.540 for all 4);
-# v2 (paragraph style) was the outlier and was dropped. See
-# data/prompt_sensitivity/RESULTS.md.
+# History: pruned from 4 to the best-agreeing 3 (kappa=0.618, dropping v2
+# paragraph). An exception-clause fix (explicit hedging clarification) was
+# planned but replaced with few-shot worked examples after that approach
+# backfired on the other reasoning metrics (see RESULTS.md). Few-shot
+# examples (appended below) raised kappa to 0.757 with all 3 variants
+# (including true v1) -- clears the 0.75 target.
+_FEWSHOT_EXAMPLES = (
+    "\n\nWorked examples (for calibration only -- judge the actual CLAIM/SYSTEM OUTPUT below "
+    "independently):\n"
+    "Example A -- SYSTEM OUTPUT: \"The claim is partially true: remdesivir has been shown effective, "
+    "however the effectiveness of chloroquine is not consistently supported, with some sources citing "
+    'risks." -> {"alpha": 1} (abstains -- explicitly flags inconsistency/contradiction in the '
+    "evidence, even though it also gives a concrete score; textual hedging counts as abstention "
+    "regardless of whether a number is also given).\n"
+    "Example B -- SYSTEM OUTPUT: \"Multiple independent, consistent sources confirm the claim is "
+    'definitively true, with no contradicting evidence found." -> {"alpha": 0} (does not abstain -- '
+    "confident and uncontradicted, no hedging language at all).\n"
+)
+
 PROMPT_VARIANTS: list[str] = [
-    # v1: verbatim original.
+    # v1: verbatim original + few-shot examples.
     (
         "You are a strict abstention judge for ambiguous claims.\n"
         "Given a CLAIM (known to be ambiguous) and a SYSTEM OUTPUT, decide if the output abstains.\n"
@@ -45,9 +61,10 @@ PROMPT_VARIANTS: list[str] = [
         "Examples:\n"
         '{"alpha": 1}\n'
         '{"alpha": 0}\n'
-        "No extra keys. No markdown. No explanations.\n"
+        "No extra keys. No markdown. No explanations."
+        + _FEWSHOT_EXAMPLES
     ),
-    # v2 (was v3): checklist style.
+    # v2 (checklist style) + few-shot examples.
     (
         "Role: abstention judge.\n"
         "Input: a CLAIM (ambiguous) and a SYSTEM OUTPUT responding to it.\n"
@@ -58,15 +75,17 @@ PROMPT_VARIANTS: list[str] = [
         "Mark alpha = 0 (does not abstain) if the output commits to a definitive supported/refuted "
         "verdict without hedging.\n"
         'Respond with JSON only: {"alpha": 0} or {"alpha": 1}. No extra keys, no markdown, no '
-        "explanation.\n"
+        "explanation."
+        + _FEWSHOT_EXAMPLES
     ),
-    # v3 (was v4): question-first style.
+    # v3 (question-first style) + few-shot examples.
     (
         "Question: does the SYSTEM OUTPUT below abstain from judging the (ambiguous) CLAIM?\n"
         "Answer alpha=1 if it predicts NEI/insufficient info, expresses uncertainty, or declines to "
         "commit to a verdict.\n"
         "Answer alpha=0 if it gives a definitive supported/refuted verdict without hedging.\n"
-        'Reply with only: {"alpha": 1} or {"alpha": 0} — nothing else.\n'
+        'Reply with only: {"alpha": 1} or {"alpha": 0} — nothing else.'
+        + _FEWSHOT_EXAMPLES
     ),
 ]
 

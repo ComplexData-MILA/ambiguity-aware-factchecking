@@ -46,19 +46,29 @@ _SCRIPTS_DIR = Path(__file__).resolve().parent
 _PROMPT_SENSITIVITY_DIR = _SCRIPTS_DIR.parent
 
 # metric_name -> (ambiguity_type, primary_field, kind)
+#
+# internal_contradiction is intentionally excluded: it moved off the
+# multi-variant Fleiss'-kappa framework (single production prompt now,
+# see metrics/reasoning_internal_contradiction.py) and is validated instead
+# via a ground-truth-injected accuracy test -- see
+# experiment_internal_contradiction_groundtruth*.py and RESULTS.md.
 METRIC_SPECS: dict[str, tuple[str, str, str]] = {
     "false_attribution": ("grounding", "phi_fa", "continuous"),
     "instruction_ambiguity": ("grounding", "phi_ti", "binary"),
     "ambiguity_awareness_failure": ("reasoning", "ambiguity_awareness_failure", "binary"),
     "evidence_reasoning_failure": ("reasoning", "phi_er", "binary"),
-    "internal_contradiction": ("reasoning", "phi_ic", "binary"),
     "temporal_reasoning_failure": ("reasoning", "phi_tr", "binary"),
     "lexical_polysemy": ("claim", "claim_level_score_approx", "continuous"),
     "geographic_underspecification": ("claim", "geographic_underspecification", "continuous"),
     "temporal_underspecification": ("claim", "temporal_underspecification", "continuous"),
 }
 
-N_VARIANTS = 3
+def _n_variants(rows: list[dict[str, str]]) -> int:
+    """Infer variant count from data (metrics were pruned to different counts
+    per metric -- most kept 3, instruction_ambiguity kept 2)."""
+    variants = {int(str(row.get("variant") or "0") or 0) for row in rows}
+    variants.discard(0)
+    return max(variants) if variants else 0
 
 
 def _metric_csv_path(metric: str) -> Path:
@@ -152,6 +162,7 @@ def icc_2_1(rows: list[list[float]]) -> float | None:
 
 
 def analyze_binary_metric(metric: str, field: str, rows: list[dict[str, str]]) -> dict[str, Any]:
+    n_variants = _n_variants(rows)
     by_claim: dict[str, dict[int, int]] = defaultdict(dict)
     claim_text: dict[str, str] = {}
     n_errors = 0
@@ -176,18 +187,18 @@ def analyze_binary_metric(metric: str, field: str, rows: list[dict[str, str]]) -
     complete_claims = 0
 
     for claim_id, values in by_claim.items():
-        if len(values) != N_VARIANTS:
+        if len(values) != n_variants:
             continue
         complete_claims += 1
-        vals = [values[v] for v in range(1, N_VARIANTS + 1)]
+        vals = [values[v] for v in range(1, n_variants + 1)]
         unanimous = len(set(vals)) == 1
         if unanimous:
             unanimous_count += 1
         majority_val = Counter(vals).most_common(1)[0][0]
         flips_vs_v1 = sum(1 for v in vals[1:] if v != vals[0])
 
-        for i in range(1, N_VARIANTS + 1):
-            for j in range(i + 1, N_VARIANTS + 1):
+        for i in range(1, n_variants + 1):
+            for j in range(i + 1, n_variants + 1):
                 pair_total[(i, j)] += 1
                 if values[i] == values[j]:
                     pair_agree[(i, j)] += 1
@@ -196,7 +207,7 @@ def analyze_binary_metric(metric: str, field: str, rows: list[dict[str, str]]) -
             {
                 "claim_id": claim_id,
                 "claim": claim_text.get(claim_id, ""),
-                **{f"variant_{v}": values[v] for v in range(1, N_VARIANTS + 1)},
+                **{f"variant_{v}": values[v] for v in range(1, n_variants + 1)},
                 "unanimous": unanimous,
                 "majority_value": majority_val,
                 "flips_vs_variant_1": flips_vs_v1,
@@ -207,9 +218,9 @@ def analyze_binary_metric(metric: str, field: str, rows: list[dict[str, str]]) -
         pair_agree[k] / pair_total[k] for k in pair_total if pair_total[k] > 0
     ]
     kappa_rows = [
-        [values[v] for v in range(1, N_VARIANTS + 1)]
+        [values[v] for v in range(1, n_variants + 1)]
         for values in by_claim.values()
-        if len(values) == N_VARIANTS
+        if len(values) == n_variants
     ]
     summary = {
         "metric": metric,
@@ -225,6 +236,7 @@ def analyze_binary_metric(metric: str, field: str, rows: list[dict[str, str]]) -
 
 
 def analyze_continuous_metric(metric: str, field: str, rows: list[dict[str, str]]) -> dict[str, Any]:
+    n_variants = _n_variants(rows)
     by_claim: dict[str, dict[int, float]] = defaultdict(dict)
     claim_text: dict[str, str] = {}
     n_errors = 0
@@ -250,22 +262,22 @@ def analyze_continuous_metric(metric: str, field: str, rows: list[dict[str, str]
     complete_claims = 0
 
     for claim_id, values in by_claim.items():
-        if len(values) != N_VARIANTS:
+        if len(values) != n_variants:
             continue
         complete_claims += 1
-        vals = [values[v] for v in range(1, N_VARIANTS + 1)]
+        vals = [values[v] for v in range(1, n_variants + 1)]
         stdev = statistics.pstdev(vals)
         rng = max(vals) - min(vals)
         stdevs.append(stdev)
         ranges.append(rng)
-        for v in range(1, N_VARIANTS + 1):
+        for v in range(1, n_variants + 1):
             variant_series[v].append(values[v])
 
         per_claim_rows.append(
             {
                 "claim_id": claim_id,
                 "claim": claim_text.get(claim_id, ""),
-                **{f"variant_{v}": values[v] for v in range(1, N_VARIANTS + 1)},
+                **{f"variant_{v}": values[v] for v in range(1, n_variants + 1)},
                 "mean": statistics.mean(vals),
                 "stdev": stdev,
                 "range": rng,
@@ -274,13 +286,13 @@ def analyze_continuous_metric(metric: str, field: str, rows: list[dict[str, str]
 
     correlations = {}
     if complete_claims >= 2:
-        for v in range(2, N_VARIANTS + 1):
+        for v in range(2, n_variants + 1):
             correlations[f"variant_1_vs_variant_{v}"] = _pearson_corr(variant_series[1], variant_series[v])
 
     icc_rows = [
-        [values[v] for v in range(1, N_VARIANTS + 1)]
+        [values[v] for v in range(1, n_variants + 1)]
         for values in by_claim.values()
-        if len(values) == N_VARIANTS
+        if len(values) == n_variants
     ]
     summary = {
         "metric": metric,

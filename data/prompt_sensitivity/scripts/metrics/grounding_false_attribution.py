@@ -37,27 +37,24 @@ METRIC_NAME = "false_attribution"
 AMBIGUITY_TYPE = "grounding"
 RESULT_FIELDS = ["phi_fa", "n_citations", "phantom_count"]
 
-# Pruned from 4 to the best-agreeing 3 (ICC(2,1)=0.771 vs 0.730 for all 4); the
-# original v1 (verbatim pipeline prompt) was the outlier and was dropped. See
-# data/prompt_sensitivity/RESULTS.md.
+# History: pruned from 4 to the best-agreeing 3 (ICC(2,1)=0.771, v1 dropped),
+# then recomputed with v1 reinstated: v1+paragraph+question-first =
+# ICC(2,1)=0.754 on CovidFact. FEVER cross-dataset check (see RESULTS.md)
+# found this dropped to 0.570 there -- a worked example about FEVER's
+# fragment-style sources (cast/crew credits, trivia snippets) was tried and
+# REGRESSED both datasets (reverted). Pairwise breakdown showed paragraph
+# (v2) is the common thread in both datasets' weaker pairs
+# (CovidFact: ICC(1,2)=0.75, ICC(2,3)=0.81 vs ICC(1,3)=0.69; FEVER:
+# ICC(1,2)=0.51, ICC(2,3)=0.55 vs ICC(1,3)=0.66) -- dropping it: CovidFact
+# 0.754->0.693 (still clears 0.6), FEVER 0.570->0.660 (now clears 0.6).
+# Kept: v1 (verbatim original) + v3 (question-first), renumbered v1/v2.
 PROMPT_VARIANTS: list[str] = [
-    # v1 (was v2): paragraph style.
-    "Given a SOURCE and a set of SENTENCES from a model-generated answer, determine whether "
-    "the SOURCE provides substantive evidence for AT LEAST ONE of the SENTENCES. Count support "
-    "only when the source directly or clearly substantiates a sentence. Mere topical relevance, "
-    "shared keywords, or loosely related information does not count as support. If the source "
-    "contradicts the sentence, treat it as unsupported. Return ONLY valid JSON in exactly this "
-    'format: {"supports_any": true|false}',
-    # v2 (was v3): checklist style.
-    "Role: grounding judge (strict).\n"
-    "Inputs: a SOURCE passage and a list of SENTENCES drawn from a model's answer.\n"
-    "Decide: does the SOURCE materially support at least one SENTENCE?\n"
-    "Rules:\n"
-    "- Materially support = the source directly substantiates the sentence's claim.\n"
-    "- Topical overlap alone (same subject, shared words) is NOT support.\n"
-    "- If the source contradicts a sentence, that sentence is NOT supported.\n"
-    'Output: JSON only, exactly this shape: {"supports_any": true|false}\n',
-    # v3 (was v4): question-first style.
+    # v1: verbatim original.
+    "You are a strict grounding judge.\n"
+    "Given a SOURCE and SENTENCES from a model answer, say if the source materially "
+    "supports AT LEAST ONE sentence (not mere topical overlap; contradictions => false).\n"
+    'Return ONLY JSON: {"supports_any": true|false}.\n',
+    # v2 (was v3): question-first style.
     "Question: Does the SOURCE below materially support at least one of the SENTENCES below?\n"
     'Answer "true" only if the source directly and clearly substantiates one or more sentences.\n'
     'Answer "false" if the relationship is merely topical (same subject/keywords but no real '

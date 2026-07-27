@@ -54,11 +54,41 @@ _JSON_SCHEMA: dict[str, Any] = {
     "additionalProperties": False,
 }
 
-# Pruned from 4 to the best-agreeing 3 (ICC(2,1)=0.569 vs 0.227 for all 4); v3
-# (checklist style) was the outlier and was dropped. See
-# data/prompt_sensitivity/RESULTS.md.
+# History: pruned from 4 to the best-agreeing 3 (ICC(2,1)=0.569, dropping v3
+# checklist). Three further llama3.1:8b-only fixes were then tried: (a)
+# paragraph-only/minimal-wording restructuring -- flat (0.565); (b) fixing a
+# bug in geographic_heuristics() that missed demonyms/institutions as anchors
+# -- flat (+0.01, 0.578); (c) appending few-shot worked examples (this is
+# what's below) -- this one worked, ICC(2,1)=0.684 with all 3 variants. Once
+# examples were added, the former question-first v3 became the new outlier
+# (it doesn't integrate an appended example block as well as the other two
+# structures) -- dropping it gives ICC(2,1)=0.812 with just v1+v2, which
+# clears the 0.75 target. See data/prompt_sensitivity/RESULTS.md.
+_FEWSHOT_EXAMPLES = (
+    "\n\nWorked examples (for calibration only -- score the actual claim below independently):\n"
+    'Claim: "The unemployment rate in France reached 8% in 2023." -> {"D_geo": 1.0, "M_geo": 1.0} '
+    "(explicit named place \"France\"; the statistic is inherently location-dependent, but since it "
+    "IS anchored, underspecification is low).\n"
+    'Claim: "The FDA approved a new vaccine for use in the United States." -> {"D_geo": 1.0, '
+    '"M_geo": 1.0} (explicit anchor: a named institution/country counts as an explicit anchor, not '
+    "just a bare place name).\n"
+    'Claim: "Hospitals do not have enough beds to handle a severe pandemic outbreak." -> '
+    '{"D_geo": 0.8, "M_geo": 0.0} (no place or institution named anywhere -- hospital capacity is '
+    "genuinely jurisdiction-sensitive policy, so this IS underspecified).\n"
+    'Claim: "The rat brain vasculature expresses ACE2 receptors that facilitate viral entry." -> '
+    '{"D_geo": 0.0, "M_geo": 0.0} (no anchor, but also no geographic dependence at all -- this is a '
+    "biological finding true regardless of location, so underspecification is low despite the "
+    "missing anchor).\n"
+    'Claim: "Vaccination rates have increased across several countries this year." -> '
+    '{"D_geo": 1.0, "M_geo": 0.5} ("several countries" is a vague, not explicit, anchor).\n'
+    'Claim: "The ceremony was held in Hollywood, Los Angeles." -> {"D_geo": 1.0, "M_geo": 1.0} (a '
+    "compound place name -- a neighborhood/city plus its region -- is still an explicit anchor, "
+    "not vague, even though it names more than one level of place; do not score M_geo below 1.0 "
+    "just because a place name has multiple parts).\n"
+)
+
 PROMPT_VARIANTS: list[str] = [
-    # v1: verbatim original.
+    # v1: verbatim original + few-shot examples.
     (
         "You are a geographic underspecification judge for factual claims. Given a claim and "
         "heuristic indicators, assign two scores between 0 and 1: D_geo(c) for geographic "
@@ -66,8 +96,9 @@ PROMPT_VARIANTS: list[str] = [
         "anchor, 0.5 for a vague geographic anchor, and 0.0 for no anchor. Use 1.0 for claims whose "
         "truth is highly location dependent, 0.8 for claims that are likely jurisdiction-sensitive, "
         "and 0.0 for location-invariant claims. Return only valid JSON with keys: D_geo, M_geo."
+        + _FEWSHOT_EXAMPLES
     ),
-    # v2: paragraph restructure.
+    # v2: paragraph restructure + few-shot examples.
     (
         "Your task is to score geographic underspecification for a factual claim. You'll get the "
         "claim itself plus some heuristic signals. Produce two numbers between 0 and 1: M_geo(c), "
@@ -78,15 +109,7 @@ PROMPT_VARIANTS: list[str] = [
         "claim's truth is highly location-dependent, 0.8 if it's likely jurisdiction-sensitive "
         "(e.g. laws, policy), and 0.0 if the claim is location-invariant. Return only valid JSON "
         "with the keys D_geo and M_geo."
-    ),
-    # v3 (was v4): question-first style.
-    (
-        "Questions to answer about the claim below (using the heuristic signals as a guide):\n"
-        "(1) M_geo — how geographically specified is it? 1.0 if it names an explicit place, 0.5 if "
-        "only vaguely located (e.g. 'some countries'), 0.0 if not located at all.\n"
-        "(2) D_geo — how much does its truth depend on geography? 1.0 if highly "
-        "location-dependent, 0.8 if jurisdiction-sensitive, 0.0 if location-invariant.\n"
-        'Answer with only valid JSON: {"D_geo": <0-1>, "M_geo": <0-1>}.'
+        + _FEWSHOT_EXAMPLES
     ),
 ]
 

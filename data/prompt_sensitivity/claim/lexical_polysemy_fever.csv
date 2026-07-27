@@ -1,0 +1,2032 @@
+claim_id,claim,variant,num_ambiguous_lemmas,ambiguous_lemmas,claim_level_score_approx,raw,error
+fever_amb15k_1459,Carbon has a number that is atomic.,1,2,"[""carbon"", ""atomic""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""carbon"",
+      ""sense_examples"": [""a chemical element with symbol C, atomic number 6"", ""a material made from plant or animal remains""]
+    },
+    {
+      ""lemma"": ""atomic"",
+      ""sense_examples"": [""relating to the smallest unit of a chemical element, an atom"", ""of or relating to the nucleus of an atom""]
+    }
+  ]
+}",
+fever_amb15k_1459,Carbon has a number that is atomic.,2,2,"[""carbon"", ""atomic""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""carbon"",
+      ""sense_examples"": [""a chemical element with symbol C, atomic number 6"", ""the remains of plants and animals that have been buried for long periods""]
+    },
+    {
+      ""lemma"": ""atomic"",
+      ""sense_examples"": [""relating to or forming an atom"", ""of or relating to the nucleus of an atom""]
+    }
+  ]
+}",
+fever_amb15k_0142,Entourage (film) is a film that grossed over $49 million dollars.,1,1,"[""entourage""]",0.1,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""entourage"",
+      ""sense_examples"": [""a group of people accompanying someone, especially a celebrity"", ""the 2015 American comedy-drama film directed by Doug Ellin""]
+    }
+  ]
+}",
+fever_amb15k_0142,Entourage (film) is a film that grossed over $49 million dollars.,2,1,"[""entourage""]",0.1,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""entourage"",
+      ""sense_examples"": [""a group of people accompanying someone, especially a celebrity"", ""the 2015 American comedy-drama film directed by Neil Burger""]
+    }
+  ]
+}",
+fever_amb15k_2740,Osamu Tezuka practiced at least one art as a child.,1,2,"[""art"", ""practiced""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""art"",
+      ""sense_examples"": [""a visual or performing skill, such as painting or music"", ""skill or technique used in a particular activity""]
+    },
+    {
+      ""lemma"": ""practiced"",
+      ""sense_examples"": [""to engage in an activity regularly to improve at it"", ""to have experience or knowledge of something""]
+    }
+  ]
+}",
+fever_amb15k_2740,Osamu Tezuka practiced at least one art as a child.,2,2,"[""art"", ""practiced""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""art"",
+      ""sense_examples"": [""a form of creative expression, such as painting or sculpture"", ""the skill or technique of an expert""]
+    },
+    {
+      ""lemma"": ""practiced"",
+      ""sense_examples"": [""to engage in a regular activity to improve one's skills"", ""to perform or do something repeatedly for experience or training""]
+    }
+  ]
+}",
+fever_amb15k_3124,One of the Beatles's co-founders was born in Idaho.,1,3,"[""beatles"", ""idaho"", ""co-founder""]",0.3,"{
+  ""ambiguous"": [
+    {""lemma"":""Beatles"",""sense_examples"":[""a British rock band that formed in Liverpool in 1960"",""the plural of 'beatle', a colloquial term for a fan of the music genre""]},
+    {""lemma"":""Idaho"",""sense_examples"":[""a state located in the northwestern United States"",""a type of potato, specifically one grown in Idaho""]},
+    {""lemma"":""co-founder"",""sense_examples"":[""one who co-founded an organization or business"",""an informal term for someone who is a partner or collaborator""]}
+  ]
+}",
+fever_amb15k_3124,One of the Beatles's co-founders was born in Idaho.,2,2,"[""beatles"", ""idaho""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""beatles"",
+      ""sense_examples"": [""a British rock band known for their music and cultural impact"", ""the plural of beatle, a type of insect""]
+    },
+    {
+      ""lemma"": ""idaho"",
+      ""sense_examples"": [""a state in the northwestern United States"", ""a brand of potato chips""]
+    }
+  ]
+}",
+fever_amb15k_1824,Marie Antoinette is not a mother.,1,1,"[""mother""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""mother"",
+      ""sense_examples"": [""a female parent, especially of a child"", ""a person who cares for or supports someone""]
+    }
+  ]
+}",
+fever_amb15k_1824,Marie Antoinette is not a mother.,2,1,"[""mother""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""mother"",
+      ""sense_examples"": [""a female parent, especially of a child"", ""the source or origin of something""]
+    }
+  ]
+}",
+fever_amb15k_2435,Indonesia has densely populated regions next to the Pacific Ocean.,1,2,"[""region"", ""pacific""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""region"",
+      ""sense_examples"": [""a part of a country or area"", ""an area of land that is not clearly defined""]
+    },
+    {
+      ""lemma"": ""Pacific"",
+      ""sense_examples"": [""the largest ocean, covering about 46% of the Earth's water surface"", ""relating to or characteristic of the Pacific Ocean or its inhabitants""]
+    }
+  ]
+}",
+fever_amb15k_2435,Indonesia has densely populated regions next to the Pacific Ocean.,2,2,"[""dense"", ""pacific""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""dense"",
+      ""sense_examples"": [""having a high concentration of something"", ""not transparent or translucent""]
+    },
+    {
+      ""lemma"": ""Pacific"",
+      ""sense_examples"": [""a large ocean between Asia and the Americas"", ""relating to or characteristic of the Pacific region""]
+    }
+  ]
+}",
+fever_amb15k_0141,Brad Pitt was the main character in Legends of the Fall.,1,2,"[""legend"", ""fall""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""legend"",
+      ""sense_examples"": [""a story or myth that is passed down through generations"", ""a person or thing that is famous or celebrated""]
+    },
+    {
+      ""lemma"": ""fall"",
+      ""sense_examples"": [""the season of autumn, typically from September to November in the Northern Hemisphere"", ""to drop or come down from a higher position""]
+    }
+  ]
+}",
+fever_amb15k_0141,Brad Pitt was the main character in Legends of the Fall.,2,2,"[""legend"", ""fall""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""legend"",
+      ""sense_examples"": [""a story or myth that is passed down through generations"", ""a person or thing that is considered to be a symbol or embodiment of something""]
+    },
+    {
+      ""lemma"": ""fall"",
+      ""sense_examples"": [""the season of autumn, typically from September to November in the Northern Hemisphere"", ""to drop or come down from a higher position to a lower one""]
+    }
+  ]
+}",
+fever_amb15k_2242,Mary-Kate Olsen and Ashley Olsen are Germans.,1,2,"[""olsen"", ""german""]",0.25,"{
+  ""ambiguous"": [
+    {""lemma"":""Olsen"", ""sense_examples"":[""a surname of Norwegian origin"",""the name of a fashion brand founded by Mary-Kate and Ashley""]},
+    {""lemma"":""German"", ""sense_examples"":[""a person from Germany or of German descent"",""relating to or characteristic of Germany or its people""]}
+  ]
+}",
+fever_amb15k_2242,Mary-Kate Olsen and Ashley Olsen are Germans.,2,1,"[""german""]",0.125,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""german"",
+      ""sense_examples"": [""a person from Germany"", ""relating to or characteristic of Germany""]
+    }
+  ]
+}",
+fever_amb15k_3429,Chris Carter worked for ABC Studios.,1,2,"[""carter"", ""abc studios""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""carter"",
+      ""sense_examples"": [""a person who transports goods by horse-drawn vehicle"", ""Chris Carter, the American television producer""]
+    },
+    {
+      ""lemma"": ""abc studios"",
+      ""sense_examples"": [""ABC Studios, a television production company"", ""ABC Studios, a fictional studio in a story or film""]
+    }
+  ]
+}",
+fever_amb15k_3429,Chris Carter worked for ABC Studios.,2,2,"[""carter"", ""abc""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""carter"",
+      ""sense_examples"": [""a person who transports goods or people by cart"", ""Chris Carter, the American television producer""]
+    },
+    {
+      ""lemma"": ""abc"",
+      ""sense_examples"": [""American Broadcasting Company, a major US broadcast network"", ""ABC Studios, an American television studio""]
+    }
+  ]
+}",
+fever_amb15k_2987,"In the movie I Love You, Man, Nick Kroll has a supporting role.",1,1,"[""man""]",0.07692307692307693,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""man"",
+      ""sense_examples"": [""a human being"",""a male person""]
+    }
+  ]
+}",
+fever_amb15k_2987,"In the movie I Love You, Man, Nick Kroll has a supporting role.",2,2,"[""man"", ""role""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""man"",
+      ""sense_examples"": [""a human being"", ""an adult male person""]
+    },
+    {
+      ""lemma"": ""role"",
+      ""sense_examples"": [""a part or function assumed by someone in a particular situation"", ""the position or status of an actor in a play, film, etc.""]
+    }
+  ]
+}",
+fever_amb15k_3793,Laadla stars an Indian actress.,1,2,"[""laadla"", ""actress""]",0.4,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""laadla"",
+      ""sense_examples"": [""a term of endearment in Hindi"", ""the title of a Bollywood film""]
+    },
+    {
+      ""lemma"": ""actress"",
+      ""sense_examples"": [""a female performer in a play or film"", ""a person who performs physical feats, such as acrobatics""]
+    }
+  ]
+}",
+fever_amb15k_3793,Laadla stars an Indian actress.,2,2,"[""laadla"", ""actress""]",0.4,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""laadla"",
+      ""sense_examples"": [""a term of endearment in Hindi"", ""the title of a Bollywood film released in 2000""]
+    },
+    {
+      ""lemma"": ""actress"",
+      ""sense_examples"": [""a female actor in a play, film, or television program"", ""a person who performs in an opera""]
+    }
+  ]
+}",
+fever_amb15k_3518,Gary Ridgway was a serial killer of women.,1,1,"[""killer""]",0.125,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""killer"",
+      ""sense_examples"": [""a person who murders multiple people, typically in a series"", ""an animal that kills its prey""]
+    }
+  ]
+}",
+fever_amb15k_3518,Gary Ridgway was a serial killer of women.,2,2,"[""killer"", ""serial""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""killer"",
+      ""sense_examples"": [""a person who murders another for pleasure or financial gain"", ""an object that can kill, such as a poisonous substance""]
+    },
+    {
+      ""lemma"": ""serial"",
+      ""sense_examples"": [""occurring in a series of events or actions"", ""relating to or involving a series of sexual relationships with multiple partners""]
+    }
+  ]
+}",
+fever_amb15k_2799,Andy Dwyer is in Narcos.,1,1,"[""narcos""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""narcos"",
+      ""sense_examples"": [""a Netflix series about drug trafficking"", ""a person who uses narcotics""]
+    }
+  ]
+}",
+fever_amb15k_2799,Andy Dwyer is in Narcos.,2,1,"[""narcos""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""narcos"",
+      ""sense_examples"": [""a Netflix series about drug lords"", ""people who use narcotics""]
+    }
+  ]
+}",
+fever_amb15k_2689,John F. Kennedy graduated from military school.,1,2,"[""military"", ""school""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""military"",
+      ""sense_examples"": [""relating to or characteristic of war or armed forces"", ""pertaining to the armed services""]
+    },
+    {
+      ""lemma"": ""school"",
+      ""sense_examples"": [""an institution for education, especially at a higher level"", ""a place where training is given in a particular activity""]
+    }
+  ]
+}",
+fever_amb15k_2689,John F. Kennedy graduated from military school.,2,2,"[""military"", ""school""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""military"",
+      ""sense_examples"": [""relating to or characteristic of war or armed forces"", ""pertaining to the armed services""]
+    },
+    {
+      ""lemma"": ""school"",
+      ""sense_examples"": [""an institution for education, especially at a higher level"", ""a place where training is given in a particular activity""]
+    }
+  ]
+}",
+fever_amb15k_0498,"The 79th Academy Awards took place in Hollywood, Los Angeles.",1,2,"[""academy"", ""awards""]",0.2,"{
+  ""ambiguous"": [
+    {""lemma"":""academy"", ""sense_examples"":[""an institution for advanced learning or research"",""the annual awards ceremony for outstanding achievements in film""]},
+    {""lemma"":""awards"", ""sense_examples"":[""recognition or prizes given to individuals or groups for achievement"",""a formal presentation of honors or distinctions""]}
+  ]
+}",
+fever_amb15k_0498,"The 79th Academy Awards took place in Hollywood, Los Angeles.",2,2,"[""academy"", ""awards""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""academy"",
+      ""sense_examples"": [""an institution for the study of a particular subject or profession"", ""the organization that presents the annual awards for excellence in cinematic achievements""]
+    },
+    {
+      ""lemma"": ""awards"",
+      ""sense_examples"": [""recognition or honor given to someone for their achievements"", ""a ceremony where prizes are presented to winners""]
+    }
+  ]
+}",
+fever_amb15k_1784,The only character in the movie Steel (1997) film is a dog named Joe.,1,2,"[""steel"", ""film""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {""lemma"":""steel"",
+      ""sense_examples"":[""a type of alloy made from iron and carbon"",""the 1996-2003 American comic book series by Warren Ellis""]},
+    {""lemma"":""film"",
+      ""sense_examples"":[""a medium or support for recording images or sounds"",""a movie or motion picture, especially a feature-length one""]}
+  ]
+}",
+fever_amb15k_1784,The only character in the movie Steel (1997) film is a dog named Joe.,2,2,"[""steel"", ""film""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""steel"",
+      ""sense_examples"": [""a type of alloy made from iron and carbon"", ""the 1996-2003 American comic book series""]
+    },
+    {
+      ""lemma"": ""film"",
+      ""sense_examples"": [""a medium or support for recording images or motion pictures"", ""a movie or theatrical performance""]
+    }
+  ]
+}",
+fever_amb15k_3075,Michelle Obama has a job.,1,2,"[""job"", ""michelle obama""]",0.4,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""job"",
+      ""sense_examples"": [""a paid position of regular employment"", ""an occupation or role""]
+    },
+    {
+      ""lemma"": ""Michelle Obama"",
+      ""sense_examples"": [""the former First Lady of the United States"", ""any other person with that name""]
+    }
+  ]
+}",
+fever_amb15k_3075,Michelle Obama has a job.,2,2,"[""job"", ""obama""]",0.4,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""job"",
+      ""sense_examples"": [""a paid position of regular employment"", ""an assignment or task to be done""]
+    },
+    {
+      ""lemma"": ""Obama"",
+      ""sense_examples"": [""Barack Obama, the 44th President of the United States"", ""Michelle Obama, the former First Lady of the United States""]
+    }
+  ]
+}",
+fever_amb15k_1277,Hillary Clinton worked from at least 2001 to 2365.,1,2,"[""hill"", ""clinton""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""hill"",
+      ""sense_examples"": [""a natural elevation of the earth's surface"", ""Hillary Clinton""]
+    },
+    {
+      ""lemma"": ""clinton"",
+      ""sense_examples"": [""Hillary Clinton, the American politician"", ""Bill Clinton, the 42nd President of the United States""]
+    }
+  ]
+}",
+fever_amb15k_1277,Hillary Clinton worked from at least 2001 to 2365.,2,2,"[""hill"", ""clinton""]",0.2857142857142857,"{
+""ambiguous"":[{
+""lemma"":""hill"",
+""sense_examples"":[""a raised area of land"",""the upper or sloping part of a hill or mountain""]},
+{""lemma"":""Clinton"",
+""sense_examples"":[""Hillary Clinton, the American politician"",""Bill Clinton, the 42nd President of the United States""]}]}",
+fever_amb15k_2440,Blizzard Entertainment had no role in the creation of the Diablo series.,1,1,"[""blizzard""]",0.08333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""blizzard"",
+      ""sense_examples"": [""a severe snowstorm"", ""Blizzard Entertainment, a video game developer""]
+    }
+  ]
+}",
+fever_amb15k_2440,Blizzard Entertainment had no role in the creation of the Diablo series.,2,1,"[""blizzard""]",0.08333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""blizzard"",
+      ""sense_examples"": [""a severe snowstorm"", ""Blizzard Entertainment, a video game developer""]
+    }
+  ]
+}",
+fever_amb15k_3586,Taylor Swift holds five Guinness World Records.,1,1,"[""swift""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""swift"",
+      ""sense_examples"": [""a bird that is known for its speed"", ""moving or able to move quickly""]
+    }
+  ]
+}",
+fever_amb15k_3586,Taylor Swift holds five Guinness World Records.,2,2,"[""swift"", ""taylor swift""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""swift"",
+      ""sense_examples"": [""a bird of the family Apodidae, known for its speed"", ""moving or able to move quickly""]
+    },
+    {
+      ""lemma"": ""Taylor Swift"",
+      ""sense_examples"": [""the American singer-songwriter and musician"", ""any other person with this name""]
+    }
+  ]
+}",
+fever_amb15k_2969,Josh Hartnett is a producer.,1,2,"[""producer"", ""josh hartnett""]",0.4,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""producer"",
+      ""sense_examples"": [""a person who creates or manufactures goods"", ""a person responsible for overseeing the production of a film, television show, etc.""]
+    },
+    {
+      ""lemma"": ""Josh Hartnett"",
+      ""sense_examples"": [""an American actor known for his roles in films such as 'Pearl Harbor' and '30 Days of Night'"", ""the lead singer of the rock band 'Hartnett'""]
+    }
+  ]
+}",
+fever_amb15k_2969,Josh Hartnett is a producer.,2,2,"[""producer"", ""josh hartnett""]",0.4,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""producer"",
+      ""sense_examples"": [""a person who creates or manufactures goods"", ""a person responsible for overseeing the production of a film, television show, etc.""]
+    },
+    {
+      ""lemma"": ""Josh Hartnett"",
+      ""sense_examples"": [""an American actor known for his roles in films such as 'Pearl Harbor' and '30 Days of Night'"", ""the lead singer of the rock band""]
+    }
+  ]
+}",
+fever_amb15k_1766,Jacinda Barrett first became known to Americans as a cast member on The Real World: London.,1,2,"[""real"", ""world""]",0.125,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""real"",
+      ""sense_examples"": [""genuine or authentic"", ""relating to the world of reality TV""]
+    },
+    {
+      ""lemma"": ""world"",
+      ""sense_examples"": [""the entire human experience and environment"", ""a reality TV show""]
+    }
+  ]
+}",
+fever_amb15k_1766,Jacinda Barrett first became known to Americans as a cast member on The Real World: London.,2,2,"[""real"", ""world""]",0.125,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""real"",
+      ""sense_examples"": [""genuine or authentic"", ""relating to the world of reality TV""]
+    },
+    {
+      ""lemma"": ""world"",
+      ""sense_examples"": [""the entire universe and all living things and their environments"",""a particular sphere of activity or interest""]
+    }
+  ]
+}",
+fever_amb15k_1507,The Last House on the Left is a television series.,1,2,"[""house"", ""left""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""house"",
+      ""sense_examples"": [""a building for human habitation"", ""the main building of a university or college""]
+    },
+    {
+      ""lemma"": ""left"",
+      ""sense_examples"": [""in the direction away from one's body when facing north"", ""not in the right or correct position""]
+    }
+  ]
+}",
+fever_amb15k_1507,The Last House on the Left is a television series.,2,2,"[""left"", ""house""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""left"",
+      ""sense_examples"": [""the side of something that is opposite to the right"", ""a direction or position""]
+    },
+    {
+      ""lemma"": ""house"",
+      ""sense_examples"": [""a building for human habitation, especially one owned by an individual or family"", ""a structure or edifice, especially a large and impressive one""]
+    }
+  ]
+}",
+fever_amb15k_3886,Helen Hunt has been in at least five different films.,1,2,"[""film"", ""helen hunt""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""film"",
+      ""sense_examples"": [""a movie or motion picture"", ""a thin layer of material, such as plastic or metal""]
+    },
+    {
+      ""lemma"": ""Helen Hunt"",
+      ""sense_examples"": [""the American actress and director"", ""the British actress and model""]
+    }
+  ]
+}",
+fever_amb15k_3886,Helen Hunt has been in at least five different films.,2,2,"[""hunt"", ""film""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""hunt"",
+      ""sense_examples"": [""the act of chasing or pursuing game, especially for food"", ""to search for something, often with a sense of excitement or enthusiasm""]
+    },
+    {
+      ""lemma"": ""film"",
+      ""sense_examples"": [""a motion picture, especially one produced in the cinema industry"", ""a thin layer of material applied to a surface, such as paint or varnish""]
+    }
+  ]
+}",
+fever_amb15k_3297,Ronda Rousey was the first woman from the United States to earn an Olympic medal in judo.,1,2,"[""ronda"", ""rousey""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""ronda"",
+      ""sense_examples"": [""a Spanish city known for its historic architecture"", ""the surname of a mixed martial artist""]
+    },
+    {
+      ""lemma"": ""rousey"",
+      ""sense_examples"": [""a common English surname"", ""the surname of a mixed martial artist""]
+    }
+  ]
+}",
+fever_amb15k_3297,Ronda Rousey was the first woman from the United States to earn an Olympic medal in judo.,2,2,"[""ronda"", ""rousey""]",0.11764705882352941,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""ronda"",
+      ""sense_examples"": [""a Spanish city known for its historic architecture"", ""the surname of a mixed martial artist""]
+    },
+    {
+      ""lemma"": ""rousey"",
+      ""sense_examples"": [""a common English surname"", ""a variant spelling of the surname Roussé""]
+    }
+  ]
+}",
+fever_amb15k_1009,Isis is from the pantheon of Greece.,1,2,"[""isis"", ""pantheon""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""isis"",
+      ""sense_examples"": [""the ancient Egyptian goddess of motherhood and magic"", ""a terrorist group that emerged in Egypt in 2013""]
+    },
+    {
+      ""lemma"": ""pantheon"",
+      ""sense_examples"": [""the gods worshipped by the ancient Greeks"", ""a collection or group of deities, especially those worshipped by a particular people or culture""]
+    }
+  ]
+}",
+fever_amb15k_1009,Isis is from the pantheon of Greece.,2,2,"[""isis"", ""pantheon""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""isis"",
+      ""sense_examples"": [""the ancient Egyptian goddess"", ""a terrorist group active in the Middle East""]
+    },
+    {
+      ""lemma"": ""pantheon"",
+      ""sense_examples"": [""the gods worshipped by a particular people or culture"", ""a collection of works by many different authors, especially writers or artists""]
+    }
+  ]
+}",
+fever_amb15k_1827,The Carolina Panthers moved to North Carolina in 1998.,1,2,"[""panthers"", ""carolina""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""panthers"",
+      ""sense_examples"": [""large wild cats, especially leopards or jaguars"", ""a team that plays American football""]
+    },
+    {
+      ""lemma"": ""carolina"",
+      ""sense_examples"": [""a type of plant or flower"", ""a region in the southeastern United States""]
+    }
+  ]
+}",
+fever_amb15k_1827,The Carolina Panthers moved to North Carolina in 1998.,2,2,"[""panthers"", ""carolina""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""panthers"",
+      ""sense_examples"": [""large wild cats, especially leopards or jaguars"", ""a team that plays American football""]
+    },
+    {
+      ""lemma"": ""carolina"",
+      ""sense_examples"": [""a region in the southeastern United States"", ""a type of flowering plant (Carolina jasmine)"", ""a type of tree (Carolina poplar)""]
+    }
+  ]
+}",
+fever_amb15k_3778,Troy Baker refused to pursue acting.,1,2,"[""pursue"", ""acting""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""pursue"",
+      ""sense_examples"": [""to follow or go after something"", ""to continue doing something""]
+    },
+    {
+      ""lemma"": ""acting"",
+      ""sense_examples"": [""the art of portraying characters on stage, screen, etc."", ""engaging in activity to achieve a goal""]
+    }
+  ]
+}",
+fever_amb15k_3778,Troy Baker refused to pursue acting.,2,1,"[""pursue""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""pursue"",
+      ""sense_examples"": [""to follow or go after something, such as a goal or an opportunity"", ""to continue doing something, especially in order to achieve a particular result""]
+    }
+  ]
+}",
+fever_amb15k_2203,Friendship has been studied in academic fields such as anthropology,1,1,"[""friendship""]",0.1,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""friendship"",
+      ""sense_examples"": [""a close, supportive relationship between people"", ""the study of relationships or social bonds""]
+    }
+  ]
+}",
+fever_amb15k_2203,Friendship has been studied in academic fields such as anthropology,2,2,"[""friendship"", ""anthropology""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""friendship"",
+      ""sense_examples"": [""a close, supportive relationship between people"", ""the state of being a friend or having friends""]
+    },
+    {
+      ""lemma"": ""anthropology"",
+      ""sense_examples"": [""the study of human beings and their cultures"", ""the study of flowers or the art of flower arrangement""]
+    }
+  ]
+}",
+fever_amb15k_3688,Joan of Arc became a symbol of China.,1,2,"[""symbol"", ""china""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""symbol"",
+      ""sense_examples"": [""a person or thing that represents an idea or movement"", ""a mark or character used to represent something""]
+    },
+    {
+      ""lemma"": ""China"",
+      ""sense_examples"": [""the People's Republic of China, a country in East Asia"", ""porcelain or ceramic material originating from China""]
+    }
+  ]
+}",
+fever_amb15k_3688,Joan of Arc became a symbol of China.,2,2,"[""symbol"", ""china""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""symbol"",
+      ""sense_examples"": [""a person or thing that represents an idea or movement"", ""something that stands for or represents something else""]
+    },
+    {
+      ""lemma"": ""China"",
+      ""sense_examples"": [""the People's Republic of China, a country in East Asia"", ""porcelain or ceramic material made in China""]
+    }
+  ]
+}",
+fever_amb15k_3792,Planet of the Apes ran for president in 1968.,1,2,"[""apes"", ""planet""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""apes"",
+      ""sense_examples"": [""a group of primates, including chimpanzees and gorillas"", ""the title of a science fiction novel and film series""]
+    },
+    {
+      ""lemma"": ""planet"",
+      ""sense_examples"": [""a celestial body orbiting a star"", ""a hypothetical world in a work of fiction or fantasy""]
+    }
+  ]
+}",
+fever_amb15k_3792,Planet of the Apes ran for president in 1968.,2,2,"[""apes"", ""planet""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""apes"",
+      ""sense_examples"": [""a group of primates, including chimpanzees and gorillas"", ""the title of a science fiction novel and film series""]
+    },
+    {
+      ""lemma"": ""planet"",
+      ""sense_examples"": [""a celestial body that orbits around a star"", ""a place or environment where something exists or occurs""]
+    }
+  ]
+}",
+fever_amb15k_2823,Ed Decter is an American actor.,1,1,"[""actor""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""actor"",
+      ""sense_examples"": [""a person who performs in a play or movie"", ""one who acts on behalf of another""]
+    }
+  ]
+}",
+fever_amb15k_2823,Ed Decter is an American actor.,2,1,"[""actor""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""actor"",
+      ""sense_examples"": [""a person who performs in a play, film, or television show"", ""one who acts on behalf of another""]
+    }
+  ]
+}",
+fever_amb15k_2107,Richard III of England was not King of England.,1,2,"[""king"", ""england""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {""lemma"":""king"", ""sense_examples"":[""a male monarch, especially one who rules a kingdom"",""a playing card in a deck""]},
+    {""lemma"":""England"", ""sense_examples"":[""a country in Northwest Europe"",""a sport played on grass or a synthetic surface with a long curved stick and a ball""]}
+  ]
+}",
+fever_amb15k_2107,Richard III of England was not King of England.,2,2,"[""king"", ""england""]",0.2222222222222222,"{
+  ""ambiguous"":[{
+    ""lemma"":""king"",
+    ""sense_examples"":[""a male monarch, especially one who rules a kingdom"",""the playing card suit symbol""]
+  },
+  {
+    ""lemma"":""England"",
+    ""sense_examples"":[""a country in Northwest Europe"",""a region in the United States known for its English heritage""]
+  }]
+}",
+fever_amb15k_2157,Brazil was inhabited by more than one tribal nation.,1,2,"[""tribal"", ""nation""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""tribal"",
+      ""sense_examples"": [""relating to or characteristic of a tribe, especially indigenous peoples"", ""of or relating to a group with a shared culture or identity""]
+    },
+    {
+      ""lemma"": ""nation"",
+      ""sense_examples"": [""a large body of people who share a common culture, language, and history"", ""a country or state considered as an entity""]
+    }
+  ]
+}",
+fever_amb15k_2157,Brazil was inhabited by more than one tribal nation.,2,2,"[""tribal"", ""nation""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""tribal"",
+      ""sense_examples"": [""relating to or characteristic of a tribe"", ""of or relating to a system of organization""]
+    },
+    {
+      ""lemma"": ""nation"",
+      ""sense_examples"": [""a large body of people who share common customs, language, etc."", ""a group of people with a shared interest or activity""]
+    }
+  ]
+}",
+fever_amb15k_0824,Demi Moore was producing in 1997.,1,2,"[""producing"", ""demi moore""]",0.4,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""producing"",
+      ""sense_examples"": [""engaging in creative work, such as filmmaking"", ""causing something to be produced or manufactured""]
+    },
+    {
+      ""lemma"": ""Demi Moore"",
+      ""sense_examples"": [""the American actress and producer"", ""the unit of measurement for luminous intensity""]
+    }
+  ]
+}",
+fever_amb15k_0824,Demi Moore was producing in 1997.,2,2,"[""produce"", ""moor""]",0.4,"{
+""ambiguous"":[{
+""lemma"":""produce"",
+""sense_examples"":[""to bring forth or yield a product, especially in agriculture"",""to create or manufacture goods or commodities""]},
+{""lemma"":""moor"",
+""sense_examples"":[""a tract of open country with heather and scrubby vegetation"",""a person who is not a member of the nobility or gentry""]}]}",
+fever_amb15k_1421,"Foot, car, and trackless train traffic are carried across two of Goat Island's bridges.",1,4,"[""foot"", ""car"", ""trackless"", ""train""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {""lemma"":""foot"", ""sense_examples"":[""a unit of length or distance"",""the lower extremity of the human body used for walking or standing""]},
+    {""lemma"":""car"", ""sense_examples"":[""a road vehicle, typically with four wheels, powered by an internal combustion engine or electric motor"",""to move quickly and smoothly in a particular direction""]},
+    {""lemma"":""trackless"", ""sense_examples"":[""without rails or tracks"",""lacking a clear or defined path""]},
+    {""lemma"":""train"", ""sense_examples"":[""a self-propelled vehicle on rails"",""a series of connected vehicles that are linked together by being coupled at the ends""]}
+  ]
+}",
+fever_amb15k_1421,"Foot, car, and trackless train traffic are carried across two of Goat Island's bridges.",2,2,"[""foot"", ""car""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""foot"",
+      ""sense_examples"": [""the lower extremity of the leg"", ""a unit of length or distance""]
+    },
+    {
+      ""lemma"": ""car"",
+      ""sense_examples"": [""a road vehicle, typically with four wheels"", ""to carry or hold something in one's hands or arms""]
+    }
+  ]
+}",
+fever_amb15k_1175,Seth MacFarlane was unrelated to the creation of any American adult animated sitcoms.,1,1,"[""sitcom""]",0.07692307692307693,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""sitcom"",
+      ""sense_examples"": [""a television show that is primarily comedic in nature"", ""a short for situation comedy""]
+    }
+  ]
+}",
+fever_amb15k_1175,Seth MacFarlane was unrelated to the creation of any American adult animated sitcoms.,2,1,"[""sitcom""]",0.07692307692307693,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""sitcom"",
+      ""sense_examples"": [""a television show that is a comedy, especially one with a satirical or ironic tone"", ""a type of animation style used in cartoons""]
+    }
+  ]
+}",
+fever_amb15k_0828,Michael J. Fox had perfect health.,1,2,"[""health"", ""perfect""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""health"",
+      ""sense_examples"": [""a state of being free from illness or injury"", ""the condition of being physically fit""]
+    },
+    {
+      ""lemma"": ""perfect"",
+      ""sense_examples"": [""completely without fault or defect"", ""having a high level of skill or quality""]
+    }
+  ]
+}",
+fever_amb15k_0828,Michael J. Fox had perfect health.,2,2,"[""health"", ""perfect""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""health"",
+      ""sense_examples"": [""a state of being free from illness or injury"", ""the condition of being physically fit""]
+    },
+    {
+      ""lemma"": ""perfect"",
+      ""sense_examples"": [""completely without fault or defect"", ""having a high degree of skill or quality""]
+    }
+  ]
+}",
+fever_amb15k_2076,"Hungarians have several subgroups, such as the Palóc people.",1,2,"[""hungarians"", ""palóc""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""Hungarians"",
+      ""sense_examples"": [""the ethnic group native to Hungary"", ""speakers of the Hungarian language""]
+    },
+    {
+      ""lemma"": ""Palóc"",
+      ""sense_examples"": [""a subgroup of Hungarians, an ethnic group native to Hungary"", ""a village in northern Hungary""]
+    }
+  ]
+}",
+fever_amb15k_2076,"Hungarians have several subgroups, such as the Palóc people.",2,2,"[""hungarians"", ""subgroups""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""Hungarians"",
+      ""sense_examples"": [""the ethnic group native to Hungary"", ""speakers of the Hungarian language""]
+    },
+    {
+      ""lemma"": ""subgroups"",
+      ""sense_examples"": [""small groups within a larger group or organization"", ""taxonomic categories below the level of genus in biology""]
+    }
+  ]
+}",
+fever_amb15k_0178,Glee was nominated for one Emmy Award for Outstanding Original Music and Lyrics.,1,1,"[""glee""]",0.07692307692307693,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""glee"",
+      ""sense_examples"": [""a feeling of joy or triumph"", ""Glee, the American musical comedy-drama television series""]
+    }
+  ]
+}",
+fever_amb15k_0178,Glee was nominated for one Emmy Award for Outstanding Original Music and Lyrics.,2,2,"[""glee"", ""emmy""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""glee"",
+      ""sense_examples"": [""a feeling of joy or triumph"", ""Glee, the American musical comedy-drama television series""]
+    },
+    {
+      ""lemma"": ""emmy"",
+      ""sense_examples"": [""Emmy Award, a prize for excellence in television"", ""a colloquialism for an award itself""]
+    }
+  ]
+}",
+fever_amb15k_2598,Innovation is often also viewed as the application of much better solutions that meet new requirements.,1,1,"[""innovation""]",0.0625,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""innovation"",
+      ""sense_examples"": [""the introduction of new or improved products, services, or processes"", ""a creative solution to a problem""]
+    }
+  ]
+}",
+fever_amb15k_2598,Innovation is often also viewed as the application of much better solutions that meet new requirements.,2,2,"[""innovation"", ""solution""]",0.125,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""innovation"",
+      ""sense_examples"": [""the introduction of new or improved products, services, or processes"", ""the act of applying a solution to a problem""]
+    },
+    {
+      ""lemma"": ""solution"",
+      ""sense_examples"": [""a method for solving a problem or meeting a need"", ""a substance that dissolves in another liquid""]
+    }
+  ]
+}",
+fever_amb15k_2990,Oh Yeon-seo was employed with Jo Eun-byul.,1,2,"[""bank"", ""byul""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {""lemma"":""bank"", ""sense_examples"":[""a financial institution that holds deposits and lends money"",""the sloping ground beside a river or lake""]},
+    {""lemma"":""byul"", ""sense_examples"":[""a Korean given name, possibly referring to the flower 'lotus'"", ""a unit of measurement for diamonds in Korea""]}
+  ]
+}",
+fever_amb15k_2990,Oh Yeon-seo was employed with Jo Eun-byul.,2,2,"[""yeon"", ""eun""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""yeon"",
+      ""sense_examples"": [""a Korean given name"", ""a unit of measurement for land area in Korea""]
+    },
+    {
+      ""lemma"": ""eun"",
+      ""sense_examples"": [""a Korean given name"", ""a type of Buddhist monk or priest""]
+    }
+  ]
+}",
+fever_amb15k_2012,The Champ stars an actress from America.,1,2,"[""champ"", ""america""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {""lemma"":""Champ"",""sense_examples"":[""a boxing champion, especially one who has won a world title"",""the largest land mammal, Rangifer tarandus, native to the Arctic regions""]},
+    {""lemma"":""America"",""sense_examples"":[""the United States of America, a country in North America"",""the Americas, a continent comprising North and South America""]}
+  ]
+}",
+fever_amb15k_2012,The Champ stars an actress from America.,2,2,"[""champ"", ""america""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""champ"",
+      ""sense_examples"": [""a person who has won a championship or title"", ""the main event in a boxing match""]
+    },
+    {
+      ""lemma"": ""America"",
+      ""sense_examples"": [""the United States of America, a country in North America"", ""the Americas, the continents including North and South America""]
+    }
+  ]
+}",
+fever_amb15k_3623,Martin Freeman has avoided the acting profession his entire life.,1,2,"[""acting"", ""profession""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""acting"",
+      ""sense_examples"": [""the art of portraying characters on stage or screen"", ""engaging in a particular activity as a regular occupation""]
+    },
+    {
+      ""lemma"": ""profession"",
+      ""sense_examples"": [""a person's regular paid work, especially in a particular field"", ""an activity that requires specialized education and training""]
+    }
+  ]
+}",
+fever_amb15k_3623,Martin Freeman has avoided the acting profession his entire life.,2,2,"[""acting"", ""profession""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""acting"",
+      ""sense_examples"": [""the art of portraying characters on stage or screen"", ""engaging in physical activity, especially sports""]
+    },
+    {
+      ""lemma"": ""profession"",
+      ""sense_examples"": [""a person's regular occupation or job"", ""an area of expertise or skill""]
+    }
+  ]
+}",
+fever_amb15k_1287,Silicon Valley refers to the northern part of the San Francisco Bay Area.,1,2,"[""silicon"", ""valley""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""silicon"",
+      ""sense_examples"": [""a chemical element, Si, used in semiconductors"", ""the valley in California known for its tech industry""]
+    },
+    {
+      ""lemma"": ""valley"",
+      ""sense_examples"": [""a low area of land between hills or mountains"", ""an area with a high concentration of something, especially technology companies""]
+    }
+  ]
+}",
+fever_amb15k_1287,Silicon Valley refers to the northern part of the San Francisco Bay Area.,2,2,"[""silicon"", ""valley""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""silicon"",
+      ""sense_examples"": [""a chemical element, symbol Si"", ""the valley in California known for its technology industry""]
+    },
+    {
+      ""lemma"": ""valley"",
+      ""sense_examples"": [""a low area of land between hills or mountains"", ""an area with a high concentration of something, especially technology companies""]
+    }
+  ]
+}",
+fever_amb15k_1776,Ringo Starr never sang for the Beatles.,1,2,"[""beatles"", ""ringo starr""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {""lemma"":""beatles"", ""sense_examples"":[""a British rock band of the 1960s"",""the sound of a drum in music""]},
+    {""lemma"":""ringo starr"", ""sense_examples"":[""John Lennon's replacement as drummer for the Beatles"",""a solo artist and former member of the Beatles""]}
+  ]
+}",
+fever_amb15k_1776,Ringo Starr never sang for the Beatles.,2,2,"[""beatles"", ""ringo starr""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""beatles"",
+      ""sense_examples"": [""a British rock band of the 1960s"", ""to defeat or hit something forcefully""]
+    },
+    {
+      ""lemma"": ""ringo starr"",
+      ""sense_examples"": [""the drummer for the Beatles, known for his distinctive voice and solo career"", ""a type of ring that is worn on the finger""]
+    }
+  ]
+}",
+fever_amb15k_3316,Mark Zuckerberg was named Person of the Year by Time magazine.,1,1,"[""year""]",0.09090909090909091,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""year"",
+      ""sense_examples"": [""a period of 365 days, a unit of time"", ""the title given to a notable person by Time magazine""]
+    }
+  ]
+}",
+fever_amb15k_3316,Mark Zuckerberg was named Person of the Year by Time magazine.,2,2,"[""time"", ""year""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""time"",
+      ""sense_examples"": [""a measure of duration or interval"", ""Time magazine, a weekly news publication""]
+    },
+    {
+      ""lemma"": ""year"",
+      ""sense_examples"": [""a period of 365 days in the Gregorian calendar"", ""an annual award given by Time magazine to recognize an individual for their impact on the world""]
+    }
+  ]
+}",
+fever_amb15k_3845,Marie Antoinette had a child.,1,1,"[""child""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""child"",
+      ""sense_examples"": [""a young human being in the earliest stage of development"", ""a product or creation resulting from an activity""]
+    }
+  ]
+}",
+fever_amb15k_3845,Marie Antoinette had a child.,2,2,"[""child"", ""marie antoinette""]",0.4,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""child"",
+      ""sense_examples"": [""a young human being in the earliest stage of development"", ""a person who is under someone's care or supervision""]
+    },
+    {
+      ""lemma"": ""Marie Antoinette"",
+      ""sense_examples"": [""the last queen of France before the French Revolution"", ""a type of cake, often served at parties and special occasions""]
+    }
+  ]
+}",
+fever_amb15k_2838,Jennifer Grey is in a television series by Amazon Studios.,1,1,"[""grey""]",0.1,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""grey"",
+      ""sense_examples"": [""a color, typically a mixture of white and black"", ""Jennifer Grey, the American actress""]
+    }
+  ]
+}",
+fever_amb15k_2838,Jennifer Grey is in a television series by Amazon Studios.,2,2,"[""grey"", ""series""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""grey"",
+      ""sense_examples"": [""a color, typically a mixture of white and black"", ""Jennifer Grey, the American actress""]
+    },
+    {
+      ""lemma"": ""series"",
+      ""sense_examples"": [""a sequence of related events or actions"", ""a television show with multiple episodes""]
+    }
+  ]
+}",
+fever_amb15k_0275,"It's Always Sunny in Philadelphia originally aired on a channel launched on June 1, 1994.",1,1,"[""channel""]",0.07692307692307693,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""channel"",
+      ""sense_examples"": [""a television or radio broadcast network"", ""a waterway for boats to travel through""]
+    }
+  ]
+}",
+fever_amb15k_0275,"It's Always Sunny in Philadelphia originally aired on a channel launched on June 1, 1994.",2,2,"[""channel"", ""air""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""channel"",
+      ""sense_examples"": [""a television or radio broadcast station"", ""a path or route for something to flow through""]
+    },
+    {
+      ""lemma"": ""air"",
+      ""sense_examples"": [""to broadcast a program on television or radio"", ""the invisible gaseous substance surrounding the earth""]
+    }
+  ]
+}",
+fever_amb15k_1331,Mike Judge is a Catholic.,1,1,"[""catholic""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""catholic"",
+      ""sense_examples"": [""a follower of the Roman Catholic Church"", ""open-minded or tolerant""]
+    }
+  ]
+}",
+fever_amb15k_1331,Mike Judge is a Catholic.,2,1,"[""catholic""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""catholic"",
+      ""sense_examples"": [""a person who adheres to the teachings of the Roman Catholic Church"", ""relating to or characteristic of a particular group or community""]
+    }
+  ]
+}",
+fever_amb15k_1786,Ray Milland is an actor.,1,2,"[""ray"", ""milland""]",0.4,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""ray"",
+      ""sense_examples"": [""a beam of light"", ""a unit of length in physics""]
+    },
+    {
+      ""lemma"": ""milland"",
+      ""sense_examples"": [""the surname of the Welsh actor Ray Milland"", ""a machine that grinds grain or other materials""]
+    }
+  ]
+}",
+fever_amb15k_1786,Ray Milland is an actor.,2,2,"[""ray"", ""milland""]",0.4,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""ray"",
+      ""sense_examples"": [""a beam of light"", ""a unit of energy""]
+    },
+    {
+      ""lemma"": ""milland"",
+      ""sense_examples"": [""the surname of the Welsh actor Ray Milland"", ""a machine that grinds grain or other materials""]
+    }
+  ]
+}",
+fever_amb15k_3850,"Heather Watson's opponent for the WTA championship finals, singles title was Chang Kai-Chen.",1,2,"[""championship"", ""title""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {""lemma"":""championship"", ""sense_examples"":[""a competition or contest to win a prize or trophy"",""the act of holding a high rank or position""]},
+    {""lemma"":""title"", ""sense_examples"":[""the name given to someone who has won a championship or award"",""the right to hold a particular office or position""]}
+  ]
+}",
+fever_amb15k_3850,"Heather Watson's opponent for the WTA championship finals, singles title was Chang Kai-Chen.",2,2,"[""championship"", ""title""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""championship"",
+      ""sense_examples"": [""a competition or contest to win a prize or trophy"", ""the act of holding a title or position""]
+    },
+    {
+      ""lemma"": ""title"",
+      ""sense_examples"": [""a name given to something, such as a book or movie"", ""a position or rank held by someone, especially in a sport or game""]
+    }
+  ]
+}",
+fever_amb15k_1714,Ludacris barely released his album on Disturbing tha Peace and Def Jam Recordings.,1,2,"[""disturb"", ""peace""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""disturb"",
+      ""sense_examples"": [""to cause trouble or annoyance"", ""a record label founded by Jermaine Dupri""]
+    },
+    {
+      ""lemma"": ""peace"",
+      ""sense_examples"": [""a state of tranquility and quiet"", ""a hip-hop subgenre characterized by mellow beats""]
+    }
+  ]
+}",
+fever_amb15k_1714,Ludacris barely released his album on Disturbing tha Peace and Def Jam Recordings.,2,2,"[""peace"", ""disturb""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""peace"",
+      ""sense_examples"": [""a state of tranquility or quiet"", ""a record label founded by Ludacris""]
+    },
+    {
+      ""lemma"": ""disturb"",
+      ""sense_examples"": [""to break the peace or cause trouble"", ""the name of a record label, also implying disturbance""]
+    }
+  ]
+}",
+fever_amb15k_1118,Pirates of the Caribbean (film series) is a successful franchise.,1,2,"[""pirate"", ""caribbean""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""pirate"",
+      ""sense_examples"": [""a person who engages in acts of robbery or violence at sea"", ""a fan of the Pirates of the Caribbean film series""]
+    },
+    {
+      ""lemma"": ""caribbean"",
+      ""sense_examples"": [""the region of the Americas that includes the Caribbean Sea and its islands"", ""a type of sailboat or boat used for racing""]
+    }
+  ]
+}",
+fever_amb15k_1118,Pirates of the Caribbean (film series) is a successful franchise.,2,2,"[""pirate"", ""caribbean""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""pirate"",
+      ""sense_examples"": [""a person who engages in acts of robbery or violence at sea"", ""a fan of the film series""]
+    },
+    {
+      ""lemma"": ""caribbean"",
+      ""sense_examples"": [""a region of the Americas that includes the Caribbean Sea and its islands"", ""the name of a fictional ocean in the Pirates of the Caribbean franchise""]
+    }
+  ]
+}",
+fever_amb15k_2104,"UFC 216 will be held on September 9, 2017.",1,1,"[""ufc""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""ufc"",
+      ""sense_examples"": [""Ultimate Fighting Championship, a professional mixed martial arts organization"", ""Unidentified Flying Craft, a hypothetical type of extraterrestrial spacecraft""]
+    }
+  ]
+}",
+fever_amb15k_2104,"UFC 216 will be held on September 9, 2017.",2,1,"[""ufc""]",0.16666666666666666,"{""ambiguous"":[{""lemma"":""ufc"",""sense_examples"":[""Ultimate Fighting Championship, a professional mixed martial arts organization"",""United Future Coalition, a political party in New Zealand""]}]}",
+fever_amb15k_0674,Page Hamilton is American.,1,2,"[""page"", ""hamilton""]",0.5,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""page"",
+      ""sense_examples"": [""a unit of paper used for printing or writing"", ""a section of a book, document, or website""]
+    },
+    {
+      ""lemma"": ""Hamilton"",
+      ""sense_examples"": [""Alexander Hamilton, the American founding father and statesman"", ""Page Hamilton, the American musician and guitarist""]
+    }
+  ]
+}",
+fever_amb15k_0674,Page Hamilton is American.,2,2,"[""page"", ""hamilton""]",0.5,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""page"",
+      ""sense_examples"": [""a unit of paper used for printing or writing"", ""a part of a book or document""]
+    },
+    {
+      ""lemma"": ""Hamilton"",
+      ""sense_examples"": [""Alexander Hamilton, the American founding father and statesman"", ""Page Hamilton, the American musician and guitarist""]
+    }
+  ]
+}",
+fever_amb15k_0722,1918 is when Leslie Groves graduated.,1,1,"[""graduated""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""graduated"",
+      ""sense_examples"": [""completed a course of study to earn a degree"", ""passed from an earlier to a later stage in a process""]
+    }
+  ]
+}",
+fever_amb15k_0722,1918 is when Leslie Groves graduated.,2,2,"[""graduated"", ""leslie""]",0.4,"{
+  ""ambiguous"":[{
+    ""lemma"":""graduated"",
+    ""sense_examples"":[""completed a course of study or training"",""passed through a narrow opening, as in a tunnel""]
+  },
+  {
+    ""lemma"":""Leslie"",
+    ""sense_examples"":[""a given name for males, derived from the Hebrew name Eliezer"",""a type of tree (Lespedeza cuneata)""]
+  }]
+}",
+fever_amb15k_1246,Look at My Dab is by a senator.,1,2,"[""dab"", ""my dab""]",0.25,"{
+  ""ambiguous"": [
+    {""lemma"":""dab"",""sense_examples"":[""a small amount of something, especially a liquid or a substance"",""to gently touch or apply something to a surface""]},
+    {""lemma"":""My Dab"",""sense_examples"":[""a song by Snoop Dogg and Silentó, released in 2015"",""the name of a dance move popularized by the song""]}
+  ]
+}",
+fever_amb15k_1246,Look at My Dab is by a senator.,2,2,"[""dab"", ""look""]",0.25,"{
+  ""ambiguous"": [
+    {""lemma"":""dab"", ""sense_examples"":[""a small amount of something, especially a liquid"",""a dance move or style popularized by the rapper Lil Yachty""]},
+    {""lemma"":""look"", ""sense_examples"":[""to direct one's gaze at something"",""to seem or appear to be something in a particular way""]}
+  ]
+}",
+fever_amb15k_2579,A mole is used as a dam.,1,1,"[""mole""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""mole"",
+      ""sense_examples"": [""a small mammal that burrows underground"", ""a barrier constructed to impede or block the flow of water""]
+    }
+  ]
+}",
+fever_amb15k_2579,A mole is used as a dam.,2,1,"[""mole""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""mole"",
+      ""sense_examples"": [""a small mammal that burrows in soil"", ""a device or structure built to block or divert water flow""]
+    }
+  ]
+}",
+fever_amb15k_0578,"Lee Child is known also by James Grant, his legal name.",1,2,"[""name"", ""legal""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {""lemma"":""name"", ""sense_examples"":[""a label or term given to a person or thing"",""the legal designation of an individual as recorded in official documents""]},
+    {""lemma"":""legal"", ""sense_examples"":[""conforming to the law, or authorized by it"",""relating to the law, especially in a formal sense""]}
+  ]
+}",
+fever_amb15k_0578,"Lee Child is known also by James Grant, his legal name.",2,2,"[""name"", ""legal""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""name"",
+      ""sense_examples"": [""a label or identifier for a person or thing"", ""the quality of being well-known or famous""]
+    },
+    {
+      ""lemma"": ""legal"",
+      ""sense_examples"": [""relating to law or the legal system"", ""approved by or in accordance with law""]
+    }
+  ]
+}",
+fever_amb15k_1261,Edgar Award honors the best in mystery fiction.,1,2,"[""award"", ""edgar""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""award"",
+      ""sense_examples"": [""a prize or honor given for achievement"", ""the act of giving something as a gift""]
+    },
+    {
+      ""lemma"": ""edgar"",
+      ""sense_examples"": [""Edgar Allan Poe, the American writer and poet"", ""The Edgar Award, an annual award in mystery fiction""]
+    }
+  ]
+}",
+fever_amb15k_1261,Edgar Award honors the best in mystery fiction.,2,2,"[""award"", ""mystery""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""award"",
+      ""sense_examples"": [""a prize or honor given for achievement"", ""the act of giving something to someone as a sign of appreciation""]
+    },
+    {
+      ""lemma"": ""mystery"",
+      ""sense_examples"": [""a type of fiction that involves solving a puzzle or crime"", ""something difficult to understand or explain""]
+    }
+  ]
+}",
+fever_amb15k_1670,Yves Saint Laurent was celebrated in 1961.,1,1,"[""yves saint laurent""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""yves saint laurent"",
+      ""sense_examples"": [""a French fashion designer"", ""the name of a perfume""]
+    }
+  ]
+}",
+fever_amb15k_1670,Yves Saint Laurent was celebrated in 1961.,2,2,"[""yves"", ""saint""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""yves"",
+      ""sense_examples"": [""a given name, typically masculine"", ""a French fashion designer""]
+    },
+    {
+      ""lemma"": ""saint"",
+      ""sense_examples"": [""a person of great devotion or piety"", ""an adjective used to describe something as holy or sacred""]
+    }
+  ]
+}",
+fever_amb15k_1744,Istanbul is located on the only strip of fertile land between the Black Sea and the Mediterranean Sea.,1,2,"[""strip"", ""land""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""strip"",
+      ""sense_examples"": [""a narrow band or area of something"", ""a long, thin piece of fabric""]
+    },
+    {
+      ""lemma"": ""land"",
+      ""sense_examples"": [""the solid part of the Earth's surface"", ""fertile soil suitable for growing crops""]
+    }
+  ]
+}",
+fever_amb15k_1744,Istanbul is located on the only strip of fertile land between the Black Sea and the Mediterranean Sea.,2,2,"[""strip"", ""land""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""strip"",
+      ""sense_examples"": [""a narrow band or area of something"", ""a long, thin piece of fabric""]
+    },
+    {
+      ""lemma"": ""land"",
+      ""sense_examples"": [""the solid part of the Earth's surface"", ""fertile soil suitable for growing crops""]
+    }
+  ]
+}",
+fever_amb15k_0588,"Carrie Fisher was incapable of being an actor, writer, or humorist.",1,2,"[""actor"", ""writer""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""actor"",
+      ""sense_examples"": [""a person who performs in a play or movie"", ""one who acts on behalf of another""]
+    },
+    {
+      ""lemma"": ""writer"",
+      ""sense_examples"": [""a person who creates written content, such as books or articles"", ""one who writes checks or drafts documents""]
+    }
+  ]
+}",
+fever_amb15k_0588,"Carrie Fisher was incapable of being an actor, writer, or humorist.",2,2,"[""actor"", ""writer""]",0.18181818181818182,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""actor"",
+      ""sense_examples"": [""a person who performs in a play, film, or television show"", ""one who acts on behalf of another""]
+    },
+    {
+      ""lemma"": ""writer"",
+      ""sense_examples"": [""a person who creates written content, such as books or articles"", ""one who writes or draws something, especially with a pen or pencil""]
+    }
+  ]
+}",
+fever_amb15k_3294,The Prestige features Scarlett Johansson.,1,2,"[""prestige"", ""scarlett johansson""]",0.4,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""prestige"",
+      ""sense_examples"": [""a high social status or respect"", ""a magic show or illusion""]
+    },
+    {
+      ""lemma"": ""scarlett johansson"",
+      ""sense_examples"": [""the American actress known for her roles in Lost in Translation and Black Widow"", ""the English surname, possibly derived from the Old English word 'scaret' meaning 'clearing'""]
+    }
+  ]
+}",
+fever_amb15k_3294,The Prestige features Scarlett Johansson.,2,2,"[""prestige"", ""scarlett""]",0.4,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""prestige"",
+      ""sense_examples"": [""a high social status or respect"", ""The Prestige, a 2006 film directed by Christopher Nolan""]
+    },
+    {
+      ""lemma"": ""scarlett"",
+      ""sense_examples"": [""Scarlett Johansson, the American actress"", ""a reddish-brown color""]
+    }
+  ]
+}",
+fever_amb15k_3049,Frank Sinatra received an Academy Award for the film From Here to Eternity.,1,2,"[""award"", ""film""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""award"",
+      ""sense_examples"": [""a prize or honor given for achievement"", ""the act of giving something as a gift""]
+    },
+    {
+      ""lemma"": ""film"",
+      ""sense_examples"": [""a series of moving images, typically with sound, shown in a cinema or on television"", ""a thin layer of material applied to a surface""]
+    }
+  ]
+}",
+fever_amb15k_3049,Frank Sinatra received an Academy Award for the film From Here to Eternity.,2,2,"[""award"", ""film""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""award"",
+      ""sense_examples"": [""a prize or honor given for achievement"", ""the act of giving something as a gift""]
+    },
+    {
+      ""lemma"": ""film"",
+      ""sense_examples"": [""a series of moving images, typically with sound, shown in a cinema or on television"", ""a thin layer of material applied to a surface""]
+    }
+  ]
+}",
+fever_amb15k_3511,U2 released the album All That You Can't Leave Behind in May of 2000.,1,2,"[""all"", ""behind""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""all"",
+      ""sense_examples"": [""the entire amount or extent of something"", ""a preposition indicating totality""]
+    },
+    {
+      ""lemma"": ""behind"",
+      ""sense_examples"": [""in a position at the back of something"", ""past in time, earlier than now""]
+    }
+  ]
+}",
+fever_amb15k_3511,U2 released the album All That You Can't Leave Behind in May of 2000.,2,2,"[""all"", ""leave""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""all"",
+      ""sense_examples"": [""the whole amount or extent of something"", ""a preposition indicating inclusion or totality""]
+    },
+    {
+      ""lemma"": ""leave"",
+      ""sense_examples"": [""to go away from a place, often temporarily"", ""to allow someone to do something or be somewhere""]
+    }
+  ]
+}",
+fever_amb15k_3325,"Keith Urban has assembled one team called ""John Cougar, John Deere, John 3:16.",1,2,"[""john"", ""cougar""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""john"",
+      ""sense_examples"": [""a male given name"", ""the title of Jesus Christ in the Bible""]
+    },
+    {
+      ""lemma"": ""cougar"",
+      ""sense_examples"": [""a large cat native to the Americas, also known as a puma or mountain lion"", ""a brand of lawn and garden equipment""]
+    }
+  ]
+}",
+fever_amb15k_3325,"Keith Urban has assembled one team called ""John Cougar, John Deere, John 3:16.",2,2,"[""john"", ""cougar""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""john"",
+      ""sense_examples"": [""a male given name"", ""the title of a song by John Mellencamp""]
+    },
+    {
+      ""lemma"": ""cougar"",
+      ""sense_examples"": [""a large cat native to the Americas"", ""a brand of lawn and garden equipment""]
+    }
+  ]
+}",
+fever_amb15k_0281,Colombiana was released in 2001.,1,1,"[""colombiana""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""colombiana"",
+      ""sense_examples"": [""a type of coffee"", ""a Colombian woman or person from Colombia""]
+    }
+  ]
+}",
+fever_amb15k_0281,Colombiana was released in 2001.,2,2,"[""colombiana"", ""released""]",0.5,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""colombiana"",
+      ""sense_examples"": [""a type of coffee"", ""a Colombian woman or person from Colombia""]
+    },
+    {
+      ""lemma"": ""released"",
+      ""sense_examples"": [""made publicly available, such as a movie or product"", ""let go or allowed to move freely""]
+    }
+  ]
+}",
+fever_amb15k_2998,"Shakira was born on February 2, 1977.",1,1,"[""shakira""]",0.2,"{""ambiguous"":[{""lemma"":""shakira"",""sense_examples"":[""a Colombian singer-songwriter known for her music and dance moves"",""the Spanish word for 'thank you'""]}]}",
+fever_amb15k_2998,"Shakira was born on February 2, 1977.",2,1,"[""shakira""]",0.2,"{""ambiguous"":[{""lemma"":""shakira"",""sense_examples"":[""the Colombian singer-songwriter Shakira Isabel Mebarak Ripoll"",""a type of musical term or rhythmic pattern""]}]}",
+fever_amb15k_3444,Desperate Housewives was written by Matthew Weiner.,1,1,"[""housewife""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""housewife"",
+      ""sense_examples"": [""a woman who manages a household, often in addition to working outside the home"", ""the main female character in a TV show or movie""]
+    }
+  ]
+}",
+fever_amb15k_3444,Desperate Housewives was written by Matthew Weiner.,2,2,"[""house"", ""weiner""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""house"",
+      ""sense_examples"": [""a building for human habitation"", ""the main building of a university or college""]
+    },
+    {
+      ""lemma"": ""weiner"",
+      ""sense_examples"": [""Matthew Weiner, the American television writer and producer"", ""a type of sausage made from meat""]
+    }
+  ]
+}",
+fever_amb15k_2206,That '70s Show is an American sitcom.,1,1,"[""show""]",0.14285714285714285,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""show"",
+      ""sense_examples"": [""a performance or exhibition of music, dance, etc."", ""an episode of a television series""]
+    }
+  ]
+}",
+fever_amb15k_2206,That '70s Show is an American sitcom.,2,2,"[""show"", ""sitcom""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""show"",
+      ""sense_examples"": [""a performance or exhibition of music, dance, etc."", ""an episode of a television series""]
+    },
+    {
+      ""lemma"": ""sitcom"",
+      ""sense_examples"": [""a type of comedy television show"", ""a short comedic performance or sketch""]
+    }
+  ]
+}",
+fever_amb15k_2770,Edgar Wright is American.,1,1,"[""american""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""American"",
+      ""sense_examples"": [""relating to or characteristic of the United States"", ""a person from the United States""]
+    }
+  ]
+}",
+fever_amb15k_2770,Edgar Wright is American.,2,2,"[""american"", ""wright""]",0.5,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""american"",
+      ""sense_examples"": [""relating to or characteristic of the United States or its people"", ""made in the USA, often used as a label on imported goods""]
+    },
+    {
+      ""lemma"": ""wright"",
+      ""sense_examples"": [""a person who builds or repairs aircraft or spacecraft"", ""Edgar Wright, the British film director""]
+    }
+  ]
+}",
+fever_amb15k_2541,Halle Berry is a spokesmodel for beauty products.,1,2,"[""beauty"", ""spokesmodel""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""beauty"",
+      ""sense_examples"": [""a quality of being attractive or pleasing to look at"", ""products used to enhance one's physical appearance""]
+    },
+    {
+      ""lemma"": ""spokesmodel"",
+      ""sense_examples"": [""a person who represents a brand in advertising, typically an attractive model"", ""in general, any person who speaks on behalf of something""]
+    }
+  ]
+}",
+fever_amb15k_2541,Halle Berry is a spokesmodel for beauty products.,2,2,"[""beauty"", ""spokesmodel""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""beauty"",
+      ""sense_examples"": [""a quality of being attractive or pleasing to look at"", ""the industry that produces cosmetics, skincare, and fragrances""]
+    },
+    {
+      ""lemma"": ""spokesmodel"",
+      ""sense_examples"": [""a person who represents a brand in advertising, often an influencer or celebrity"", ""a model who speaks on behalf of a company or product""]
+    }
+  ]
+}",
+fever_amb15k_0539,Miley Cyrus's fifth album is called The Wall.,1,1,"[""wall""]",0.125,"{
+  ""ambiguous"": [
+    {""lemma"":""wall"",
+      ""sense_examples"":[""a continuous vertical brick or stone structure"",""the title of a music album by Miley Cyrus""]
+    }
+  ]
+}",
+fever_amb15k_0539,Miley Cyrus's fifth album is called The Wall.,2,1,"[""wall""]",0.125,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""wall"",
+      ""sense_examples"": [""a continuous vertical brick or stone structure built to enclose an area"", ""the album by Miley Cyrus, released in 2020""]
+    }
+  ]
+}",
+fever_amb15k_3113,Part of the Bible was written by early Christians.,1,2,"[""part"", ""bible""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""part"",
+      ""sense_examples"": [""a portion or share of something"", ""one of several connected things""]
+    },
+    {
+      ""lemma"": ""bible"",
+      ""sense_examples"": [""the sacred scripture of Christianity, consisting of the Old and New Testaments"", ""any book that is considered authoritative in a particular field or activity""]
+    }
+  ]
+}",
+fever_amb15k_3113,Part of the Bible was written by early Christians.,2,2,"[""part"", ""bible""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""part"",
+      ""sense_examples"": [""a portion or share of something"", ""a division or section of a larger whole""]
+    },
+    {
+      ""lemma"": ""bible"",
+      ""sense_examples"": [""the sacred scripture of Christianity, consisting of the Old and New Testaments"", ""any book or collection of books that is considered authoritative or sacred""]
+    }
+  ]
+}",
+fever_amb15k_3808,Vedic Sanskrit is the language of texts compiled in the 2nd and 1st millennia BCE.,1,2,"[""language"", ""text""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""language"",
+      ""sense_examples"": [""a system of communication used by humans, including spoken and written forms"", ""the ability to communicate or express oneself""]
+    },
+    {
+      ""lemma"": ""text"",
+      ""sense_examples"": [""written or printed matter, especially a book or document"", ""a passage or section of writing""]
+    }
+  ]
+}",
+fever_amb15k_3808,Vedic Sanskrit is the language of texts compiled in the 2nd and 1st millennia BCE.,2,2,"[""language"", ""text""]",0.13333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""language"",
+      ""sense_examples"": [""a means of communication, such as English or French"", ""the vocabulary and grammar used by a particular group""]
+    },
+    {
+      ""lemma"": ""text"",
+      ""sense_examples"": [""written or printed matter, especially books or documents"", ""a passage or section of writing""]
+    }
+  ]
+}",
+fever_amb15k_2789,Iris Murdoch was born in 1919.,1,1,"[""iris""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""iris"",
+      ""sense_examples"": [""a type of flowering plant"", ""the colored part of an eye""]
+    }
+  ]
+}",
+fever_amb15k_2789,Iris Murdoch was born in 1919.,2,1,"[""iris""]",0.2,"{""ambiguous"":[{""lemma"":""iris"",""sense_examples"":[""a type of flowering plant, often used as a symbol of faith, hope, or wisdom"",""the anatomical part surrounding the eye that controls the size of the pupil""]}]}",
+fever_amb15k_0426,Serbia is a European country.,1,1,"[""serbia""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""serbia"",
+      ""sense_examples"": [""a republic in Southeastern Europe"", ""a type of fabric or textile""]
+    }
+  ]
+}",
+fever_amb15k_0426,Serbia is a European country.,2,2,"[""serbia"", ""country""]",0.4,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""serbia"",
+      ""sense_examples"": [""a republic in Southeastern Europe"", ""a type of fabric or textile""]
+    },
+    {
+      ""lemma"": ""country"",
+      ""sense_examples"": [""a nation with its own government and borders"", ""an area of land with a particular characteristic or feature""]
+    }
+  ]
+}",
+fever_amb15k_3930,See You on the Other Side was involved with the production team of The Matrix in 2000.,1,2,"[""matrix"", ""side""]",0.125,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""matrix"",
+      ""sense_examples"": [""a mathematical concept used to describe spatial relationships"", ""the production team behind a film or project""]
+    },
+    {
+      ""lemma"": ""side"",
+      ""sense_examples"": [""one of two or more parts into which something is divided"", ""an aspect or viewpoint of an issue""]
+    }
+  ]
+}",
+fever_amb15k_3930,See You on the Other Side was involved with the production team of The Matrix in 2000.,2,2,"[""side"", ""matrix""]",0.125,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""side"",
+      ""sense_examples"": [""a surface or area adjacent to another"", ""the opposite or further part of something""]
+    },
+    {
+      ""lemma"": ""matrix"",
+      ""sense_examples"": [""a mathematical concept used in linear algebra and differential equations"", ""a science fiction film trilogy directed by the Wachowskis""]
+    }
+  ]
+}",
+fever_amb15k_1404,Heartlight was Diamond's eighth and final top 5 hit.,1,2,"[""heart"", ""diamond""]",0.25,"{
+  ""ambiguous"": [
+    {""lemma"":""heart"", ""sense_examples"":[""the central part of a human or animal body, pumping blood"",""a feeling of deep affection or love for someone or something""]},
+    {""lemma"":""diamond"", ""sense_examples"":[""a precious stone, typically colorless and transparent"",""a person who is exceptionally skilled at a particular activity or sport""]}
+  ]
+}",
+fever_amb15k_1404,Heartlight was Diamond's eighth and final top 5 hit.,2,2,"[""heart"", ""diamond""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""heart"",
+      ""sense_examples"": [""a symbol of love or affection"", ""the central part of a musical chord""]
+    },
+    {
+      ""lemma"": ""diamond"",
+      ""sense_examples"": [""a precious stone, especially one used in jewelry"", ""a top-level domain name on the internet""]
+    }
+  ]
+}",
+fever_amb15k_3448,"The norovirus is associated with 906,000 outpatient visits in industrialized countries.",1,1,"[""norovirus""]",0.1,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""norovirus"",
+      ""sense_examples"": [""a highly contagious virus causing gastrointestinal illness"", ""a type of virus associated with outbreaks in healthcare settings""]
+    }
+  ]
+}",
+fever_amb15k_3448,"The norovirus is associated with 906,000 outpatient visits in industrialized countries.",2,2,"[""norovirus"", ""industrialized""]",0.2,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""norovirus"",
+      ""sense_examples"": [""a highly contagious virus that causes gastrointestinal illness"", ""a type of virus associated with outbreaks in industrial or institutional settings""]
+    },
+    {
+      ""lemma"": ""industrialized"",
+      ""sense_examples"": [""having a strong economy based on industry and manufacturing"", ""characterized by the use of machines and factories to produce goods""]
+    }
+  ]
+}",
+fever_amb15k_2725,Islam is the second-largest religion in the world.,1,1,"[""islam""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""islam"",
+      ""sense_examples"": [""a major monotheistic Abrahamic religion based on the teachings of Muhammad"", ""a type of foam or froth, especially one that forms on beer""]
+    }
+  ]
+}",
+fever_amb15k_2725,Islam is the second-largest religion in the world.,2,1,"[""islam""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""islam"",
+      ""sense_examples"": [""a major monotheistic Abrahamic religion"",""a type of fabric or textile""]
+    }
+  ]
+}",
+fever_amb15k_3260,Margaret Brown goes by another name Lisa.,1,2,"[""brown"", ""lisa""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {""lemma"":""Brown"", ""sense_examples"":[""the surname of Margaret Brown, also known as the 'Unsinkable Molly Brown'"", ""a type of horse leather""]},
+    {""lemma"":""Lisa"", ""sense_examples"":[""a given or assumed name, especially one that is different from a person's real name"", ""a female given name""]}
+  ]
+}",
+fever_amb15k_3260,Margaret Brown goes by another name Lisa.,2,2,"[""brown"", ""margaret""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""brown"",
+      ""sense_examples"": [""a common color, often associated with earth tones"", ""the surname of Margaret Brown""]
+    },
+    {
+      ""lemma"": ""margaret"",
+      ""sense_examples"": [""a given name for females"", ""Margaret Thatcher, the former Prime Minister of the United Kingdom""]
+    }
+  ]
+}",
+fever_amb15k_0781,Frank Sinatra was an artist.,1,2,"[""artist"", ""sinatra""]",0.4,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""artist"",
+      ""sense_examples"": [""a person who creates art, such as painting or sculpture"", ""a skilled performer in music, dance, or theater""]
+    },
+    {
+      ""lemma"": ""sinatra"",
+      ""sense_examples"": [""Frank Sinatra, the American singer and actor"", ""Sinatra, a type of cocktail made with gin and bitters""]
+    }
+  ]
+}",
+fever_amb15k_0781,Frank Sinatra was an artist.,2,2,"[""artist"", ""sinatra""]",0.4,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""artist"",
+      ""sense_examples"": [""a person who creates art, such as a painter or sculptor"", ""a skilled performer in music, dance, or theater""]
+    },
+    {
+      ""lemma"": ""sinatra"",
+      ""sense_examples"": [""Frank Sinatra, the American singer and actor"", ""Sinatra, a type of cocktail made with gin, sweet vermouth, and bitters""]
+    }
+  ]
+}",
+fever_amb15k_0042,Keith Urban was born in China.,1,2,"[""urban"", ""china""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""urban"",
+      ""sense_examples"": [""a city or town, especially a large one"", ""relating to cities or towns""]
+    },
+    {
+      ""lemma"": ""China"",
+      ""sense_examples"": [""the People's Republic of China, a country in East Asia"", ""a type of porcelain originating from China""]
+    }
+  ]
+}",
+fever_amb15k_0042,Keith Urban was born in China.,2,2,"[""urban"", ""china""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""urban"",
+      ""sense_examples"": [""a city or town, especially a large one"", ""relating to cities or towns""]
+    },
+    {
+      ""lemma"": ""China"",
+      ""sense_examples"": [""the People's Republic of China, a country in East Asia"", ""a type of porcelain originating from China""]
+    }
+  ]
+}",
+fever_amb15k_1533,Vince Vaughn appeared in the 1993 sports film Rudy.,1,2,"[""film"", ""sports""]",0.25,"{
+  ""ambiguous"": [
+    {""lemma"":""film"", ""sense_examples"":[""a work of fiction produced by the sequential images on film or video, especially one intended for mass audiences"",""a thin layer of material applied to a surface""]},
+    {""lemma"":""sports"", ""sense_examples"":[""physical activities and games requiring physical exertion and skill"",""an activity involving physical exercise and competition""]}
+  ]
+}",
+fever_amb15k_1533,Vince Vaughn appeared in the 1993 sports film Rudy.,2,2,"[""sports"", ""film""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""sports"",
+      ""sense_examples"": [""a person's physical or mental abilities, used for competition or exercise"", ""a particular type of game or activity""]
+    },
+    {
+      ""lemma"": ""film"",
+      ""sense_examples"": [""a series of moving images shown in a cinema or on television"", ""to treat or process something, especially metal, using heat and pressure""]
+    }
+  ]
+}",
+fever_amb15k_1178,Venus orbits the Moon.,1,2,"[""orbit"", ""venus""]",0.5,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""orbit"",
+      ""sense_examples"": [""a path that an object follows around a larger body, such as a planet or star"", ""to move in a circular motion around something""]
+    },
+    {
+      ""lemma"": ""Venus"",
+      ""sense_examples"": [""the second planet from the Sun in our solar system"", ""a brand of cosmetics and beauty products""]
+    }
+  ]
+}",
+fever_amb15k_1178,Venus orbits the Moon.,2,2,"[""orbit"", ""moon""]",0.5,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""orbit"",
+      ""sense_examples"": [""a path or course that an object follows as it revolves around a central point"", ""to move in a circular motion around something""]
+    },
+    {
+      ""lemma"": ""Moon"",
+      ""sense_examples"": [""the natural satellite of Earth"", ""one month's period of time""]
+    }
+  ]
+}",
+fever_amb15k_1564,Anushka Sharma is a winner of a Filmfare Award.,1,1,"[""filmfare""]",0.1111111111111111,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""Filmfare"",
+      ""sense_examples"": [""an Indian weekly magazine that covers Bollywood news"", ""a South Asian film award ceremony""]
+    }
+  ]
+}",
+fever_amb15k_1564,Anushka Sharma is a winner of a Filmfare Award.,2,2,"[""film"", ""award""]",0.2222222222222222,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""film"",
+      ""sense_examples"": [""a motion picture"", ""a strip of photographic film""]
+    },
+    {
+      ""lemma"": ""award"",
+      ""sense_examples"": [""a prize or honor given for achievement"", ""a ceremonial presentation of a prize or honor""]
+    }
+  ]
+}",
+fever_amb15k_3101,Spiders are insects.,1,1,"[""spider""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""spider"",
+      ""sense_examples"": [""a type of arachnid that weaves webs"", ""a person who secretly watches or follows someone""]
+    }
+  ]
+}",
+fever_amb15k_3101,Spiders are insects.,2,2,"[""spider"", ""insect""]",0.6666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""spider"",
+      ""sense_examples"": [""a type of arachnid that weaves webs"", ""a person who skillfully navigates complex situations""]
+    },
+    {
+      ""lemma"": ""insect"",
+      ""sense_examples"": [""a class of invertebrate animals with a hard exoskeleton and six legs"", ""a small or insignificant problem""]
+    }
+  ]
+}",
+fever_amb15k_0544,Michael Jackson erased Scream.,1,2,"[""scream"", ""erased""]",0.5,"{
+  ""ambiguous"": [
+    {""lemma"":""scream"", ""sense_examples"":[""a loud, high-pitched sound made by a person or animal"",""the title of a song by Michael Jackson""]},
+    {""lemma"":""erased"", ""sense_examples"":[""to remove or delete something completely"",""(music) to record over (a track)"" ]}
+  ]
+}",
+fever_amb15k_0544,Michael Jackson erased Scream.,2,1,"[""scream""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""scream"",
+      ""sense_examples"": [""a loud, high-pitched sound"", ""the 1995 album by Michael Jackson""]
+    }
+  ]
+}",
+fever_amb15k_0628,Kurt Sutter created a series for FX.,1,2,"[""series"", ""fx""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {""lemma"":""series"", ""sense_examples"":[""a sequence of related events or actions"",""a television show consisting of multiple episodes""]},
+    {""lemma"":""FX"", ""sense_examples"":[""a US cable network that airs TV shows and movies"",""the abbreviation for the chemical symbol for fluorine, a chemical element""]}
+  ]
+}",
+fever_amb15k_0628,Kurt Sutter created a series for FX.,2,2,"[""series"", ""fx""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""series"",
+      ""sense_examples"": [""a sequence of related events or actions"", ""a television show or program""]
+    },
+    {
+      ""lemma"": ""FX"",
+      ""sense_examples"": [""a US cable network that airs TV shows and movies"", ""the abbreviation for 'factors' in chemistry, physics, etc.""]
+    }
+  ]
+}",
+fever_amb15k_0913,50 Cent was ranked behind Eminem and Nelly for best rapper by Billboard in 2011.,1,2,"[""cent"", ""rapper""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {""lemma"":""cent"", ""sense_examples"":[""a unit of currency, equal to one hundredth of a dollar"",""a person who is the main performer or star of a show or event""]},
+    {""lemma"":""rapper"", ""sense_examples"":[""a musician who performs rap music"",""a person who talks quickly and continuously about something""]}
+  ]
+}",
+fever_amb15k_0913,50 Cent was ranked behind Eminem and Nelly for best rapper by Billboard in 2011.,2,2,"[""cent"", ""billboard""]",0.15384615384615385,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""cent"",
+      ""sense_examples"": [""a unit of currency, equal to one hundredth of a dollar"", ""the artist formerly known as Curtis Jackson""]
+    },
+    {
+      ""lemma"": ""billboard"",
+      ""sense_examples"": [""a large outdoor display for advertising"", ""Billboard magazine, which ranks music charts and reviews albums""]
+    }
+  ]
+}",
+fever_amb15k_1468,Southport is 14.8 miles southwest of Preston.,1,2,"[""south"", ""preston""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""south"",
+      ""sense_examples"": [""direction or location in the southern part of something"", ""southern region of England""]
+    },
+    {
+      ""lemma"": ""Preston"",
+      ""sense_examples"": [""city and unitary authority in Lancashire, England"", ""other places with the name Preston""]
+    }
+  ]
+}",
+fever_amb15k_1468,Southport is 14.8 miles southwest of Preston.,2,2,"[""south"", ""west""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""south"",
+      ""sense_examples"": [""direction or location in the southern part of a region"", ""toward the south""]
+    },
+    {
+      ""lemma"": ""west"",
+      ""sense_examples"": [""direction or location in the western part of a region"", ""toward the west""]
+    }
+  ]
+}",
+fever_amb15k_3565,Maynard James Keenan owns an Airbus A340.,1,3,"[""airbus"", ""keenan"", ""maynard""]",0.42857142857142855,"{
+  ""ambiguous"": [
+    {""lemma"":""airbus"", ""sense_examples"":[""a European multinational corporation that designs and manufactures aircraft"",""the name of a specific type of large commercial airliner""]},
+    {""lemma"":""keenan"", ""sense_examples"":[""Maynard James Keenan, the American musician and songwriter"",""an Irish surname""]},
+    {""lemma"":""maynard"", ""sense_examples"":[""James Maynard Keenan, the American musician and songwriter"",""a given name for males in English-speaking countries""]}
+  ]
+}",
+fever_amb15k_3565,Maynard James Keenan owns an Airbus A340.,2,2,"[""airbus"", ""keenan""]",0.2857142857142857,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""airbus"",
+      ""sense_examples"": [""a European multinational corporation that designs, manufactures, and delivers aircraft"", ""a type of aircraft""]
+    },
+    {
+      ""lemma"": ""keenan"",
+      ""sense_examples"": [""Maynard James Keenan, the American musician"", ""a surname of Irish origin""]
+    }
+  ]
+}",
+fever_amb15k_1983,Shingles affects those over 65 less severely.,1,1,"[""shingles""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""shingles"",
+      ""sense_examples"": [""a type of skin rash caused by the varicella-zoster virus"", ""a type of roof covering made from overlapping tiles""]
+    }
+  ]
+}",
+fever_amb15k_1983,Shingles affects those over 65 less severely.,2,1,"[""shingles""]",0.16666666666666666,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""shingles"",
+      ""sense_examples"": [""a type of skin rash caused by the varicella-zoster virus"", ""a type of roofing material""]
+    }
+  ]
+}",
+fever_amb15k_3873,Julius Caesar was handed further power.,1,2,"[""power"", ""hand""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""power"",
+      ""sense_examples"": [""the ability to influence or control others"", ""a position of authority or command""]
+    },
+    {
+      ""lemma"": ""hand"",
+      ""sense_examples"": [""to give something to someone"", ""a part of the human body""]
+    }
+  ]
+}",
+fever_amb15k_3873,Julius Caesar was handed further power.,2,2,"[""power"", ""caesar""]",0.3333333333333333,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""power"",
+      ""sense_examples"": [""the ability or capacity to do something"", ""a position of authority or influence""]
+    },
+    {
+      ""lemma"": ""Caesar"",
+      ""sense_examples"": [""Gaius Julius Caesar, the Roman general and statesman"", ""caesarean section, a surgical procedure for delivering a baby""]
+    }
+  ]
+}",
+fever_amb15k_1757,Miranda Cosgrove is American.,1,2,"[""american"", ""miranda cosgrove""]",0.5,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""american"",
+      ""sense_examples"": [""relating to or characteristic of the United States"", ""of or relating to a person from the Americas""]
+    },
+    {
+      ""lemma"": ""miranda cosgrove"",
+      ""sense_examples"": [""the American actress and singer, best known for her role in iCarly"", ""a given name for girls""]
+    }
+  ]
+}",
+fever_amb15k_1757,Miranda Cosgrove is American.,2,2,"[""american"", ""miranda cosgrove""]",0.5,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""american"",
+      ""sense_examples"": [""relating to or characteristic of the United States or its people"", ""made in the USA, often used as a marketing term""]
+    },
+    {
+      ""lemma"": ""miranda cosgrove"",
+      ""sense_examples"": [""the American actress and singer, best known for her role in iCarly"", ""a given name, possibly referring to Miranda Cosgrove's nationality or ethnicity""]
+    }
+  ]
+}",
+fever_amb15k_1370,Queen Latifah has appeared in the film Hairspray.,1,2,"[""queen"", ""latifah""]",0.25,"{
+  ""ambiguous"": [
+    {""lemma"":""queen"", ""sense_examples"":[""a monarch or sovereign ruler"",""a woman who is considered to be of high social status or authority due to her intelligence, beauty, or accomplishments""]},
+    {""lemma"":""latifah"", ""sense_examples"":[""Queen Latifah, the American rapper and actress"",""Latifah, a given name of Arabic origin meaning 'abundance' or 'generosity'""]}
+  ]
+}",
+fever_amb15k_1370,Queen Latifah has appeared in the film Hairspray.,2,2,"[""queen"", ""hairspray""]",0.25,"{
+  ""ambiguous"": [
+    {
+      ""lemma"": ""queen"",
+      ""sense_examples"": [""a female monarch or ruler"", ""the head of a chess piece""]
+    },
+    {
+      ""lemma"": ""hairspray"",
+      ""sense_examples"": [""a type of hair styling product"", ""a 2007 musical comedy film directed by Adam Shankman""]
+    }
+  ]
+}",

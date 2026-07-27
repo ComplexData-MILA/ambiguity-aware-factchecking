@@ -1,0 +1,22 @@
+{
+  "geographic_underspecification": {
+    "metric": "geographic_underspecification",
+    "n_claims_complete": 100,
+    "n_rows_with_errors": 0,
+    "correlations_vs_variant_1": {
+      "variant_1_vs_variant_2": 0.8148440743319766,
+      "variant_1_vs_variant_3": 0.5143495792841866
+    },
+    "icc_2_1": 0.6841035768788206
+  },
+  "temporal_underspecification": {
+    "metric": "temporal_underspecification",
+    "n_claims_complete": 100,
+    "n_rows_with_errors": 0,
+    "correlations_vs_variant_1": {
+      "variant_1_vs_variant_2": 0.7117423049635071,
+      "variant_1_vs_variant_3": 0.7508051473595723
+    },
+    "icc_2_1": 0.7074212397114938
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "n_claims": 100,
+  "n_compliant": 50,
+  "n_mutated": 50,
+  "n_rows_with_errors": 0,
+  "fleiss_kappa_all_3_variants": 1.0,
+  "per_variant_accuracy_vs_ground_truth": {
+    "1": 0.96,
+    "2": 0.96,
+    "3": 0.96
+  },
+  "per_variant_true_negative_rate_on_compliant": {
+    "1": 0.94,
+    "2": 0.94,
+    "3": 0.94
+  },
+  "per_variant_true_positive_rate_on_mutated": {
+    "1": 0.98,
+    "2": 0.98,
+    "3": 0.98
+  },
+  "variant_key": {
+    "1": "true original v1 (superseded)",
+    "2": "reword A (word-level only)",
+    "3": "reword B (word-level only) -- now production"
+  }
+}

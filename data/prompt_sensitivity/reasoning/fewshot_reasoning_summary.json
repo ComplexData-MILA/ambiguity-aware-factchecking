@@ -1,0 +1,23 @@
+{
+  "temporal_reasoning_failure": {
+    "metric": "temporal_reasoning_failure",
+    "n_claims_complete": 100,
+    "n_rows_with_errors": 0,
+    "pct_unanimous": 0.8,
+    "fleiss_kappa": 0.7316156736446592
+  },
+  "evidence_reasoning_failure": {
+    "metric": "evidence_reasoning_failure",
+    "n_claims_complete": 100,
+    "n_rows_with_errors": 0,
+    "pct_unanimous": 0.7,
+    "fleiss_kappa": 0.5833333333333334
+  },
+  "ambiguity_awareness_failure": {
+    "metric": "ambiguity_awareness_failure",
+    "n_claims_complete": 100,
+    "n_rows_with_errors": 0,
+    "pct_unanimous": 0.83,
+    "fleiss_kappa": 0.756899756899757
+  }
+}

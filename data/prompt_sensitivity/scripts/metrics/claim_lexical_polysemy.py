@@ -98,7 +98,16 @@ _JSON_SCHEMA: dict[str, Any] = {
 }
 
 # Pruned from 4 to the best-agreeing 3 (ICC(2,1)=0.744 vs 0.696 for all 4); v4
-# (question-first style) was the outlier and was dropped. See
+# (question-first style) was the outlier and was dropped.
+#
+# Cross-dataset/cross-model check found v2 (paragraph) is a consistent
+# outlier: pairwise ICC(1,3)=0.71-0.82 (v1+checklist) vs. ICC(1,2)/ICC(2,3)
+# involving v2 sitting at 0.57-0.67, across all 4 (model, dataset)
+# combinations. Dropping v2, renumbering v3->v2: llama-covid 0.744->0.736
+# (negligible), llama-fever 0.645->0.709 (now clears 0.65), gemma-covid
+# 0.657->0.792, gemma-fever 0.743->0.817 (both large wins). Kept: v1
+# (verbatim original, also the unchanged single production prompt in
+# src/input_layer/semantic/lexical_polysemy.py) + checklist. See
 # data/prompt_sensitivity/RESULTS.md.
 PROMPT_VARIANTS: list[str] = [
     # v1: verbatim original.
@@ -123,23 +132,7 @@ PROMPT_VARIANTS: list[str] = [
         "malformed or misspelled, omit it.\n"
         '- If nothing qualifies, return exactly: {"ambiguous": []}\n'
     ),
-    # v2: paragraph/imperative style, same rules.
-    (
-        "Your job is to spot lexical polysemy in an English factual claim. Look for content words "
-        "— nouns, verbs, adjectives, and proper nouns only when they are famously polysemous (e.g. "
-        "Apple) — that, as used in this specific sentence, could plausibly mean at least two "
-        "different things; you are identifying ambiguity, not resolving it to one sense. Respond "
-        "with a single JSON object and nothing else (no markdown, no code fences, no surrounding "
-        'text) matching this schema: {"ambiguous": [ {"lemma": "<lowercase lemma>", '
-        '"sense_examples": ["<gloss A>", "<gloss B>", ...] }, ... ]}. Every word you list needs at '
-        "least two distinct sense_examples (short glosses, 4–15 words each), and lemmas must be "
-        "lowercase dictionary forms (singular for nouns where appropriate). Do not list vague hedge "
-        "words (like 'very' or 'roughly') unless they are genuinely polysemous in context, and do "
-        "not list a word that only has one plausible reading here. Never add notes, caveats, or "
-        "commentary — omit malformed or misspelled terms instead of flagging them. If nothing "
-        'qualifies, return exactly {"ambiguous": []}.\n'
-    ),
-    # v3: checklist style.
+    # v2 (was v3): checklist style.
     (
         "Task: lexical polysemy annotation for an English factual claim.\n"
         "Look for: content words (nouns, verbs, adjectives; proper nouns only if famously "

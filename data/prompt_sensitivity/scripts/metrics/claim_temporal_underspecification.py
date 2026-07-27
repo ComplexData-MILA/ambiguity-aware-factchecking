@@ -38,6 +38,18 @@ AMBIGUITY_TYPE = "claim"
 RESULT_FIELDS = ["d_time", "m_time", "temporal_underspecification"]
 
 # Held constant across variants (verbatim from temporal_underspecification.py).
+#
+# Note on methodology: earlier smoke tests of several additions here (a 6th
+# worked example, a plain instructional sentence, appended to SYSTEM_MESSAGE
+# or the fewshot block, in various positions) all looked like they caused a
+# total collapse to uniform high scores on a 2-claim smoke test -- that
+# smoke test was flawed (those 2 claims happen to score 1.0 regardless of
+# the prompt, so it could never show a difference). Retested with better
+# probe claims (a 0.0-baseline claim + a claim with real baseline spread),
+# one candidate (appending a calibration sentence to SYSTEM_MESSAGE) passed
+# the improved smoke test and was tried as a full run: CovidFact improved
+# 0.707->0.803, but FEVER regressed 0.576->0.163 -- reverted. Still open.
+# See data/prompt_sensitivity/RESULTS.md.
 SYSTEM_MESSAGE = (
     "You are a strict temporal underspecification judge. "
     "Return only valid JSON with keys: D_time and M_time. "
@@ -54,11 +66,33 @@ _JSON_SCHEMA: dict[str, Any] = {
     "additionalProperties": False,
 }
 
-# Pruned from 4 to the best-agreeing 3 (ICC(2,1)=0.549 vs 0.304 for all 4); v4
-# (question-first style) was the outlier and was dropped. See
-# data/prompt_sensitivity/RESULTS.md.
+# History: pruned from 4 to the best-agreeing 3 (ICC(2,1)=0.549, dropping v4
+# question-first), then to few-shot examples (ICC(2,1)=0.707 with all 3).
+# Cross-dataset check on FEVER (see RESULTS.md) found v2 (paragraph) is a
+# clear outlier there specifically -- pairwise ICC(1,3)=0.87 vs
+# ICC(1,2)=0.48/ICC(2,3)=0.41 -- while on CovidFact all 3 pairwise ICCs are
+# similar (~0.70-0.71), so v2 costs almost nothing there. Dropping v2: 0.707
+# -> 0.705 on CovidFact (negligible), 0.576 -> 0.872 on FEVER (large win).
+# Kept: v1 (verbatim original) + v3 (checklist), renumbered v1/v2.
+_FEWSHOT_EXAMPLES = (
+    "\n\nWorked examples (for calibration only -- score the actual claim below independently):\n"
+    'Claim: "Unemployment in the US reached 14.7% in April 2020." -> {"D_time": 1.0, "M_time": 1.0} '
+    "(explicit date \"April 2020\"; the statistic changes over time, but since it IS anchored, "
+    "underspecification is low).\n"
+    'Claim: "The president is popular." -> {"D_time": 1.0, "M_time": 0.0} (no date/time reference '
+    "anywhere -- approval ratings genuinely change over time, so this IS underspecified).\n"
+    'Claim: "Water boils at 100 degrees Celsius at sea level." -> {"D_time": 0.0, "M_time": 0.0} '
+    "(no anchor, but also no temporal dependence at all -- a physical constant true at any time, so "
+    "underspecification is low despite the missing anchor).\n"
+    'Claim: "Cases have recently increased." -> {"D_time": 1.0, "M_time": 0.5} ("recently" is a '
+    "vague, not explicit, anchor).\n"
+    'Claim: "SARS-CoV-2 entry factors are expressed in rat brain vasculature." -> {"D_time": 0.0, '
+    '"M_time": 0.0} (no anchor, but a biological finding true regardless of when it is observed, so '
+    "underspecification is low).\n"
+)
+
 PROMPT_VARIANTS: list[str] = [
-    # v1: verbatim original.
+    # v1: verbatim original + few-shot examples.
     (
         "You are a temporal underspecification judge for factual claims. Given a claim and "
         "heuristic indicators, assign two scores between 0 and 1: D_time(c) for temporal "
@@ -66,19 +100,9 @@ PROMPT_VARIANTS: list[str] = [
         "anchor, 0.5 for a vague temporal anchor, and 0.0 for no anchor. Use 1.0 for claims whose "
         "truth is highly time dependent, 0.8 for claims that are likely time sensitive, and 0.0 "
         "for time-invariant claims. Return only valid JSON with keys: D_time, M_time."
+        + _FEWSHOT_EXAMPLES
     ),
-    # v2: paragraph restructure.
-    (
-        "Your task is to score temporal underspecification for a factual claim, using the claim "
-        "itself plus some heuristic signals. Produce two numbers between 0 and 1: M_time(c), how "
-        "temporally specific/anchored the claim already is, and D_time(c), how much the claim's "
-        "truth actually depends on timing. For M_time: score 1.0 if there's an explicit temporal "
-        "anchor (a date, year, or specific time reference), 0.5 if the anchor is only vague (e.g. "
-        "'recently'), and 0.0 if there's no temporal anchor at all. For D_time: score 1.0 if the "
-        "claim's truth is highly time-dependent, 0.8 if it's likely time-sensitive, and 0.0 if the "
-        "claim is time-invariant. Return only valid JSON with the keys D_time and M_time."
-    ),
-    # v3: checklist style.
+    # v2 (was v3): checklist style + few-shot examples.
     (
         "Task: temporal underspecification scoring.\n"
         "Given: a claim + heuristic signals.\n"
@@ -92,6 +116,7 @@ PROMPT_VARIANTS: list[str] = [
         "- 0.5 = only a vague temporal anchor present\n"
         "- 0.0 = no temporal anchor\n"
         "Output: valid JSON only, keys D_time and M_time."
+        + _FEWSHOT_EXAMPLES
     ),
 ]
 

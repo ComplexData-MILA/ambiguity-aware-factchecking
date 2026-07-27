@@ -1,0 +1,9 @@
+{
+  "n_claims_complete": 100,
+  "n_rows_with_errors": 0,
+  "fleiss_kappa": 0.8599859985998601,
+  "per_variant_accuracy": {
+    "1": 0.93,
+    "2": 0.92
+  }
+}
