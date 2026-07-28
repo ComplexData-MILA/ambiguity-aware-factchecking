@@ -76,6 +76,13 @@ _FEWSHOT_EXAMPLES = (
     'Claim: "SARS-CoV-2 entry factors are expressed in rat brain vasculature." -> '
     '{"dependence": 0.0, "specification": 0.0} (no anchor, but a biological finding true '
     "regardless of when it is observed, so underspecification is low).\n"
+    'Claim: "Niclosamide inhibits SARS-CoV-2 entry by blocking internalization through a '
+    'pH-dependent endocytic pathway." -> {"dependence": 0.0, "specification": 0.0} (a claim about '
+    "a molecule's mechanism of action -- how a drug or protein interacts with a virus at the "
+    "biochemical level -- describes a fixed causal/structural fact, not something that changes "
+    "over time. This holds even when the wording sounds like a study finding (\"displays,\" "
+    "\"targets,\" \"hijacks,\" \"blocks\"); score dependence=0.0 for mechanism-of-action claims "
+    "regardless of phrasing).\n"
 )
 
 PROMPT_VARIANTS: list[str] = [

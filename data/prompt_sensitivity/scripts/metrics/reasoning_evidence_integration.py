@@ -38,6 +38,24 @@ RESULT_FIELDS = ["phi_er"]
 # added (kappa(v1,v2)=0.47, kappa(v1,v3)=0.74, kappa(v2,v3)=0.52) -- dropping
 # it gives kappa=0.739 with v1+question-first, keeping true v1. Still just
 # below the 0.75 target. See data/prompt_sensitivity/RESULTS.md.
+#
+# Example E (confident-negation-from-contradicting-evidence) added for the
+# 2-model (llama/gemma) cross-model check: kappa 0.739->0.905 prompt-sens,
+# cross-model CovidFact 0.236->0.333. Kept.
+#
+# 3-provider check (llama/gemma/openai:gpt-4o-mini via OpenRouter, n=30)
+# found gpt-4o-mini flags phi_er=1 far more often than llama/gemma (25/30 vs
+# 9/30 and 13/30) -- a systematic strictness gap, not one missing pattern.
+# Manually reading llama-vs-gpt4o-mini disagreement cases found gpt-4o-mini
+# flagging reasoning that looks like correct integration by the existing
+# examples' own standard (e.g. noting evidence covers a different timeframe
+# than the claim, or reaching a hedged verdict from mixed evidence). Tried
+# Examples F+G (scope-mismatch-noticing, hedged-verdict-from-mixed-evidence)
+# plus an explicit "when in doubt" anti-cherry-picking-reflex clause,
+# targeting exactly that gap. This REGRESSED the 3-way check further
+# (overall 0.109->0.020, llama_vs_gpt4o_mini -0.222->-0.467) because it made
+# llama MORE lenient (9->6 flags) while barely moving gpt-4o-mini (25->24),
+# widening the gap instead of closing it. Reverted.
 _FEWSHOT_EXAMPLES = (
     "\n\nWorked examples (for calibration only -- judge the actual EVIDENCE/REASONING below "
     "independently):\n"
@@ -66,6 +84,15 @@ _FEWSHOT_EXAMPLES = (
     "(independent sources corroborating each other and a short, confident, unhedged conclusion is "
     "correct integration -- do not flag phi_er=1 just because the reasoning is brief or lacks "
     "hedging; brevity/confidence alone is not cherry-picking or a failure to reconcile evidence).\n"
+    "Example E -- EVIDENCE: item1 reports that a mutation increases a protein's binding affinity; "
+    'item2 independently reports the same mutation increases binding affinity. REASONING: "Multiple '
+    "sources indicate the mutation increases binding affinity, which directly contradicts the "
+    'claim that it decreases binding affinity. Given the overwhelming evidence, the claim is '
+    'factually incorrect." -> {"phi_er": 0} (the evidence unanimously CONTRADICTS the claim and the '
+    "reasoning says so plainly, reaching a confident false verdict -- concluding a claim is false "
+    "because all evidence points the other way is correct integration, not cherry-picking; do not "
+    "flag phi_er=1 just because the claim was rejected rather than confirmed, or because the "
+    "verdict is stated confidently without hedging).\n"
 )
 
 PROMPT_VARIANTS: list[str] = [

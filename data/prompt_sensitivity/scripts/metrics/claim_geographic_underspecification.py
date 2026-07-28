@@ -63,7 +63,16 @@ _JSON_SCHEMA: dict[str, Any] = {
 # examples were added, the former question-first v3 became the new outlier
 # (it doesn't integrate an appended example block as well as the other two
 # structures) -- dropping it gives ICC(2,1)=0.812 with just v1+v2, which
-# clears the 0.75 target. See data/prompt_sensitivity/RESULTS.md.
+# clears the 0.75 target.
+# Re-diagnosed llama-fever's 0.645 (below the 0.65 soft target, though above
+# the 0.6 floor). Two further fixes tried and both reverted: (a) reinstating
+# the historical v3 (question-first) for a fresh pairwise check made things
+# much worse (ICC(1,3)=0.236, ICC(2,3)=0.271 vs current ICC(1,2)=0.645) --
+# reverted immediately, not tested elsewhere. (b) appending a worked example
+# on compound place names ("Hollywood, Los Angeles") targeting a diagnosed
+# v1/v2 disagreement pattern -- this also regressed llama-fever (0.645 ->
+# 0.636) instead of fixing it; reverted. 0.645 is the ceiling for this cell
+# with the current 2-variant set. See data/prompt_sensitivity/RESULTS.md.
 _FEWSHOT_EXAMPLES = (
     "\n\nWorked examples (for calibration only -- score the actual claim below independently):\n"
     'Claim: "The unemployment rate in France reached 8% in 2023." -> {"D_geo": 1.0, "M_geo": 1.0} '
@@ -81,10 +90,13 @@ _FEWSHOT_EXAMPLES = (
     "missing anchor).\n"
     'Claim: "Vaccination rates have increased across several countries this year." -> '
     '{"D_geo": 1.0, "M_geo": 0.5} ("several countries" is a vague, not explicit, anchor).\n'
-    'Claim: "The ceremony was held in Hollywood, Los Angeles." -> {"D_geo": 1.0, "M_geo": 1.0} (a '
-    "compound place name -- a neighborhood/city plus its region -- is still an explicit anchor, "
-    "not vague, even though it names more than one level of place; do not score M_geo below 1.0 "
-    "just because a place name has multiple parts).\n"
+    'Claim: "A new antiviral drug reduces symptom duration in a phase 2 clinical trial." -> '
+    '{"D_geo": 0.0, "M_geo": 0.0} (no anchor, but claims about a drug/vaccine/treatment\'s clinical or '
+    "biological efficacy are location-invariant -- the trial happened somewhere, but the drug's "
+    "effect on the human body does not depend on geography. Do NOT score D_geo=0.8 for "
+    "treatment/vaccine/testing-method claims just because they involve institutions, trials, or "
+    "medical products; that jurisdiction-sensitive score is reserved for policy, capacity, or legal "
+    "claims (e.g. hospital beds, quarantine rules), not clinical efficacy.\n"
 )
 
 PROMPT_VARIANTS: list[str] = [

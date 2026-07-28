@@ -50,7 +50,13 @@ RESULT_FIELDS = ["phi_tr"]
 # keeps v1. Dropping v1 (kappa(2,3)=0.700 llama-fever) would help here but
 # costs gemma-fever badly (kappa(2,3)=0.479, well under 0.6, vs. 0.656 for
 # either v1-inclusive pair). 0.639 is the ceiling for this cell with the
-# current variant set; v3 dropped again. See data/prompt_sensitivity/RESULTS.md.
+# current variant set; v3 dropped again.
+# Cross-model check (llama3.1:8b vs gemma2:9b) motivated a further attempt: a
+# third worked example (directional/magnitude-mismatch false verdicts
+# wrongly flagged as event-order confusion) was added, targeting 21/24
+# disagreement cases. This REGRESSED llama-covid prompt-sensitivity kappa
+# 0.693->0.532 (well under the 0.6 floor); reverted. See
+# data/prompt_sensitivity/RESULTS.md.
 _FEWSHOT_EXAMPLES = (
     "\n\nWorked examples (for calibration only -- judge the actual CLAIM/EVIDENCE/REASONING below "
     "independently):\n"

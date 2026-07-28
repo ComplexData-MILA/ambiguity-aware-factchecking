@@ -126,6 +126,14 @@ _FEWSHOT_EXAMPLES = (
     'Claim: "Vaccination rates have increased across several countries this year." -> '
     '{"dependence": 1.0, "specification": 0.5} ("several countries" is a vague, not explicit, '
     "anchor).\n"
+    'Claim: "A new antiviral drug reduces symptom duration in a phase 2 clinical trial." -> '
+    '{"dependence": 0.0, "specification": 0.0} (no anchor, but claims about a drug/vaccine/'
+    "treatment's clinical or biological efficacy are location-invariant -- the trial happened "
+    "somewhere, but the drug's effect on the human body does not depend on geography. Do NOT "
+    "score dependence=0.8 for treatment/vaccine/testing-method claims just because they involve "
+    "institutions, trials, or medical products; that jurisdiction-sensitive score is reserved for "
+    "policy, capacity, or legal claims (e.g. hospital beds, quarantine rules), not clinical "
+    "efficacy.\n"
 )
 
 PROMPT_VARIANTS: list[str] = [

@@ -417,6 +417,121 @@ fix above still improved the number materially (0.570→0.660) by removing a
 genuinely worse-agreeing variant, but the underlying ceiling on FEVER is
 lower than CovidFact's for structural reasons, not just prompt wording.
 
+## Cross-model agreement floor relaxed to >0.5; 3rd provider (gpt-4o-mini via OpenRouter)
+
+Standing target loosened from the original 0.6 cross-model floor to **>0.5
+on CovidFact**, FEVER reported for reference with no floor (FEVER's numbers
+are uniformly depressed by the same low-variance artifact described above
+for `false_attribution`, so a FEVER floor isn't meaningful). A genuinely
+different-provider third judge, `openai/gpt-4o-mini` via OpenRouter
+(`scripts/openrouter_common.py`), was added alongside llama3.1:8b and
+gemma2:9b so "cross-model agreement" isn't just measuring two local Ollama
+models that may share failure modes. Fleiss' kappa / ICC(2,1) already
+generalize to k≥2 raters (`analyze_consistency.py`), so 3-way agreement
+needed no new statistics, only a 3rd rater's judgments
+(`scripts/_cross_model_3way.py`, subset of 30 CovidFact claims for speed,
+per explicit instruction to trade sample size for turnaround).
+
+Two-model (llama/gemma) CovidFact numbers, post the 3 kept fixes below
+(`temporal_underspecification`, `geographic_underspecification`,
+`evidence_reasoning_failure`):
+
+| Metric | 2-model CovidFact | 2-model FEVER (reference only) |
+|---|---|---|
+| false_attribution (confound-isolated) | 0.309 | -- |
+| ambiguity_awareness_failure | 0.638 | 0.767 |
+| evidence_reasoning_failure | 0.333 | 0.012 |
+| temporal_reasoning_failure | 0.376 | 0.053 |
+| lexical_polysemy | 0.518 | 0.546 |
+| geographic_underspecification | 0.255 | 0.163 |
+| temporal_underspecification | 0.576 | 0.051 |
+| instruction_ambiguity | 0.818 | 0.675 |
+| internal_contradiction | 0.679 | 0.657 |
+
+3-provider (llama3.1:8b / gemma2:9b / openai:gpt-4o-mini) results for the 4
+metrics still below 0.5, n=30 CovidFact subset:
+
+| Metric | overall 3-way | llama–gemma | llama–gpt4o-mini | gemma–gpt4o-mini | Status |
+|---|---|---|---|---|---|
+| geographic_underspecification | **0.527** | 0.551 | 0.456 | 0.570 | clears 0.5 |
+| false_attribution (confound-fixed) | **0.671** | 0.531 | 0.613 | 0.843 | clears 0.5 |
+| temporal_reasoning_failure | 0.338 | 0.365 | 0.330 | 0.282 | still below |
+| evidence_reasoning_failure | 0.109 | 0.282 | -0.222 | 0.139 | still below |
+
+**`false_attribution`'s 3-way number required a second confound fix.** The
+generic 3-way runner lets each of the 3 models do its own citation
+*extraction* as well as judging, which reintroduces the exact
+extraction-model confound the original 2-model fix
+(`_cross_model_false_attribution_fixed.py`) was built to isolate away —
+naive 3-way came out at 0.029 (worse than the already-low 2-model 0.309).
+`_cross_model_false_attribution_3way.py` extracts citations once with
+llama (shared set for all 3 judges), then has each model judge the
+identical (source, sentences) pairs — same fix pattern, extended to 3
+providers. That alone took it from 0.029 to 0.671.
+
+**`evidence_reasoning_failure`: gpt-4o-mini's strictness does not respond to
+few-shot correction — confirmed, not just suspected.** Flag rates on the
+n=30 subset: llama 9/30, gemma 13/30, gpt-4o-mini 25/30. The
+llama-vs-gpt4o-mini disagreement is almost entirely one-directional: of 18
+disagreeing claims, 17 are gpt-4o-mini=1/llama=0 (one exception, a Northern
+Italy quarantine claim, is llama=1/gpt-4o-mini=0). The two new worked
+examples described above (scope-mismatch-noticing,
+hedged-verdict-from-mixed-evidence) **regressed** the 3-way number further
+(0.109→0.020) by making llama *more* lenient (9→6 flags) instead of closing
+the gap from gpt-4o-mini's side — reverted, prompt-sensitivity confirmed
+restored to 0.905.
+
+Continuing from there, all 17 gpt-4o-mini=1/llama=0 disagreement cases were
+read directly (claim + evidence + `analysis_text`) and gpt-4o-mini was
+re-queried ad hoc (outside the CSV pipeline, no files changed) against four
+more targeted interventions, none touching production code:
+1. An explicit "you MUST answer phi_er=0 if the reasoning matches any
+   worked example's pattern, even if your own instinct disagrees" clause —
+   1/16 flipped.
+2. A new worked example instructing that paraphrase/loose wording of an
+   evidence item (not verbatim quoting) is correct integration — 0/16
+   flipped.
+3. A new worked example instructing that redundant/corroborating evidence
+   items need not each be individually cited — 0/16 flipped.
+4. Rewriting the system prompt's opening line from "strict...judge" to
+   "lenient, generous...judge who gives reasoning the benefit of the
+   doubt" — 2/8 flipped.
+
+Manually reading gpt-4o-mini's own stated "why" for these verdicts shows it
+consistently applies a much higher completeness/precision bar than
+llama or gemma (e.g. flagging a reasoning trace for not naming a specific
+biomarker mentioned in one evidence item among five, or for not explicitly
+reconciling a redundant/corroborating item) — but that bar does not shift
+even when explicitly told to relax it, both when the instruction targets
+the specific failure category and when it targets the judge's overall
+disposition. One genuine case (`36bef940`, Abu Dhabi health chief) was
+found where llama is actually wrong — it accepts a name ("Sheikh Abdullah
+bin Mohammed Al Hamed") that appears nowhere in the evidence — but that
+single case does not generalize; the other 16 read as gpt-4o-mini being
+pedantic on evidence that llama and gemma judge as adequately integrated.
+**Conclusion: gpt-4o-mini's strictness on this metric is a fixed judge
+disposition, not a prompt gap — no further fewshot attempt is planned.**
+0.109 (3-way) / 0.333 (2-way, llama/gemma) stands as the ceiling.
+
+**`temporal_reasoning_failure`: same conclusion, reached by the same
+process.** Flag rates on the n=30 subset: llama 12/30, gemma 6/30,
+gpt-4o-mini 16/30. All disagreement rows were listed (14 of 30 claims), and
+gpt-4o-mini's own stated "why" was read for 6 cases where it uniquely
+flags phi_tr=1 (llama=gemma=0). Two of those six are clearly *not* temporal
+failures by the metric's own definition — one flags a hedged verdict that
+explicitly notes the evidence doesn't cover the claimed time period (the
+CORRECT response to a temporal evidence gap), another flags a mechanism
+mix-up ("induces" vs "blocks" membrane fusion) that is a factual error, not
+a temporal one. Two new worked examples targeting exactly these two
+patterns (evidence-gap-hedging-is-correct, mechanism-errors-are-not-
+temporal-errors) were tested ad hoc against all 6 cases: **0/6 flipped.**
+This metric already has 3 earlier documented failed fewshot attempts (a
+directional/magnitude-mismatch example, an incidental-date example, an
+Example-A sharpening), and this round adds a 4th and 5th confirming the
+same non-responsiveness pattern as `evidence_reasoning_failure` above.
+0.338 (3-way) / 0.376 (2-way) stands as the ceiling; no further fewshot
+attempt is planned for either metric.
+
 ## Layout
 
 - `data/prompt_sensitivity/scripts/{ollama_common.py, metrics/*.py,

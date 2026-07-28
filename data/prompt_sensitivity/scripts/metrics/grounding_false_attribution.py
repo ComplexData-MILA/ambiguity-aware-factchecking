@@ -48,6 +48,17 @@ RESULT_FIELDS = ["phi_fa", "n_citations", "phantom_count"]
 # ICC(1,2)=0.51, ICC(2,3)=0.55 vs ICC(1,3)=0.66) -- dropping it: CovidFact
 # 0.754->0.693 (still clears 0.6), FEVER 0.570->0.660 (now clears 0.6).
 # Kept: v1 (verbatim original) + v3 (question-first), renumbered v1/v2.
+#
+# Cross-model check (llama3.1:8b vs gemma2:9b, same citation set, isolating
+# judge-model disagreement from extraction-model disagreement) found the
+# confound-free ICC(2,1) only 0.309 -- llama systematically over-scores
+# supports_any=true (topical-overlap-as-support) on cases gemma correctly
+# rejects. A few-shot fix reinforcing the existing "not mere topical overlap"
+# rule with 3 worked examples was tried and REGRESSED further (0.309->0.119
+# -- both models drifted toward more true's, decorrelating rather than
+# converging); reverted. 0.309 stands as the current cross-model ceiling for
+# this metric with the confound removed; still below the 0.6 floor -- open.
+# See data/prompt_sensitivity/RESULTS.md.
 PROMPT_VARIANTS: list[str] = [
     # v1: verbatim original.
     "You are a strict grounding judge.\n"
