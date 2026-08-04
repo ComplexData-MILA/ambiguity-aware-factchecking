@@ -1,0 +1,6 @@
+run_id,started_at,ended_at,input_path,daily_limit,processed_count,note
+6999ff874a0cf89c,2026-07-19T15:40:11+00:00,2026-07-19T18:13:17+00:00,data/experiments/faviq/veracity_slice_1000.jsonl,1000,850,
+eb87189282a8043d,2026-07-20T00:39:55+00:00,2026-07-20T00:40:32+00:00,data/experiments/faviq/veracity_slice_1000.jsonl,1000,100,Veracity rejected the daily token (HTTP 401). Stopping without requesting another token.
+f8723ecdd29588db,2026-07-20T00:40:52+00:00,,data/experiments/faviq/veracity_slice_1000.jsonl,1000,0,
+be09ec3b0aea3b2b,2026-07-20T00:41:42+00:00,,data/experiments/faviq/veracity_slice_1000.jsonl,1000,0,
+fce07620e3be3e10,2026-07-20T02:49:48+00:00,,data/experiments/faviq/veracity_slice_1000.jsonl,1000,0,

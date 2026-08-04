@@ -20,8 +20,6 @@ __pycache__/
 *.lof
 %OUTDIR%/
 
-data/experiments/fever_full/veracity_run_4000/
-*.sqlite
 .DS_Store
 
 # Secrets / local env (contains API + Auth0 credentials)
@@ -29,9 +27,14 @@ data/experiments/fever_full/veracity_run_4000/
 /env
 .env.*
 
-# Raw veracity run dirs (large: sqlite + per-source CSVs). Exported
-# scores_evidence + ambiguity outputs are kept; the raw run dirs are not.
-data/experiments/*/veracity_*/
+# Raw veracity run dirs are pushed where they fit GitHub's 100MB file limit.
+# fever_4000's sqlite DB (128MB) exceeds the limit; exclude it specifically.
+# SQLite WAL/SHM journal files are transient and not meaningful without the
+# live process that wrote them.
+data/experiments/fever_4000/veracity_run_4000/veracity_results.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
 # Ambiguity run intermediates (shards/logs kept on disk, not pushed)
 data/experiments/*/_ambiguity_shards/
 data/experiments/*/_ambiguity_logs/
