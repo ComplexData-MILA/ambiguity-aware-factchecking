@@ -1,0 +1,138 @@
+% Table 2 supplement: ambiguity strata versus gold labels
+% Corrected evidence-axis tables exclude unknown (missing evidence_contradiction).
+\section*{Table 2 supplement: ambiguity strata versus gold labels}
+Corrected evidence-axis tables exclude claims with unknown evidence stratum.
+Chi-square tests use \texttt{scipy.stats.chi2\_contingency} with \texttt{correction=False}.
+Cramer's $V = \sqrt{\chi^2 / (N \cdot \min(r-1, c-1))}$.
+
+\subsection*{Summary (published vs corrected)}
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+dataset & axis & version & n & n\_excluded & pct\_excluded & labels & strata & chi2 & dof & p\_value & cramers\_v \\
+\midrule
+FEVER & claim & published & 4000 & 0 & 0.0000 & 3 & 3 & 3.4038 & 4 & 0.4926 & 0.0206 \\
+FEVER & claim & corrected & 4000 & 0 & 0.0000 & 3 & 3 & 3.4038 & 4 & 0.4926 & 0.0206 \\
+FEVER & evidence & published & 4000 & 0 & 0.0000 & 3 & 3 & 1390.0211 & 4 & 0.0000 & 0.4168 \\
+FEVER & evidence & corrected & 3378 & 622 & 15.5500 & 3 & 2 & 943.7153 & 2 & 0.0000 & 0.5286 \\
+COVIDFact & claim & published & 3923 & 0 & 0.0000 & 2 & 3 & 0.7928 & 2 & 0.6727 & 0.0142 \\
+COVIDFact & claim & corrected & 3923 & 0 & 0.0000 & 2 & 3 & 0.7928 & 2 & 0.6727 & 0.0142 \\
+COVIDFact & evidence & published & 3923 & 0 & 0.0000 & 2 & 4 & 305.0873 & 3 & 0.0000 & 0.2789 \\
+COVIDFact & evidence & corrected & 3673 & 250 & 6.3727 & 2 & 3 & 284.8292 & 2 & 0.0000 & 0.2785 \\
+FaVIQ & claim & published & 979 & 0 & 0.0000 & 2 & 3 & 2.2757 & 2 & 0.3205 & 0.0482 \\
+FaVIQ & claim & corrected & 979 & 0 & 0.0000 & 2 & 3 & 2.2757 & 2 & 0.3205 & 0.0482 \\
+FaVIQ & evidence & published & 979 & 0 & 0.0000 & 2 & 4 & 188.5221 & 3 & 0.0000 & 0.4388 \\
+FaVIQ & evidence & corrected & 901 & 78 & 7.9673 & 2 & 3 & 129.5068 & 2 & 0.0000 & 0.3791 \\
+\bottomrule
+\end{tabular}
+
+\subsection*{FEVER}
+Labeled claims: 4000. Evidence-axis exclusions (unknown): 622 (15.6\%).
+
+\paragraph{Claim axis (corrected)}
+\begin{tabular}{lrrrr}
+\toprule
+label & low & mid & high & Total \\
+\midrule
+SUPPORTS & 713 & 676 & 669 & 2058 \\
+REFUTES & 307 & 280 & 306 & 893 \\
+NOT ENOUGH INFO & 335 & 354 & 360 & 1049 \\
+Total & 1355 & 1310 & 1335 & 4000 \\
+\bottomrule
+\end{tabular}
+
+\paragraph{Evidence axis (corrected)}
+\begin{tabular}{lrrr}
+\toprule
+label & low & high & Total \\
+\midrule
+SUPPORTS & 1694 & 293 & 1987 \\
+REFUTES & 148 & 524 & 672 \\
+NOT ENOUGH INFO & 499 & 220 & 719 \\
+Total & 2341 & 1037 & 3378 \\
+\bottomrule
+\end{tabular}
+
+\paragraph{Unknown evidence group by gold label}
+\begin{tabular}{lrr}
+\toprule
+label & n & pct \\
+\midrule
+SUPPORTS & 71 & 11.4 \\
+REFUTES & 221 & 35.5 \\
+NOT ENOUGH INFO & 330 & 53.1 \\
+Total & 622 & 100.0 \\
+\bottomrule
+\end{tabular}
+
+\subsection*{COVIDFact}
+Labeled claims: 3923. Evidence-axis exclusions (unknown): 250 (6.4\%).
+
+\paragraph{Claim axis (corrected)}
+\begin{tabular}{lrrrr}
+\toprule
+label & low & mid & high & Total \\
+\midrule
+SUPPORTS & 420 & 397 & 421 & 1238 \\
+REFUTES & 898 & 899 & 888 & 2685 \\
+Total & 1318 & 1296 & 1309 & 3923 \\
+\bottomrule
+\end{tabular}
+
+\paragraph{Evidence axis (corrected)}
+\begin{tabular}{lrrrr}
+\toprule
+label & low & mid & high & Total \\
+\midrule
+SUPPORTS & 751 & 266 & 171 & 1188 \\
+REFUTES & 1080 & 351 & 1054 & 2485 \\
+Total & 1831 & 617 & 1225 & 3673 \\
+\bottomrule
+\end{tabular}
+
+\paragraph{Unknown evidence group by gold label}
+\begin{tabular}{lrr}
+\toprule
+label & n & pct \\
+\midrule
+SUPPORTS & 50 & 20.0 \\
+REFUTES & 200 & 80.0 \\
+Total & 250 & 100.0 \\
+\bottomrule
+\end{tabular}
+
+\subsection*{FaVIQ}
+Labeled claims: 979. Evidence-axis exclusions (unknown): 78 (8.0\%).
+
+\paragraph{Claim axis (corrected)}
+\begin{tabular}{lrrrr}
+\toprule
+label & low & mid & high & Total \\
+\midrule
+SUPPORTS & 175 & 169 & 156 & 500 \\
+REFUTES & 154 & 154 & 171 & 479 \\
+Total & 329 & 323 & 327 & 979 \\
+\bottomrule
+\end{tabular}
+
+\paragraph{Evidence axis (corrected)}
+\begin{tabular}{lrrrr}
+\toprule
+label & low & mid & high & Total \\
+\midrule
+SUPPORTS & 297 & 102 & 94 & 493 \\
+REFUTES & 119 & 66 & 223 & 408 \\
+Total & 416 & 168 & 317 & 901 \\
+\bottomrule
+\end{tabular}
+
+\paragraph{Unknown evidence group by gold label}
+\begin{tabular}{lrr}
+\toprule
+label & n & pct \\
+\midrule
+SUPPORTS & 7 & 9.0 \\
+REFUTES & 71 & 91.0 \\
+Total & 78 & 100.0 \\
+\bottomrule
+\end{tabular}
+

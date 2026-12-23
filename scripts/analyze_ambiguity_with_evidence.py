@@ -459,7 +459,9 @@ def chi_square_and_cramers_v(ct: pd.DataFrame) -> tuple[float, float]:
     return chi2, cramers_v
 
 
-def ambiguity_vs_labels_tables(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+def ambiguity_vs_labels_tables(
+    df: pd.DataFrame, include_unknown: bool = False
+) -> tuple[pd.DataFrame, pd.DataFrame]:
     valid = df[df["label"] != "MISSING"].copy()
     labels = sorted(valid["label"].dropna().unique().tolist())
 
@@ -477,11 +479,18 @@ def ambiguity_vs_labels_tables(df: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataF
 
     assoc_rows: list[dict[str, object]] = []
     for axis_col, axis_name in [("claim_stratum", "claim"), ("evidence_stratum", "evidence")]:
-        ct = pd.crosstab(valid["label"], valid[axis_col])
+        axis_df = valid
+        n_excluded = 0
+        if axis_name == "evidence" and not include_unknown:
+            unknown_mask = axis_df[axis_col] == "unknown"
+            n_excluded = int(unknown_mask.sum())
+            axis_df = axis_df.loc[~unknown_mask]
+        ct = pd.crosstab(axis_df["label"], axis_df[axis_col])
         chi2, v = chi_square_and_cramers_v(ct)
         assoc_rows.append({
             "axis": axis_name,
             "n": int(ct.to_numpy().sum()),
+            "n_excluded": n_excluded,
             "labels": len(ct.index),
             "strata": len(ct.columns),
             "chi2": chi2,

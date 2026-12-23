@@ -98,14 +98,23 @@ def accuracy_profile() -> pd.DataFrame:
 
 def label_assoc_profile() -> pd.DataFrame:
     rows = []
+    corrected_rows = []
     for ds, name in FULL:
         p = RES / ds / "ambiguity_label_association.csv"
-        if not p.exists():
-            continue
-        a = pd.read_csv(p)
-        for _, r in a.iterrows():
-            rows.append({"dataset": name, "axis": r["axis"], "chi2": r["chi2"],
-                         "cramers_v": r["cramers_v"], "n": r["n"]})
+        if p.exists():
+            a = pd.read_csv(p)
+            for _, r in a.iterrows():
+                rows.append({"dataset": name, "axis": r["axis"], "chi2": r["chi2"],
+                             "cramers_v": r["cramers_v"], "n": r["n"]})
+        corrected_path = RES / ds / "ambiguity_label_association_corrected.csv"
+        if corrected_path.exists():
+            corrected = pd.read_csv(corrected_path)
+            for _, r in corrected.iterrows():
+                rec = {"dataset": name}
+                rec.update(r.to_dict())
+                corrected_rows.append(rec)
+    if corrected_rows:
+        pd.DataFrame(corrected_rows).to_csv(OUT / "label_association_corrected.csv", index=False)
     return pd.DataFrame(rows)
 
 
@@ -121,6 +130,11 @@ def main() -> None:
         df.to_csv(OUT / f"{name}.csv", index=False)
         print(f"\n===== {name} =====")
         print(df.round(4).to_string(index=False))
+    corrected_path = OUT / "label_association_corrected.csv"
+    if corrected_path.exists():
+        corrected = pd.read_csv(corrected_path)
+        print("\n===== label_association_corrected =====")
+        print(corrected.round(4).to_string(index=False))
     print(f"\nWrote cross-dataset tables to {OUT}")
 
 
