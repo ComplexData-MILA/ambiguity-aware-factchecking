@@ -1,0 +1,4 @@
+dataset,grouping,n,chi2,dof,p,cramers_v
+FaVIQ,evidence_group (3 groups),901,127.2105546140235,2,2.380011445776319e-28,0.37575016290245933
+FaVIQ,disagreement_group (unanimous vs mixed),901,3.083508672725761,1,0.07908973719295893,0.05850058266142915
+FaVIQ,published evidence_stratum (unknown excluded),901,129.50675295792377,2,7.55032959945824e-29,0.37912621216156117
