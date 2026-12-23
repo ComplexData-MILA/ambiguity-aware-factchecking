@@ -1,0 +1,4 @@
+dataset,grouping,n,chi2,dof,p,cramers_v
+COVIDFact,evidence_group (3 groups),3673,186.57668077904682,2,3.057655430902997e-41,0.22538147519247564
+COVIDFact,disagreement_group (unanimous vs mixed),3673,22.283459366163477,1,2.3522406406201735e-06,0.07788984550799843
+COVIDFact,published evidence_stratum (unknown excluded),3673,284.82917157386095,2,1.4129644988181025e-62,0.2784721508329109
