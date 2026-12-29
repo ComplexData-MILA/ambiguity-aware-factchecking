@@ -1,0 +1,17 @@
+setting,rater_a,rater_b,pair_type,n,pct_same,pct_one_step,pct_low_high,weighted_kappa
+llama3.1:8b / COVIDFact,S_c variant 1,S_c variant 2,paraphrase (same definition),100,80.0,20.0,0.0,0.8529411764705882
+llama3.1:8b / COVIDFact,temporal_underspecification variant 1,temporal_underspecification variant 2,"paraphrase, temporal_underspecification only",100,44.0,1.0,55.00000000000001,0.0
+llama3.1:8b / COVIDFact,geographic_underspecification variant 1,geographic_underspecification variant 2,"paraphrase, geographic_underspecification only",100,93.0,0.0,7.000000000000001,0.8255234297108673
+llama3.1:8b / COVIDFact,lexical_polysemy variant 1,lexical_polysemy variant 2,"paraphrase, lexical_polysemy only",100,88.0,8.0,4.0,0.8354360943499726
+llama3.1:8b / FEVER,S_c variant 1,S_c variant 2,paraphrase (same definition),100,76.0,20.0,4.0,0.7391304347826086
+llama3.1:8b / FEVER,temporal_underspecification variant 1,temporal_underspecification variant 2,"paraphrase, temporal_underspecification only",100,68.0,15.0,17.0,0.5589798087141339
+llama3.1:8b / FEVER,geographic_underspecification variant 1,geographic_underspecification variant 2,"paraphrase, geographic_underspecification only",100,84.0,0.0,16.0,0.6062992125984252
+llama3.1:8b / FEVER,lexical_polysemy variant 1,lexical_polysemy variant 2,"paraphrase, lexical_polysemy only",100,71.0,22.0,7.000000000000001,0.6575342465753424
+gemma2:9b / COVIDFact,S_c variant 1,S_c variant 2,paraphrase (same definition),100,76.0,23.0,1.0,0.8029197080291971
+gemma2:9b / COVIDFact,temporal_underspecification variant 1,temporal_underspecification variant 2,"paraphrase, temporal_underspecification only",100,64.0,0.0,36.0,0.16201117318435743
+gemma2:9b / COVIDFact,geographic_underspecification variant 1,geographic_underspecification variant 2,"paraphrase, geographic_underspecification only",100,91.0,0.0,9.0,0.7948951686417502
+gemma2:9b / COVIDFact,lexical_polysemy variant 1,lexical_polysemy variant 2,"paraphrase, lexical_polysemy only",100,83.0,13.0,4.0,0.8
+gemma2:9b / FEVER,S_c variant 1,S_c variant 2,paraphrase (same definition),100,87.0,11.0,2.0,0.8652482269503546
+gemma2:9b / FEVER,temporal_underspecification variant 1,temporal_underspecification variant 2,"paraphrase, temporal_underspecification only",100,97.0,0.0,3.0,0.8255813953488372
+gemma2:9b / FEVER,geographic_underspecification variant 1,geographic_underspecification variant 2,"paraphrase, geographic_underspecification only",100,96.0,0.0,4.0,0.31506849315068497
+gemma2:9b / FEVER,lexical_polysemy variant 1,lexical_polysemy variant 2,"paraphrase, lexical_polysemy only",100,76.0,14.000000000000002,10.0,0.669441723800196

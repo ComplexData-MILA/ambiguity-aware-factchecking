@@ -1,0 +1,9 @@
+setting,variant,n_claims,low/mid/high,n_missing_vagueness
+llama3.1:8b / COVIDFact,1,100,34/32/34,0
+llama3.1:8b / COVIDFact,2,100,34/32/34,0
+llama3.1:8b / FEVER,1,100,34/30/36,0
+llama3.1:8b / FEVER,2,100,34/32/34,0
+gemma2:9b / COVIDFact,1,100,34/32/34,0
+gemma2:9b / COVIDFact,2,100,34/31/35,0
+gemma2:9b / FEVER,1,100,34/32/34,0
+gemma2:9b / FEVER,2,100,39/27/34,0
