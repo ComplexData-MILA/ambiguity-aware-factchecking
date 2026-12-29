@@ -210,8 +210,7 @@ def tex_cell(v: str) -> str:
     suf = v[len(num):]
     if not suf:
         return num
-    mark = r"\dagger" if suf == "†" else suf
-    return f"{num}$^{{{mark}}}$"
+    return f"{num}$^{{{'\\dagger' if suf == '†' else suf}}}$"
 
 
 GROUPING_TEX = {
