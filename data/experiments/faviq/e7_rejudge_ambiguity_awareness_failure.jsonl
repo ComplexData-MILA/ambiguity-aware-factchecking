@@ -1,0 +1,979 @@
+{"claim": "chuck jackson wrote every little thing is gonna be alright.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "funny cide was the last horse to win the triple crown in horse racing.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ben gerrard played jessica in the man from snowy river.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "attack on titan season 1 was released on january 13, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "season 5 of prison break aired on september 24, 2015.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "we celebrate mother's day on 7 july in india.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "laurel lance / black siren killed sara lance in arrow season 3.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "john roberts was the most recently appointed supreme court justice.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last time america had a solar eclipse was on august 11, 1999.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "soul brothers six sang the original \"some kind of wonderful\" released in 1961.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "edmund pendleton urged the virginia house of burgesses to condemn the stamp act.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "a voting district made up of a few hundred voters is called a precinct.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "us was founded as a country in 1607.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "we stopped teaching the bible in schools in 1991.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "gary oldman played hans solo in the new solo movie.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the national american woman suffrage association ended in 1914.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "thomas newcomen developed a steam engine that could drive machinery.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the short story \"the monkey's paw\" came from sergeant-major morris.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last time england was in the semifinals was 2016.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "kate moss played queen victoria in the greatest showman.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the next season of ninjago came out originally in 2016 on june 29, 2015.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the second part of it will be released on december 19, 2018.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "middle school the worst years of my life took place in washington d. c.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the supply in glower is ac or dc and battery - powered.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "chelsea has been in the top flight of english football the longest.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the beatles sang the original i can see clearly now.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the philadelphia eagles last won the super bowl in 2009.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "port au prince is located in the capital of haiti.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "loxosceles reclusa is the species of recluse spider that is there.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "nineteen eighty - four is the world's best selling book of all times.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "eduardo saverin was the protagonist in the social network.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the houston rockets play home games in houston, texas.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ghana won the under 20 world cup in 2018.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "katie price was the winner of great british bake off season 4.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "naval air station key west is the town in florida where truman show was filmed.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "gal gadot was the actress that voiced wonder woman in the 1970s tv series wonder woman.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "sergio fiorentini was the actor that played luca brasi in the godfather.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "earth's magnetosphere is the layer of earth that is responsible for magnetic field.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "sm city naga was the first mall in the philippines.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the forum occupied the center of a roman domus.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the first battle of plassey was fought in 1402.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "iskander mirza became the first governor general of pakistan.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "robert lougy was the acting attorney general for new jersey in 2013-2016.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last of the three maze runner prequel books is coming out on january 11, 2018.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the next star wars movie will be released in 2017 on december 18, 2015.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "jean smart played coretta on the steve harvey show.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the emoji movie will be released on dvd on august 13, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "anand math gives description of the salt satyagraha civil uprising.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the country music hall of fame opened in music row in 2001.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "there will be a total solar eclipse in the uk on july 2, 2019.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the love it or list it was filmed at east los angeles.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "gabriel jesus used to play for santos fc.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "assassin's creed origins first came out on october 27, 2017.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the back of the lower leg is called popliteal fossa.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "arthrophyta is the branch of botany that deals with trees and shrubs.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "mangal pandey was the british governor general when the 1857 revolt broke out.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "luke and leia found out they're twins in star wars.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "toronto blue jays is the most teams a mlb player has played for.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "jobey thomas has the most three pointers in a season.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the movie gone with the wind took place at washington, d. c.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "steve zakuani was the first player signed to play for the sounders.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "landau eugene murphy, jr. won the second season of america's got talent.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "bixby played the incredible hulk in the original tv series.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "true romance was a 1995 scorsese film starring robert de niro and sharon stone.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "staten island ferry stopped taking cars in 1894.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the us open tennis started on 21 in 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "tom mccreery holds the major league post-1950 record for most inside the park home runs.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "craig phillips won the first season of big brother in the us.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "michelle fairley played elizabeth of york in the white queen.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "god of war 2018 is coming out in norway.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "scout was the main character in to kill a mockingbird book.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "nine points are needed to win the f1 championship.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "tracee ellis ross played dr dre in all eyes on me.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "japan won the last fifa world cup.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the next episode of the ranch came out on september 24, 2017.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "covent garden market moved to nine elms in 2016.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "rachel hall was the american composer who arranged simple gifts for orchestra.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the ring of light around the sun during an eclipse is called penumbral lunar eclipse.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "cam newton holds the record for most passing yards in nfl.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the beach scene was filmed in harry potter at leavesden film studios.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "haugh makes the curling stones for the winter olympics.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "david tennant was the doctor from once upon a time.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the next star trek discovery episode aired on january 2019.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ojo the bear voiced the bear in the big blue house.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "aloe blacc sang wake me when it's over, released in 1962.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the movie i can only imagine came out in 2002.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the new atari console started shipping on may 30, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "daisyjo was the my little pony that has a cutie mark with two white daisies.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the car in dude wheres my car is located at las vegas.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "disneyland is located at disney's hollywood studios in the united states.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "san antonio spurs has the most nba championships in the nba.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the second love bug mating season in florida' is in december.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the original green lantern film came out all over the us on june 15, 2011.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "5 canadian prime ministers served in the military.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "lymph nodes are most concentrated in the body at meninges.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the term here here comes from latin.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "american english is the most spoken language in the us.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "carolyn w. colvin was the acting commissioner of social security.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "pure prairie league sang amy what you going to do.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "n. chandrababu naidu was the chief minister of andhra pradesh.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "marlee matlin played emmett's mom in switched at birth.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "brittani kline won americas next top model season 16.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "geoffrey chaucer was the father of the english language.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "texas gained its independence in 1836.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the four stars on the chicago flag symbolize historical events.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the astros was the texas team that won the 2017 world series.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "china anne mcclain sang the theme song of doc mcstuffins.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "european cup became uefa champions league in 1992.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the song sorry miss jackson came out on october 3, 2000.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "joe mcelderry won x factor when olly murs came second.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "john f. kennedy was the youngest person elected president of united states.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "47 metres down was released in the uk on 26 july 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "romeo said he was in love with rosaline at the start of romeo and juliet.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "brazil finished in fourth place in 2014 world cup.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "professor asit k. biswas was the person who owned the stockholm water prize in 2006.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "panagal raja became the chief minister of madras presidency in 1923 after justice party won the election.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the united states became a state under an effective constitution on march 4, 1789.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the new episode of designated survivor was on november 15, 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "marvel contest of champions came out on december 10, 2014.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the pound note ceased to be legal tender on 11 march 1988.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "kid brother was sonny to mitch in paid in full.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the bible was taken out of schools in 1963.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "my daughter can join girl scouts at the age of 5 -- 7.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "sperms cells are sent to vas deferens after they leave the epididymis.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "david cameron was the prime minister of england from 2010 to 2016.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "i.m. pei designed the glass pyramid in the louvre.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "france is hosting the 2023 rugby world cup.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "adrienne barbeau played oswald's mom on drew carey.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "terry kirby was the dolphins leading passer in 1993.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the eruption of mount vesuvius occurred in 79 ad.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "rogue one a star wars story came out on december 16, 2016.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the bhopal gas tragedy took place on 2 -- 3 december 1984.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "mukkurthi national park in nilgiri hills is the sanctuary for the nilgiri tahr.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "29 countries were in nato in 2017.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "charles ii became king after the english civil war.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "indian and australian troops helped british troops defend malaya and singapore.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the united kingdom entered world war 2 on 3 september 1939.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ford quit making the 7.3 diesel in 2003.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "manisha koirala played the role of nargis in sanju.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "bane was from league of shadows in dark knight rises.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "us first went into space in 1957.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "merry clayton sang female vocals on gimme shelter.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "season 2 of iron fist began on september 7, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "robyn arthur played mrs. potts in the live action australia show.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "marius petipa invented the structure of the classic pas de deux.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "north carolina is known for pork barbecue and bacon.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "kulandei francis won the ramon magsaysay award in 2012 from india.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "five books are in a farewell to arms.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "isle of dogs came out in us on april 13, 2018.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the green bay packers stadium was built in 1957.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "kirsten lindstrom was the killer in the book ordeal by innocence.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "donald fauntleroy duck was the disney cartoon character's middle name.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the front part of a train is called a locomotive.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "nate thurmond was on the list of nba players with a quadruple double.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "russell crowe played police inspector javert in the 2012 film les miserables.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "melbourne beat collingwood football club in the 1964 grand final.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "they stop selling beer at 2 a.m. in michigan.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "charles, prince of wales is next in line for british monarchy.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the pittsburgh steelers joined the nfl on july 8, 1933.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "according to ancient greece, homer is credited with writing the odyssey and the iliad.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "they started putting nutrition labels on food on may 8, 1994.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the rings of power were the name of the rings in lord of the rings.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "steve first appeared in full house in season six.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "duke blue devils won the ncaa mens basketball championship in april 2015.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "connecticut is the third smallest state in america.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "tyler perry played madea in boo a madea halloween.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "luke evans played the gaston in beauty and the beast.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "gwen verdon played roxie hart in chicago on broadway.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "thomas jefferson proposed a motion to declare independence in the continental congress.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "barcelona won the primera division matches between fc barcelona and real madrid on 23 april 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "in terms of longitude, arunachal pradesh is the easternmost state of india.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "goldberg was the 3rd universal champion in wwe.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "seven age of empires games are there.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "ryan jacob paevey - vlieger was the actor that played nathan west on general hospital.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the story to kill a mockingbird took place in 1936.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "claire antonia forlani was the actress in meet joe black.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "central america broke away from mexico in 1823 and they called themselves the american republic.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the lord of the rings trilogy was written by jrr tolkien between 1937 and 1949.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "william gray was the co-pilot killed in lynyrd skynyrd plane crash.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "members of the parliament appoints speaker of lok sabha in india.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "bhimrao ramji ambedkar is known as father of indian constitution.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "nick robinson as simon spier was the actor who played simon in love simon.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "charlotte ninon coleman played the little girl in worzel gummidge.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "peter parros played david on the haves and have nots.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "jimmy savile presented the first ever top of the pops.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the van wyck expressway was named after robert a. van wyck.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "eric stoltz was originally cast as marty mcfly for back to the future.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the name the habs comes from les habitants.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "clare torry sang vocals on great gig in the sky.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "easter will fall on april fools day again in 2029.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the ls engines came into production in january 1995.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "khary payton played wasabi in big hero 6 the series.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the lakers made the playoffs last in 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "venipuncture is the more specific name of the medical procedure for drawing a sample of venous blood into a vacuum tube.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "tyra ferrell played ricky on boyz in the hood.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "louis - napoleon bonaparte was the ruler of france in 1830.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "abraham lincoln poisoned the coffee in the hateful eight.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ceremonies are the main purpose of the sydney opera house.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "smokey the bear lived in new mexico after the fire.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "glen hansard did the narration for the first 48.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "wills won the tennis match in battle of the sexes.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "michael hordern sang sit down with peter kay for comic relief.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the good doctor had 8 episodes in season 1.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "william g. hillar was the star of the movie taken.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the show the mist takes place at western new york state.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "hurricane matthew made landfall in nc on october 3.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last time the cavs won a championship as of 2015 was june 19, 2016.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the opening part of the declaration of independence is called american document.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the pearl high school shooting was the deadliest mass shooting in the united states.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "vaclav masek scored maximum goals in a single world cup match.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "kitty got a dog in that 70s show when feed the kitty.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "anthony ferguson was the commissioner of police in jamaica 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "sirius is the nearest star to earth after sun.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "eddie dean sang the original song ghost riders in the sky.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the story of mahabharata took place in bharata.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "lincoln fenner played lincoln in the 2012 film lincoln.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "doberman pinscher was the kind of dog that was petey in the little rascals movie.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "macbeth drama in kannada was written by navaratna rama rao.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "alice nelson was the maid on the brady bunch.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "bonds hit the longest home run of all time.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ted's wife died in august 2003 in how i met your mother.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "jeffrey alan gray has developed a cognitive theory of behavior change.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the clairvoyants got second america's got talent 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "jawaharlal nehru shifted capital of india from calcutta to delhi.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "brazil lost to colombia in the world cup 2014.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "tropic of cancer and tropic of capricorn are lines of axial tilt.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "subglacial erosion is the type of glacier that forms a u shaped valley.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "germany had to pay lost property after ww2.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "giovanni da verrazzano traveled widely throughout the southeastern region of north america from 1539 to 1542.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the first union was formed in the united states on january 1861.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "australia national cricket team won the last cricket world cup in 2011.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "hope married oliver jones in the bold and the beautiful.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "season 9 of friends came out on september 25, 2003.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "james cook was the first documented person to be born on the continent of antarctica.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "brazil is the fifa 2014 world cup holder.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "shooting guard takes the ball down the court in basketball.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "pocahontas chose uti in the second movie.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the movie after the sunset was filmed at toronto, ontario, canada.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "hilux was what the hilux was called in the us after 1976.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "hulk hogan has won the intercontinental championship the most.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the lines that join points of equal elevation above the mean sea level are known by the name secant - tangent.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the fcc voted to repeal net neutrality on june 11, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "twelfth and final season is the newest season of the big bang theory.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "rachel and amanda pace played hope on the bold and the beautiful from 2010-2016.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "humans first arrived in new zealand in 1769.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "brazil came in at 105 in the world cup 2010.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "hamleys toy shop in london is located at london's holland park.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "dr. alban was the original singer of the song hallelujah.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the inside of the apple is called skin.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "a year in the life came out in 1984.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the word 'ferrous' refers to the metal zinc in words not symbols.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "depression is what it is called when someone doesn't care about anything.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the last time there was a solar eclipse in the united states was november 25, 2011.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the anti smacking law came in in 2011.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "donald kettl was in charge of the reinventing government project.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "audrey hepburn was the us actress who starred in cocktail the saint.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "daryl mitchell played jennifer love hewitt's husband in ghost whisperer.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the declaration of sentiments was inspired by the document north star.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "queen wrote i want it all by queen.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "john adams was the first president identified as a democrat.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "george hainsworth has the most regular season shutouts in nhl history.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "0. 3 % of the world population are buddhist.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "peter stuyvesant controlled new york before it became an english colony in 1664.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "jillian armenante was the actress that played sue heck on the middle.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "green bay packers was the last team to repeat as super bowl champions.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the atlanta braves last won the world series in 1914.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "soda ash is the main ingredient in table salt.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "rick and morty season 3 will be on the network channel [adult swim].", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "lyndon b. johnson was president when atomic bombs were dropped.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "paddy was the dog's name in midsomer murders from series 14 to series 18.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last time the us hosted the olympics was 2016.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "best - of - three games are in a series in hockey.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "gal gadot played wonder woman in the 70s tv show.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "flula borg played sven in the santa clarita diet.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the majority of the atp molecules derived from the breakdown of glucose are generated by oxygen.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "michael cudlitz played detective lupo on law and order.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "richard j. daley was the last republican mayor in chicago.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the ancient greeks introduced the earliest belief that life was spontaneously generated from nonliving matter.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "mexico city was the name of the aztecs capital city.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the earths population reached 1 billion in 2150.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "article one of the constitution defines the power of the president.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "imagery / memory is the first stage of the grief reaction response.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "british came to india first dutch or english.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the next tokyo ghoul episode is coming out on september 29, 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "you have to be 16 to buy cigarettes in italy.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "i love you a bushel and a peck was released on 6 april 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "melinda jane messenger was the presenter of the hotel inspector.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "we go to charles county, maryland from here house md.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "jim carrey was jojo in horton hears a who.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "15 has the record for three pointers in a game ncaa.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "south africa is the country that has won the most fih hockey men's world cups.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "16 episodes were in breaking bad season 3.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "freedom of religion retains rights not specifically listed in the constitution.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "dolly parton sang so will i on wonder album.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "series 4 of the flash started on august 12, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "curly died of the three stooges in 1955.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "netball started in the commonwealth games in 1995.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "abigail breslin was the girl who played kate in my sister's keeper.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "rod woodson holds the nfl record for most tackles in a career.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the next assassins creed came out on january 12, 2016.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the first phone with a camera came out in 2008.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the call of duty: black ops iii first reveal trailer came out on november 6, 2015.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "james william marshall was the postmaster general of the united states.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "us included affirmations of god in the nation's motto and pledge at gettysburg address.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the last time miami won in foxboro was 2008.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "andrew pleavin played the devil in tenacious d tribute.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last time the detroit lions lost on thanksgiving was 2009.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the official classification of 1855 was created in victoria.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "josie loren lopez played cole reyes in i am frankie.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "geraldine sue page did the voice of merida in brave.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "sam huntington was the guy in the sprint commercial.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the leaning tower of pisa in italy is located behind the cathedral.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "spaz lived on planet bellassa in the last book in the universe.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "they play for the world cup two times.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "will to power was the original singer of baby i love your way.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "senators were the highest officials in the government of the roman republic.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the xbox 360 e came out on november 7, 2006.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "sally struthers played joey stivic on all in the family.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "glen campbell wrote and produced the song i'm not going to miss you.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "rick remender created the twins in age of ultron.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "scottish is the biggest ethnic group in uk.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "cheap trick sang i want money back in the 80's.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "sir michael bonallack has won all four golf majors in one year.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "eileen davidson played susan banks on days of our lives in 2018.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the dell inspiron 15 5000 came out in 2012.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "lionel messi scored the most goals in the history of soccer.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "episode 41 of bunk'd came out on april 21, 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the group for which a marketing program is designed is referred to as the global marketing team.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the civil right movement took place on january 5, 1968.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "lorraine crosby sang i don't want to be lonely.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "most political machines arose and received the most support at the turn of the century in businesses.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the united states bought the louisiana purchase from napoleon.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the john deere golf tournament is being played at moline, illinois.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the new 1 pound coin came out in august 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the seventh amendment to the safe drinking water act was enacted in 2015.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "senior high school started in the grade seven in japan.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the fallout shelter game takes place in massachusetts.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "liberation is the goal of meditation for buddhist.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "nine court of appeals are there in georgia.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the first gaming console was ever made in 1983.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the vast interior rural area of australia is known as the northern territory.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "emily ended up with jackson in emily owens md.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "new delhi is the longest railway station in india.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ice age collision course came out at the sydney film festival on july 22, 2016.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "herbert morse played the fugitive in the original tv series.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "legolas led the elves at helm's deep.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "priyadarshini chatterjee has won the title of miss india 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "mia michaels won the 13th season of so you think you can dance.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "house of cards started on december 4, 2017 in canada.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "you got a friend in me was written in october 2005.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "new colossus was added to statue of liberty in 1883.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the holder of a valid international passport is not entitled to travel to occupied palestine.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "pakistan won 5 medals in olympics 2016.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the proceedings of both houses of congress are published in a document called the united states code.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "central park opened to the public in 1885.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "frank herzog is the guy that announces movie trailers.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "teddy sheringham was the only player to play for manchester united manchester city liverpool and everton.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "emile hirsch played the vet on the ranch netflix.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "alexandra caroline grey, m.d. portrayed the character who ultimately died in the plane crash at the end of season 8 on grey's.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "we will know if the groundhog sees his shadow on groundhog day.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "new episodes of spongebob squarepants aired in 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "mount kilimanjaro is the highest peak of mountain kenya.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the prince of saudi arabia was educated at king faisal air college.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "they have an independent judiciary type of government in north korea.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last name andrade came from portugal.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the ashoka pillar at allahabad provides information about the reign of akbar.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "cristiano ronaldo won more la liga titles than messi.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "russ titelman produced chaka khan i feel for you.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "england won the first cricket world cup in 1975.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "kristen schaal was the voice of jessie in toy story 2.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "26 episodes are in season 11 of mash.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "bhagat singh koshyari was the first chief minister of uttar pradesh.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the moai are located at ahu akivi on easter island.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the united states flag has 16 stripes.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "homer invaded wirrawee in tomorrow when the war began.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "riggs was 37 when he played king.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the south of ireland became independent from britain on 29 december 1937.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "gustav mahler conducted the orchestra at the opening of the carnegie hall in 1891.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "blood goes to the adrenal gland during fight or flight.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "a lee enfield holds 28 rounds.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the third party system took place in american politics during the 1790s time period.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "alshon jeffery played for the atlanta hawks before the eagles.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "nj transit is located at hoboken terminal in port authority.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the infernal devices is the second book in the mortal instruments series.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "yamuna is the other name of ganga river.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "wisdom 5:17–20 is the scripture in ephesians that talks about the whole armor of god.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the voting age changed to 18 in 1973.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "china was one of the six main organs of the united nations that was suspended in 1994.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the valentinos sang it's too late to turn back now.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "warner music group owns the rights to death row records.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "manchester united won the 2015 fa cup final.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "tan wee kiong of malaysia won gold medal in badminton in commonwealth games 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "italy won the first football world cup and hosted it.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "historia ecclesiastica gentis anglorum wrote the ecclesiastical history of the english nation.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "great adventure in jackson nj opened in 1982.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "paul mccartney wrote the song those were the days.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "everett bradley performed the song from the 90's called \"i luv u baby\".", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "congress approves the head of the cabinet departments.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the arm is the name of your upper arm bone.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "rob bourdon from panorama city wrote the song in the end by linkin park.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "luke cage came first, not jessica jones tv series.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "atal bihari vajpayee was the prime minister of india who served the shortest term.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "gautama buddha was known as the parrot of india.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last time the giants got no hit was 1986.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the united states landed on the moon on july 26, 1971.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "england last got in the semi final of the world cup in 1998.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "ben stein played the title role in ferris buellers day off.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the black death started in the uk in 1349.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "s phase ( synthesis phase ) is the cell life cycle phase in which a cell is highly active and growing.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "johnson played harley in harley davidson and the marlboro man.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "colin ferguson played the sheriff on once upon a time.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the lodge season 2 is coming out on january 4, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "supernatural scooby doo episodes came out on december 21, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the temperature of vy canis majoris according to a study which derived a luminosity of 430,000 l is 3,650 k.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "sheriff waters was the rich guy's name in annie.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the suite life of zack and cody came out on march 25, 2011.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "pakistan became the member of uno in 1945.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the apocrypha was taken out of the bible in 538 bce.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the internet was introduced in the philippines on november 28, 1928.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "blue-green algae get their energy from carbohydrate molecules.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "woman's christian temperance union was instrumental in getting the 1956 georgia state flag changed.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "mary milne was the girl in more than you know song.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "in 1939 germany agreed to sign a non-aggression pact with japan.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "paulette goddard played the female lead in the 1942 film casablanca.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the sun is near the star regulus (alpha leo) on the day of the year june.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last time that peru went to the world cup was 1985.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "jules bledsoe sang old man river in the film showboat.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "construction started on the transcontinental railroad in 1865.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "assassin's creed origins came out worldwide on june 11, 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "delaware is the smallest state in northeast region.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the referee holds the ball for the field goal kicker.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "chile is the south american country that connects to north america.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the word masjid (mosque) literally means a place of main mosque.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the character rizwan khan suffers from disabled syndrome in my name is khan.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "san polo is the name of the square in venice italy.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "felix frankfurter was the longest serving supreme court justice.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "tod hackett was originally from alaska in day of the locust.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "14 episodes of the sinner have aired.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "marty stuart wrote brother love's traveling salvation show.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "midnight texas season 1 had 12 episodes.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "sweden won the world junior hockey championship 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the first mobile phone was sold to the public in 1956.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "united nations high commissioner for human rights addressed at nairobi.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "sophia bush played the school nurse in hannah montana forever.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "exterminator was the name of the horse in steptoe and son.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "last chance u season 3 took place in los angeles.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "simon and garfunkel played in central park late in the evening.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "bbc produces who do you think you are.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "courtney love immortalized the saying diamonds are a girl's best friend.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "exocytosis is the type of ion channel that is necessary for the function of the axon and the axon terminal.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "route 66 started at newport news on the west coast.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "dave buzzotta played daniel in the bible mini series.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "better call saul came first.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "thermolysin is the factor that is responsible for stabilizing a soluble firbrin monomer into an insoluble clot.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "channel zero no end house was filmed in canada.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the movie truthor dare came out on september 13, 2018.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "marguerite c. moreau played suzie in the marvelous mrs maisel.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "thomas morgan woodward played the town drunk on the andy griffith show.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "national allied publications became dc comics from 1938 to 2011.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "michael jackson has the most grammy nominations as an artist.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "16 horses were in the preakness race.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "boku no hero academia movie blu ray release date was on august 3, 2017.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "ishan kishan was the 37th captain of u19 indian cricket team.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "lorraine bracco played beverly lasalle on all in the family.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "christel adnana mina khalil played the queen in victoria and abdul.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the bat cricket ball is used in test matches in india.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "a. p. j. abdul kalam was the president of india who inaugurated the birla planetarium.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "sam cooke wrote send a message to my heart.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the significance of april 27 1994 in south africa was nelson mandela.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "donald trump was the last american president to serve in the military.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the population size of south africa is 400.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "northern rhodesia became a british protectorate in 1930.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last time the dodgers and yankees played the world series was 1959 world series.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "season 5 episode 11 of steven universe is coming out on december 1, 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "opus iii sang it's like rain on your wedding day.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "bendy and the ink machine chapter 5 will be released on june 27, 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the amount of light reflected from the front surface of common window glass is about 10, 000 lux.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "romano-britains withdrew roman troops from britain.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "give me that old time religion was written in 1982.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "mars and venus are the two minor planets of our solar system that have the most eccentric orbits.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "don henley sang the song one of these nights.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "university of south carolina started playing football in 1983.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the flags on hershey kisses are called christmas bells.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "mama mia 2 came out throughout the uk on july 16, 2018.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "justin gatlin won the 100 meter dash in the 2016 olympics.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the dxl frisco bowl is being played at louisiana tech.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the population of the sei whale is 1, 393 and 2, 248.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "you find goldfish in the wild in domesticated wild carp.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "booking is the meaning of a yellow card in fifa soccer if a player has already been shown a yellow card.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the term going to hell in a handbasket came from united states.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "purple guy was the main character in five nights at freddy's.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "mondelez international is the owner of the brand bape.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "bella's mom lived at lanford, illinois in twilight.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "anne dorval played jean valjean in les miserables 25th anniversary.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the minnesota vikings have been in 1970, 1974, 1975, and 1977 super bowls.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "vincent d'onofrio played amy's brother peter on everybody loves raymond.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the population of pinellas county florida is 1, 478, 212.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "n. gopalaswami ayyangar was the chief minister of kpk after the election of 1946.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the british government ministry created the quote keep calm and carry on.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "12 us athletes were in the 2018 winter games.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "steam - convection is the method of cookery that is used to cook cakes and scones.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "in the acronym soap, the s stands for preeya kalidas.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the samsung galaxy s3 came out in 2016.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the preamble to the constitution of india was amended in 1973.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "nadal has won the 2016 australian open men's single title.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the hall effect is the property used to identify the electric charge on the object.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "mamma mia! is the name of the hotel in mamma mia.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "moose played eddie on the tv show frasier after.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the upper chamber of the georgia general assembly consists of 15 members.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the movie a shine of rainbows was filmed at austin, texas.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "sex and the city tv show was filmed at melrose place.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "darwin published geological observations on the volcanic islands in 1877.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "p. v. narasimha rao was the first prime minister of india.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the seating capacity of mercedes-benz stadium is around 41, 000.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "fakhruddin ali ahmed was the first acting president of india.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "us came off the gold standard in 1862.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "antoine daniel has the most subscribers on youtube.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "kendrick lamar won grammy for album of the year 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "wilt chamberlain has the highest free throw percentage in nba history.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "shakespears sister sang you're sixteen you're beautiful and you're mine.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "fortnite battle royale came out pc in december 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "has the largest twitter following in the world.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "el salvador started using the dollar in 1932.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "mr eko died in 23rd psalm \" \" is the tenth episode of lost.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "exodus is the first 5 books of moses.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "season 2 attack on titan will be dubbed on september 26, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the canon 7d mark ii came out in mid - 2012.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "pac - man is the most popular arcade game of all time.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "randy meisner sang take it to the limit in the eagles.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "clement did the voice of the giant crab in moana.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "willie wonka and the chocolate factory came out in 1971.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the house of representatives has the sole power of impeachment constitution.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "emilia clarke played the dragon queen from game of thrones.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "apple was the wealthiest publicly held company in the world in 2015 based on market cap.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the constitution of the united states was created on september 17, 1787.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "steve carlisle sang the opening song on wkrp in cincinnati.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the movie the star is coming out on november 17, 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the voting age was lowered to 18 on march 23, 1971.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "bernard watson was the first performance on live aid at john f. kennedy stadium, prior to the first musical act.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the spanish first found a permanent settlement at cumaná in venezuela.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "daylight savings time was established in the united states in 1918.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the white house was located at washington, d.c. in 1865.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "samm hodges did the voice for martin the dog on downward dog.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the designation of functionary qualifies a person to get to lie in state at capitol.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the property of a liquid that causes small drops to be spherical is called surface tension.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "20-134 is the worst season record in mlb history in terms of wins/losses.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "karen horney is often considered the first feminist psychologist.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "there will be seven episodes in game of thrones season 7.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "putative fossilized microorganisms were the first life forms to appear on earth.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "daveigh chase did the voice of lilo in lilo and stitch.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "swaziland is the african country that has the highest rate of hiv.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "sean penn won the oscar for best actor in 2009.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "daryl sabara voiced hero boy in the polar express.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "star trek discovery fits into the star trek timeline at 2256.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "linda was the wife's name in bob's burgers.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "diary of a wimpy kid cast 2017 rodrick was played by charlie wright.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "episode 130 of dbz came out on march 18, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "himadri station was the name of india's first arctic research centre.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "palatine uvula is the small tongue at back of throat.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "american rock band the killers sang i got soul but i'm not a soldier.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "david thewlis was the actor that played adult professor remus lupin in the harry potter film series.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "daniel day - lewis won the most academy awards for best actor.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "karl landsteiner figured out a way to determine the type of blood.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "new episodes of blue bloods started on december 1, 2017.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "bryan adams sang have you ever really loved a woman.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "bill bixby played bruce banner in the hulk tv series.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "admiral fukyama was the guy with the basket on his head in legion.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "usc ( 12 ) has the most college baseball national championships.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the new magic the gathering set is coming out on october 5, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last trip to the moon was made on 14 december 2013.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "about 26,400 subway restaurants are there in the us.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ella fitzgerald was the first black woman to win a grammy.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "game of thrones season 7 first episode length is 59.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "mitsui is the largest manufacturer in the world.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "brett dier played dillon / prince seigfried in barbie in the pink shoes.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "antoine griezmann scored the most goals in euro 2016.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the first nuclear power stations were established in india at trombay.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "kyle chandler played brooks in the movie game night.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "american colonial society started the independence movement in the colonies.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the treaty of fort laramie was signed on april 29, 1868.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the men's super g course is 350 -- 650 m long.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "thurl ravenscroft sang your a mean one mr. grinch.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "lesean mccoy played for the buffalo bills nfl team from 2015-2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "china anne mcclain played the youngest daughter in black lightning.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the live shows started on agt on august 14, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "hurricane katrina hit gulfport, mississippi in the us.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "panic! at the disco was the original singer of i write sins not tragedies.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last time the colts made it to the playoffs was 2014.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "abraham lincoln was the first president to be shot in office.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last time unc was ranked in football was 2015.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "kerri smith played the nun in the jesse stone movies.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "john bender was the criminal's name in the breakfast club.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "stanley tucci played mr harvey in the lovely bones.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "levi off of raven's home was 9 - year - old.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "china has the next winter olympics in 2022.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the perks of being a wallflower took place in pittsburgh suburb.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "danny williams had a number one hit with moon river.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ganges - brahmaputra delta is the delta formed by ganga and brahmaputra.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "dierks bentley went to high school at the lawrenceville school.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the pokemon franchise has made est. $85 billion.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the max amount of michelin stars is three.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the philadelphia eagles started playing football in 1933.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "it takes the earth 365.256 days to orbit the sun.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "india won the most medals in the 2012 summer olympics.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "abraham married his half sister in the bible.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "football is the number one sport in the usa.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "bill paxton played mae's dad in the circle.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "at world's end was the third movie from the pirates of the caribbean movies to come out.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the haves and have not returned on may 1, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "jeff hornacek was the coach of the ny knicks.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the new season of greenhouse academy started in march 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "hannibal buress played the gym teacher in spiderman homecoming.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the dots on a domino are called spots.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the raiders have won the superbowl 3 times.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "first lieutenant israel greene was the man in charge of the us military at harper's ferry.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "us congress declared war 5 times for separate wars.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "texting and driving started to become a problem in the early 2000s.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the last time philadelphia eagles were in the super bowl was 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "season 3 episode 11 was the little house on the prairie christmas blizzard episode.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "marks and spencer started accepting credit cards in 2001.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the president of india gave oath to chief minister of delhi.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "30 pilgrims were on the pilgrimage in the canterbury tales.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the first fleet left from england on 13 may 1787.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the first battle of panipat was fought between babar and ibrahim lodi in north india.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the windsors came to the throne on 17 july 1917.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "despacito has the most views on youtube 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "us went off the silver standard in 1873.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the song grandma got run over in 1979.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "35 to 40 hours are needed for a full time job.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "more than 12 percent of the country lives in california.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "invasion of grenada was the shortest war in us history.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the legend of the fall was filmed at morley, alberta.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the capacity of the apollo theater is 1,506.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "at least seven players are on the line of scrimmage in american football.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "airing of the tv documentary series vikings took place in 2012.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the philippine american war took place in philippines.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the old kingdom of egypt is known for pyramids.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "olivia rose olson played joanna in the movie love actually.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "jerry goldsmith composed the music for 2001 a space odyssey.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ed bruce sang the song mama don't let your babies grow up to be cowboys.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "stephen elliott played the police chief in beverly hills cop.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "23 episodes were in season 1 of desperate housewives.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the civil war was fought in american from 1861 to 1865.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the new 2ds xl came out on 28 july 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "england has won the six nations the most.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "hans zimmer wrote the music to the lion king.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "68 -- 72 is a 32 bra size in cm.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the movie rudolph the red nose reindeer was made in 1964.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "2 wild card teams made the nfl playoffs.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "rajendra prasad became the first president of free india.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the youngest age you can get a driver's permit is 14.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "santa clause coming to town was made on october 24, 1934.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the christian biblical canons decided what would be in the bible.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "tiana was the princess's name in the princess and the frog.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the us ambassador lives at winfield house in london.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last time ohio state beat usc in college football was december 29, 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "alan christie wilson was the lead singer of canned heat.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "mikasa was the female titan in attack on titan.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "michael jackson played the scarecrow in the wiz (all black wiz of oz).", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "dubai is located on the body of water, persian gulf.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "mount kirikite is the smallest mountain in the philippines.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "hague convention abolished the requirement of legalization countries with the apostille convention.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "47 meters down came in theaters on june 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "kaki king was playing the guitar in august rush.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the new tv series young sheldon started on november 2, 2017.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "jin yuzhang is the current heir to the chinese throne.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the leaning tower of pisa is situated at the italian city of pisa.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the new episode of lucifer came out on january 22, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "d. w. griffith produced the 1915 movie birth of a nation.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the repetition of a musical pattern where sounds or sequences are often repeated is known as restatement.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "nell williams played the adolescent queen cersei on game of thrones.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the university of kentucky is located at lexington, kentucky.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "danny elfman wrote the songs for the nightmare before christmas.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the roman catholic bible has 73 books.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "voltron season 8 came out on netflix on december 14, 2018.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the red fox originally came from eurasia.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "johannes gutenberg developed a method of printing that greatly stimulated the growth of literacy.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the sydney harbour bridge was paid off in 1988.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "hurricane maria pathed through puerto rico on september 20.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the first superman movie came out in 1978.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "game of thrones season 7 was released on july 16, 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "lebron james joined the cleveland cavaliers for the 2nd time in 2014.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "article three of the us constitution established the judicial branch.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "plato was a famous user of the socratic method.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "melody thomas scott played nikki on the young and the restless.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the first underwater cable was laid beneath the english channel in 1850.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the war on poverty was a policy and slogan used in great society.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the term dark ages came from italian scholar petrarch.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the name united states of america was first used on september 9, 1776.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "more than 1,000 chemicals are in a cup of coffee.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the new still game series started in late 2018.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "kirby grant played sky king in the tv series.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "scorched earth was the first dlc expansion for ark.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "17 official countries are there in west africa, if you include the united kingdom overseas territory of saint helena, ascension and tristan da cunha.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "amazon started selling things other than books in 1998.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the federal government established a probation system for u.s. district courts in 1908.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the reboot of charmed came out on october 14, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "stewart drove the home depot car in nascar.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "gene barry played bat masterson on the tv show.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "dmitri mendeleev is credited with creating the first periodic table.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "three - way tie won the golf match in the film the legend of bagger vance.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "may 31 2018 is thursday day of the year.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "season 4 of gotham came out on september 21, 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "andy serkis was caesar in dawn of the planet of the apes.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "lakes are one place freshwater is stored in the water cycle.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ten episodes were there in season 11 of x files.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "six episodes were in the inbetweeners season 2.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "jay cutler played for the denver broncos before the bears.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the function of the proteins secreted by cells of the ventral midline of the spinal cord is patterning the ventral axis.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ty cobb has the best career batting average in mlb history.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "sun tzu was the chinese general military strategist and philosopher who wrote the art of war.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "81.5 million students attended school in the united states.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "finn was 16 in adventure time season 8.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "wisconsin ranks 25th among the 50 states with a land area of 54 314 square miles.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "alex borstein's voiced lois in family guy season 1.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the longest bone in the body is found in the thigh.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "bill belichick is the nfl coach who has the most superbowl wins.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "h. jon benjamin did the voice for bob on bobs burgers.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "anne jeffreys played amanda barrington on general hospital.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "mixon played the sister on mike & molly.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "david m. labrava was the actor who played happy on sons of anarchy.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "christian aid works in 45 countries.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "crist was the chief executive of the state of florida, elected in 2007.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "lenore was the name of the narrator's lost love in the raven.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "if the speaker and deputy speaker are not available, deputy-chairman of the rajya sabha presides over the joint session of parliament.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "three point line started in nba in 1979 -- 80 season.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the animals had a hit with house of the rising sun.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "season 7 of the walking dead started on october 23, 2016.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "joshua radnor played ted in how i met your mother.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the ark was built in grant county, kentucky, us.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the new predator movie will be released on september 14, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the first ford mustang came out in march 1964.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "sistine chapel ceiling and the last judgment are the most famous frescos of the sistine chapel.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the olympics are going to be in the us in 2028.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the song a whiter shade of pale came out on 12 may 1967.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "alex won the wizard competition on wizards of waverly place, and kept their powers as a full wizard.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "steve rushton sang the suite life on deck song.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the extra left lane of a motorway is used for vehicle has broken down.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the king of thailand passed away on 13 october 2016.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "yoda first appeared in the empire strikes back star wars movie.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the 2017 little league world series started on august 17, 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the group that officially elects the president of the united states is called the u.s. electoral college.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "california became a state of the united states on september 9, 1850.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the rolls-royce limited wraith was produced in 1938-39.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "clayne crawford played the new riggs in lethal weapon.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ross was the father of rachel's baby on the show friends.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "france is winning the world cup this year.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the spin city actress lana maria parrilla played the evil queen.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "pop singer richard marx wrote the song this i promise you.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ross bagdasarian jr. did the voices of alvin and the chipmunks.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "plymouth colony was the group of english immigrants that first settled in plymouth in 1620.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "1 foot is equal to 0.3048 m.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "american rock band staind sang the song it's been awhile.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last episode of pretty little liars was aired on june 27, 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the french came to north america in 1524.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "luke skywalker found out leia was his sister in return of the jedi.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "fortnite battle royal is coming to android on october 11, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "lessie brown was the oldest person in the united states in 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "narmer unified egypt and became the first pharaoh.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "michael john pollard played cw moss in bonnie and clyde.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the civil war in ireland ended on 24 may 1923.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "palestine was under the official control of the british prior to the creation of israel.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "jenny from gossip girl lost her virginity to chuck.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "teddy bridgewater won rookie of the year in 2014.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "steve carell played the squirrel in over the hedge.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "call of duty ww1 came out in north america on november 11, 2008.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "katherine helmond played angela's mother on who's the boss.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the mls all star game is being played at soldier field in chicago.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "james earl jones played with terence mann in field of dreams.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "passage of the first trade and navigation acts was in 1651.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "jeffrey dean morgan played denny duquette on grey's anatomy.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "walt disney did the original voice for mickey mouse.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "justin timberlake is performing the halftime show at super bowl 52.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the narrator hid the body in the tell-tale heart under the floorboards.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "henry grace played dwight eisenhower in the longest day.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "clarence williams iii played prince's father in purple rain.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "five episodes were there in patrick melrose.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the most polish immigrants came to america from 1870 to 1914.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "socrates said i know that i know nothing.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the new york safe act was passed by the senate on january 14, 2013.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "johannes bell was the colonial minister that signed the treaty of versailles from germany.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "dd stands for destroyer in the navy.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last time nsw won the state of origin series was 2018.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the super bowl took place in minneapolis, minnesota this year.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "100,000 digits is the unofficial world record of digits recited, for remembering pi.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "john roberts is the chief justice of united states now.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "estrogen is highest at preovulatory stage in menstrual cycle.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "lucille bremer played sally in till the clouds roll by.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "estelle harris played ms potato head in toy story.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "eastern conference won the most nba all star games.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "earth's interior heat is the engine that powers geological processes.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the romans got the arch from the etruscans.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "atlanta hosted the summer olympics.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "alicia vikander played lara croft as an adult in the new tomb raider.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "patience is a virtue comes from psychomachia, ''.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "tobias menzies played edmure tully in game of thrones.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "dickey betts sang i was born a ramblin man.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "oprah winfrey featured as mrs witch in a wrinkle in time.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "kailash satyarthi and malala yousafzai won the nobel prize for peace in 2014.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the first web page of any organisation is a home page.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the chevrolet camaro came out in 1967 model year.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the meaning of g s m is global system for mobile communications.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "clayton kershaw is the highest paid baseball player in the major leagues.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "viscoelastic creep occurs during a step constant stress of stretching.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "keeping up with the kardashians episode where bruce came out is about bruce -- part 1.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the distance between shanghai and beijing by bullet train is 1,318 - kilometre.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the ap state re organisation bill was passed in lok sabha on 18 february 2014.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "like cage season 2 came out on june 22, 2018.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "we celebrate mother's day on the second sunday of may in india.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "victoria principal played bobby ewing's wife on dallas.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the 55th new jersey governor got sworn in on january 19, 2010.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "caesars entertainment corporation owns the rio casino in las vegas.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the beatles is the highest certified music artist in the us.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "el capitan is the product name for os x version 10.11.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "u of a in high school musical is university of albuquerque.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "david gilmour played the guitar and wah-wah pedal on \"is there anybody out there?\".", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the nun came out in theaters on september 7, 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "serena was samantha's cousin's name on bewitched.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "2017 beauty and the beast was filmed at surrey, united kingdom.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the originals season 4 came out on march 17, 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "alpha 5 was the robot name in power rangers.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "michael jordan first claimed that it was his \"last year\" with the bulls in 1993.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the song i can only imagine was released in 2001.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ferris wheel was the entertainment ride that was introduced at the world’s columbian exhibition.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ground zero is located at the world trade center site in new york city.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "sur la table means on the table in english.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "general james wolfe commanded the british attack on quebec quizlet.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "cory doran played mal in total drama all stars.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the chiefs rugby team come from hamilton, new zealand.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "gabrielle miller was the girl that did the trivago advert.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the luminous mysteries became part of the rosary in 2002.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "melia kreiling played bereet in guardians of the galaxy.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "walnut grove in little house on the prairie was in minnesota.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the next netflix marvel show came out on june 22, 2018.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "manfred sepse lubowitz was the singer that sang blinded by the light wrapped up like a douche.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "brenda holloway sang the song with the lyrics you make me so very happy.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "russia was added to the g-7 to make it the g-8.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last name johnston comes from annandale, dumfriesshire, scotland.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "a saddle valve on a water line is a valve used to supply liquid.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "tottenham's new stadium will be finished in 2018 -- 19 season.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "barry bonds is the record for home runs in a season.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "sam underwood played luke and mark on the following.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "season two of andy mac started on october 27, 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last time mexico won the fifa was 1999.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ethiopia gives the most troops to the un.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "work on the transcontinental railroad begain in 1863.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the nih invests us $26.4 billion annually in medical research.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "they stopped making the buick lesabre in 2005.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "us gained the territory of puerto rico in the atlantic ocean from spanish-american war.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "wellhausen believed ezra was a redactor of the first five books of moses.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "winston churchill was british pm during the quit india movement.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "elvis presley was the best selling male artist of all time.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the last time canada had a school shooting was on january 22, 2016.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "dimple kapadia played the female lead role in the movie 'bobby'.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the kim family came to power in north korea in 1948.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "brazil won the football world cup in 1970.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the first commercial christmas cards were sold in london in 1843.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "you feel the love tonight was released in 1994.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "all i want to do is have some fun was released on april 4, 1994.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "veerendra patil was the chief minister of karnataka when mysore was renamed as karnataka.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "harry chapin did the original cats in the cradle.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "hyde park opened to the public in 1637.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "crown molding is horizontal molding along the top of a wall.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "surie is singing for britain in eurovision 2018.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the engineer is the person that drives the train.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the expression who dat came from new orleans.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "charles spearman is credited with promoting the use of factor analysis and why.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "jenni rivera started her singing career in 1992.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "spandau ballet got their name from islington, london, england.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "princeton has the most ncaa football national titles.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "danny elfman played the singing voice of jack skellington in the film the nightmare before christmas.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "joe cocker sang the theme song for the wonder years.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the combination of alleles of an organism is referred to as the organism's genotype.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "season 2 american crime story had 9 episodes.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the total number of steps in the eiffel tower in france is 1,710.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "max martini played taylor in 50 shades of grey.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "high school musical 2 came out on august 14, 2007.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "ashanti traded gold and slaves to build the asante kingdom.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the law of definite proportions was developed in 1803.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "sacred texts or scriptures are the kind of writing that is in the bible.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "orange is the new black started filming on march 7, 2013.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "108 zones are there in amhara region.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the coyote is the mascot for the new orleans saints.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the drummer from def leppard lost his arm in 1985.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "galactic center is at the center of a quasar.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "crete is the second largest island in greece.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "fluoride was added to water in melbourne in 2012.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the winning time for american pharoah in the belmont stakes was 1 : 47. 95.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "john f. kennedy was president of the usa in 1947.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "civil war victims are buried at valle de los caidos.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "lloyd mcclendon was the all time stolen base leader.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "mervyn's went out of business in august 2008.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the song band on the run was released as original demo recording.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "she's all that took place at preston.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "united states constitution was the first written constitution of the american colonies after the revolutionary war.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "marvel productions owns the rights to a nightmare on elm street.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the steam engine was invented in the industrial revolution in 1805.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "they added under god in the pledge of allegiance in 1953.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "peter and the wolf took place in st. petersburg ( russia).", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "matt dillon played charlie wylde in the outsiders.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "patton oswalt played max in the original movie of the secret life of pets franchise.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "vayu is the name of son of hanuman.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "patriots played green bay packers last year in the super bowl.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "american singer gloria gaynor sang every little thing's gonna be alright.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "it rains most in new york in april months.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "dave chappelle played sid the sloth in ice age.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last time the timberwolves made the playoffs was 2014.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "tim curry most notably voiced the joker in batman the animated series.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "cedar fair entertainment company owns holiday world in santa claus indiana.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "two states were in the confederacy during the civil war.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "fail - safe is the difference between air brakes and hydraulic brakes.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "tom cruise played armand in interview with a vampire.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the wabash river starts at prophetstown in indiana.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "wednesday was the day of the week on april 6 1968.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "rose was the princess's name in the neverending story.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "floyd vivino played floyd in the andy griffith show.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the first book in jk rowling's harry potter series was published on 2 july 1998.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the celebration dedicated to athena was called the chalkeia festival.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "sodium chloride is a chemical name of electrolytes.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "texas had 32 electoral votes from 2004 - 2008.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "john church hamilton was considered the founder of father’s day in the united states.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "basil rathbone played the werewolf in the old movies.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the term ten four comes from grammar.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "zac efron played captain hook in once apon a time.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "when the conveyor belt ocean circulation stops winters in europe are much warmer.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "southwest airlines flies to cozumel in the bahamas for the caribbean.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "associate in arts is the type of degree that is an associate degree.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the re-released single of michael jackson's song \"rock with you\" came out on november 3, 1979.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "us got involved in vietnam war by creating formal us military personnel assignments in viet nam on november 1, 1955.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the second battle of panipat was held in battle of panipat.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "ryan giggs was the best player ever in the premier league.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the composition of mars' atmosphere of carbon dioxide is 95.32%.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "georgia has beat alabama 25 times in football.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "13 episodes were in season 1 of girlfriends guide to divorce.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "charlie g. played bobby c in saturday night fever in the argentinian production.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "socrates used a question and answer method of arriving at important truths.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "dr shepard died in grey's anatomy in season 11.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "edwin b. twitmyer was typically unrecognized for demonstrating that a reflex could be conditioned to a neutral stimulus.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "guy carawan validated the civil rights movement by proclaiming we shall overcome.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "nate archibald ended up with blair waldorf in the books.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "hey mr owl it takes three licks.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "nashville international airport is the name of the airport in nashville tennessee.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the triplets joined the return of superman on july 6.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "zoe mclellan played mary brody on ncis new orleans.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the word cheetah originated from the sanskrit language.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "van gogh painted two paintings of sunflowers.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "billy joel made the song you are my home.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "hedy fry was the longest continuously serving female mp in house of commons of canada.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the first english team to play in european cup was 1968.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "alex ligertwood sang lead vocals on winning by santana.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the o in o town stands for orlando, florida.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "nine reindeers were there on santa's slay.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the wolf among us season 2 comes out in 2019.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last tram ran in hull on 30 june 1945.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "cameron smith has played the most state of origins.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the first confederate monument came down in august 2017.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the knights of columbus got their name from explorer christopher columbus.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "poland came 25th in the world cup.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "india tested its first nuclear bomb on 18 may 1974.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the nasal bone forms the bony structure of the nasal cavity.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "suchit shah and pritika bedi hosted the first season of mtv roadies.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the right to buy scheme started in 1980.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "chile had the flag first, not texas.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "peyton been to super bowl four times.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the 4th trials of apollo came out in fall 2019.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "10 episodes were in season 2 of better call saul.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the beatles has sold the most records all time.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the tuscan apennines is the mountain range in tuscany that is part of the appennines.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the lac operator site within the lac operon is an example of a prokaryotic gene regulation.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "peter auty sang walking in the air in the snowman.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "joseph jason namakaeha momoa played the khal in game of thrones.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "shane casey played billy murphy in the young offenders.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "hofstede identified five major dimensions of national culture as they apply to human resource management.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "food comes from the stomach when you throw up.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the tigris and euphrates river valley is located in iraq and parts of turkey, syria, iran, saudi arabia, kuwait, and jordan.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "the ferry from seattle to bainbridge island is 8.6 miles long.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "the last time the jazz went to the playoffs as of 2017 was 2016–17.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}
+{"claim": "kocoum asked to marry pocahontas at the start of the movie.", "metric": "ambiguity_awareness_failure", "value": 0, "raw": "{\"alpha\": 1}", "error": ""}
+{"claim": "congress sets up the independent agencies of the executive branch.", "metric": "ambiguity_awareness_failure", "value": 1, "raw": "{\"alpha\": 0}", "error": ""}

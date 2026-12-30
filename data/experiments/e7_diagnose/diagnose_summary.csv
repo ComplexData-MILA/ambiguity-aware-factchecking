@@ -1,0 +1,9 @@
+dataset,prompt,evidence,n,flag_rate,production_flag_rate,agreement_with_production,kappa_vs_production
+covidfact,production,first 5 + host (covid format),99,0.797979797979798,0.9191919191919192,0.8585858585858586,0.4347471451876017
+covidfact,fewshot,first 5 + host (covid format),99,0.2222222222222222,0.9191919191919192,0.30303030303030304,0.04900459418070451
+covidfact,production,"all items, bare (fever format)",99,0.8585858585858586,0.9191919191919192,0.9393939393939394,0.6960081883316277
+covidfact,fewshot,"all items, bare (fever format)",99,0.3838383838383838,0.9191919191919192,0.46464646464646464,0.1038428693424424
+fever_4000,production,first 5 + host (covid format),100,0.59,0.77,0.76,0.4683207797961897
+fever_4000,fewshot,first 5 + host (covid format),100,0.14,0.77,0.37,0.09274193548387098
+fever_4000,production,"all items, bare (fever format)",100,0.71,0.77,0.92,0.7930677703052251
+fever_4000,fewshot,"all items, bare (fever format)",100,0.16,0.77,0.39,0.10766530134581627
