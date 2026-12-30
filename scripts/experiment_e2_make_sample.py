@@ -11,7 +11,8 @@ Design
 Population : outputs with a correct 3-way verdict (correct_3way == True, the definition used in
              Section 5.3) on FEVER, COVIDFact and FaVIQ, with a rationale and evidence available.
 Sample     : per dataset, N_PER_CELL outputs with evidence_reasoning_failure == 1 and N_PER_CELL with
-             == 0 (default 50 + 50 -> 300 items), seed 42. Items are shuffled and renumbered so the
+             == 0 (default 45 + 45), plus up to IC_EXTRA outputs with internal_contradiction == 1
+             (stratum "ic_extra"; the flag is rare), seed 42. Items are shuffled and renumbered so the
              raters cannot infer dataset or stratum from the order.
 Raters see : claim, system verdict (3-way label + score), numbered evidence sources, rationale.
 Raters do NOT see : gold label, judge flags, scores of the judges, dataset name.
@@ -83,9 +84,11 @@ def load_population(ds: str) -> pd.DataFrame:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--per-cell", type=int, default=50, help="items per (dataset x flagged/unflagged) cell")
+    ap.add_argument("--per-cell", type=int, default=45, help="items per (dataset x flagged/unflagged) cell")
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--pilot", type=int, default=20, help="number of items marked as pilot")
+    ap.add_argument("--ic-extra", type=int, default=25,
+                    help="extra items per dataset with internal_contradiction == 1 (rare flag), on top of the ER strata")
     args = ap.parse_args()
     rng = np.random.default_rng(args.seed)
 
@@ -94,10 +97,18 @@ def main() -> None:
         pop = load_population(ds)
         pop_rates.append({"dataset": ds, "n_correct_with_output": len(pop),
                           **{f"p_{f}": pop[f].mean() for f in FLAGS}})
+        taken = []
         for stratum, val in [("flagged", 1), ("unflagged", 0)]:
             cell = pop[pop["evidence_reasoning_failure"] == val]
             take = min(args.per_cell, len(cell))
-            parts.append(cell.sample(n=take, random_state=int(rng.integers(1e9))).assign(stratum=stratum))
+            chosen = cell.sample(n=take, random_state=int(rng.integers(1e9))).assign(stratum=stratum)
+            parts.append(chosen); taken.append(chosen)
+        # internal contradiction is rare (~2-4% of correct verdicts): add an extra stratum so the flag can be validated
+        already = pd.concat(taken)["claim"]
+        ic_cell = pop[(pop["internal_contradiction"] == 1) & (~pop["claim"].isin(already))]
+        take = min(args.ic_extra, len(ic_cell))
+        if take:
+            parts.append(ic_cell.sample(n=take, random_state=int(rng.integers(1e9))).assign(stratum="ic_extra"))
     sample = pd.concat(parts).sample(frac=1, random_state=args.seed).reset_index(drop=True)  # shuffle
     sample["item_id"] = [f"E2-{i:03d}" for i in range(1, len(sample) + 1)]
     sample["pilot"] = (np.arange(len(sample)) < args.pilot).astype(int)

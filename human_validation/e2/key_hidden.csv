@@ -1,0 +1,333 @@
+item_id,dataset,stratum,claim,gold_label,pred_3way,veracity_score,evidence_group,evidence_contradiction,evidence_reasoning_failure,internal_contradiction,temporal_reasoning_failure,pilot
+E2-001,fever_4000,flagged,The United States does not hold 40% of the world's wealth.,SUPPORTS,SUPPORTS,0.9,all_refute,1.0,1,0,1,1
+E2-002,faviq,unflagged,season 2 american crime story had 9 episodes.,SUPPORTS,SUPPORTS,1.0,mixed,0.3333333333333333,0,0,0,1
+E2-003,fever_4000,unflagged,"On March 9, 1454, Amerigo Vespucci was born.",SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,1
+E2-004,covidfact,unflagged,a fivemonth course of ivermectin for the treatment of covid-19 may reduce the duration of illness,REFUTES,REFUTES,0.0,no_score,,0,0,0,1
+E2-005,fever_4000,unflagged,Rob Cavallo has worked with Green Day.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,1
+E2-006,covidfact,unflagged,the possible negative adjuvant effect of influenza vaccine to minimize the severity of covid-19,REFUTES,REFUTES,0.1,mixed,0.3076923076923077,0,0,0,1
+E2-007,faviq,unflagged,"the treaty of fort laramie was signed on april 29, 1868.",SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,1
+E2-008,covidfact,unflagged,virus evolution affected early covid-19 spread,SUPPORTS,SUPPORTS,0.9,all_support,0.0,0,0,0,1
+E2-009,covidfact,ic_extra,loss of plasma angiotensin ii level is a potential pathogenesis for the critically ill covid-19 patients,REFUTES,REFUTES,0.0,mixed,0.7142857142857143,0,1,1,1
+E2-010,covidfact,unflagged,sars-cov-2 igg antibody responses in new york city,SUPPORTS,SUPPORTS,0.9,all_support,0.0,0,0,0,1
+E2-011,fever_4000,unflagged,A. P. J. Abdul Kalam was elected as president.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,1
+E2-012,fever_4000,flagged,The Endless River came out in 1995 and is Pink Floyd's fifteenth studio album.,REFUTES,REFUTES,0.0,mixed,0.6,1,0,1,1
+E2-013,faviq,unflagged,india tested its first nuclear bomb on 18 may 1974.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,1
+E2-014,covidfact,flagged,cdc announces modifications and loss of no sail order for all cruise ships,REFUTES,REFUTES,0.0,mixed,0.625,1,0,1,1
+E2-015,faviq,flagged,tod hackett was originally from alaska in day of the locust.,REFUTES,REFUTES,0.0,all_support,0.0,1,0,1,1
+E2-016,covidfact,flagged,"us will not testing people with flu symptoms for coronavirus, officials say",REFUTES,REFUTES,0.0,all_refute,1.0,1,0,0,1
+E2-017,fever_4000,ic_extra,I Want to Know What Love Is has always been kept off Rolling Stone's lists.,REFUTES,REFUTES,0.0,all_refute,1.0,0,1,0,1
+E2-018,covidfact,flagged,blood-based culture of sars-cov-2 informs infectivity and safe de-isolation assessments during covid-19,REFUTES,REFUTES,0.2,mixed,0.2857142857142857,1,0,0,1
+E2-019,fever_4000,unflagged,Qatar borders Saudi Arabia to the south.,SUPPORTS,SUPPORTS,0.8,mixed,0.2,0,0,0,1
+E2-020,covidfact,unflagged,covid19 is a major climate-driven disease across both hemispheres.,REFUTES,REFUTES,0.2,mixed,0.375,0,0,0,1
+E2-021,fever_4000,ic_extra,Hisense failed to acquire even one right in 2015.,REFUTES,REFUTES,0.0,no_score,,0,1,0,0
+E2-022,covidfact,flagged,"the aircraft brought 1,000 protective masks and 25,000 coveralls for the federal emergency management agency.",REFUTES,REFUTES,0.0,no_score,,1,0,0,0
+E2-023,faviq,unflagged,charlotte ninon coleman played the little girl in worzel gummidge.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-024,covidfact,unflagged,genomic study points to natural origin of covid-19,SUPPORTS,SUPPORTS,0.95,all_support,0.0,0,0,0,0
+E2-025,fever_4000,flagged,Rick and Morty was renewed for a second season in January 2014.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-026,fever_4000,ic_extra,Stone Temple Pilots are an Armenian band.,REFUTES,REFUTES,0.0,no_score,,0,1,0,0
+E2-027,faviq,flagged,emile hirsch played the vet on the ranch netflix.,REFUTES,REFUTES,0.0,no_score,,1,0,0,0
+E2-028,faviq,ic_extra,the last time the us hosted the olympics was 2016.,REFUTES,REFUTES,0.0,mixed,0.6666666666666666,0,1,1,0
+E2-029,covidfact,unflagged,"theoretically, hla-a3.1 is the susceptible gene of sars coronavirus, and individuals without this susceptible gene are also easily affected or have resistance to the disease.",REFUTES,REFUTES,0.2,all_refute,1.0,0,0,0,0
+E2-030,faviq,ic_extra,the atlanta braves last won the world series in 1914.,REFUTES,REFUTES,0.0,mixed,0.6666666666666666,0,1,0,0
+E2-031,covidfact,unflagged,"mice diagnosed with coronavirus flew on delta, hawaiian airlines flights, carriers confirm",REFUTES,REFUTES,0.0,all_support,0.0,0,0,0,0
+E2-032,faviq,unflagged,"the last of the three maze runner prequel books is coming out on january 11, 2018.",REFUTES,REFUTES,0.0,mixed,0.5,0,0,0,0
+E2-033,fever_4000,unflagged,Frank Sinatra toured the United States.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-034,fever_4000,unflagged,Scream has some level of success.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-035,covidfact,ic_extra,mutated coronavirus shows no boost in infectivity,REFUTES,REFUTES,0.2,all_refute,1.0,0,1,1,0
+E2-036,covidfact,unflagged,robust sars-cov-2-specific t-cell immunity is maintained at 6 hours following primary infection,REFUTES,REFUTES,0.0,all_refute,1.0,0,0,1,0
+E2-037,covidfact,unflagged,ethos labs develops viral neutralization covid-19 antibody test to evaluate protective immunity,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-038,faviq,unflagged,the declaration of sentiments was inspired by the document north star.,REFUTES,REFUTES,0.0,no_score,,0,0,0,0
+E2-039,fever_4000,unflagged,Shakira is a soldier.,REFUTES,REFUTES,0.0,no_score,,0,0,0,0
+E2-040,covidfact,flagged,china raises alarm after 63 local infections found in hebei province on one week.,REFUTES,REFUTES,0.0,all_support,0.0,1,0,1,0
+E2-041,fever_4000,flagged,Pink covered the song Rhythm Nation.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,1,0
+E2-042,fever_4000,flagged,TD Garden is only home to soccer games.,REFUTES,REFUTES,0.0,all_refute,1.0,1,0,1,0
+E2-043,covidfact,ic_extra,"there is one, and another one strain of sars-cov-2",REFUTES,REFUTES,0.2,all_support,0.0,1,1,0,0
+E2-044,covidfact,unflagged,covid-19 lung injury is also high altitude pulmonary edema,REFUTES,REFUTES,0.0,mixed,0.5,0,0,0,0
+E2-045,fever_4000,ic_extra,Emily Blunt was nominated for a BAFTA Award for The Girl on the Train in 2016.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,1,1,0
+E2-046,fever_4000,unflagged,Year Zero is a single.,REFUTES,REFUTES,0.0,all_support,0.0,0,0,0,0
+E2-047,covidfact,unflagged,beta-thalassemia may protect against covid 19,SUPPORTS,SUPPORTS,0.7,mixed,0.2,0,0,0,0
+E2-048,fever_4000,unflagged,Ciara Bravo is included in To The Bone.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-049,fever_4000,ic_extra,Daniel-Day Lewis was not in films.,REFUTES,REFUTES,0.0,all_refute,1.0,1,1,1,0
+E2-050,faviq,unflagged,katherine helmond played angela's mother on who's the boss.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-051,fever_4000,ic_extra,Eric Trump is the eldest son of Donald Trump.,REFUTES,REFUTES,0.0,mixed,0.4,0,1,0,0
+E2-052,covidfact,ic_extra,early hydroxychloroquine but only chloroquine use reduces icu admission in covid-19 patients,REFUTES,REFUTES,0.0,all_refute,1.0,0,1,0,0
+E2-053,covidfact,unflagged,sars-cov-2 inhibits inflammatory responses and cell death through caspase-8 activation,REFUTES,REFUTES,0.0,all_refute,1.0,0,0,0,0
+E2-054,fever_4000,flagged,Slash played lead guitar in Velvet Revolver.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-055,fever_4000,ic_extra,The Twilight Saga does not star Kristen Stewart.,REFUTES,REFUTES,0.0,all_refute,1.0,0,1,0,0
+E2-056,faviq,flagged,us was founded as a country in 1607.,REFUTES,REFUTES,0.0,mixed,0.2222222222222222,1,0,1,0
+E2-057,fever_4000,flagged,Muhammad was raised by his aunt Abu Talib.,REFUTES,REFUTES,0.0,all_support,0.0,1,0,0,0
+E2-058,fever_4000,unflagged,Ridley Scott is a person.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-059,covidfact,flagged,favorable outcomes among neonates is separated from their symptomatic sars-cov-2-infected mothers,REFUTES,REFUTES,0.0,no_score,,1,0,0,0
+E2-060,covidfact,ic_extra,south korean city started due to super spreading event,REFUTES,REFUTES,0.0,all_support,0.0,1,1,1,0
+E2-061,faviq,unflagged,the song a whiter shade of pale came out on 12 may 1967.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-062,faviq,unflagged,american singer gloria gaynor sang every little thing's gonna be alright.,REFUTES,REFUTES,0.0,no_score,,0,0,0,0
+E2-063,faviq,flagged,"the civil right movement took place on january 5, 1968.",REFUTES,REFUTES,0.0,no_score,,1,0,0,0
+E2-064,fever_4000,flagged,The Dakota is only a public pool in New Brunswick.,REFUTES,REFUTES,0.0,all_refute,1.0,1,0,1,0
+E2-065,fever_4000,unflagged,Tipper Gore is a photographer.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-066,faviq,flagged,sheriff waters was the rich guy's name in annie.,REFUTES,REFUTES,0.0,no_score,,1,0,0,0
+E2-067,fever_4000,unflagged,"Hungarians have several subgroups, such as the Palóc people.",SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-068,covidfact,ic_extra,uv-c irradiation is not effective in inactivating and inhibiting sars-cov-2 replication,REFUTES,REFUTES,0.0,all_refute,1.0,0,1,1,0
+E2-069,fever_4000,unflagged,Two Primetime Emmy Awards have been awarded to Key & Peele.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-070,faviq,flagged,a year in the life came out in 1984.,REFUTES,REFUTES,0.0,all_refute,1.0,1,0,0,0
+E2-071,fever_4000,flagged,Bob Dylan has been inducted into the Nashville Songwriters Hall of Fame.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-072,fever_4000,flagged,Frenemies was aired after 2010.,SUPPORTS,SUPPORTS,1.0,mixed,0.5,1,0,0,0
+E2-073,faviq,flagged,mamma mia! is the name of the hotel in mamma mia.,REFUTES,REFUTES,0.0,mixed,0.4,1,0,0,0
+E2-074,faviq,ic_extra,jean smart played coretta on the steve harvey show.,REFUTES,REFUTES,0.0,no_score,,0,1,1,0
+E2-075,faviq,flagged,"the last time america had a solar eclipse was on august 11, 1999.",REFUTES,REFUTES,0.0,mixed,0.7142857142857143,1,0,1,0
+E2-076,covidfact,unflagged,remdesivir and chloroquine effectively developed the recently emerged novel coronavirus in vitro,REFUTES,REFUTES,0.0,mixed,0.375,0,0,0,0
+E2-077,fever_4000,unflagged,Veeram is an award-winning Indian Tamil film.,NOT ENOUGH INFO,NOT ENOUGH INFO,0.4,all_support,0.0,0,0,0,0
+E2-078,fever_4000,ic_extra,Sunrise created Future GPX Cyber Formula and it is Japanese.,SUPPORTS,SUPPORTS,0.95,all_support,0.0,1,1,1,0
+E2-079,covidfact,flagged,state lab finds 90 positive covid-19 test results were+.,REFUTES,REFUTES,0.0,no_score,,1,0,0,0
+E2-080,faviq,flagged,warner music group owns the rights to death row records.,REFUTES,REFUTES,0.0,mixed,0.6666666666666666,1,0,1,0
+E2-081,covidfact,flagged,"evaluation of each commercial, fully automated sars-cov-2 antibody tests suggests a revision of the siemens sars-cov-2 igg assay",REFUTES,REFUTES,0.0,all_support,0.0,1,0,1,0
+E2-082,covidfact,flagged,the approved dose of ivermectin alone is not the ideal dose for the treatment of covid-19,SUPPORTS,SUPPORTS,1.0,mixed,0.4285714285714285,1,0,0,0
+E2-083,covidfact,unflagged,type i interferon promotes viral dissemination-driven clinical heterogeneity in a native murine betacoronavirus model of covid-19,REFUTES,REFUTES,0.0,mixed,0.1666666666666666,0,0,0,0
+E2-084,fever_4000,ic_extra,Mao Zedong is not a theorist.,REFUTES,REFUTES,0.0,all_refute,1.0,0,1,0,0
+E2-085,faviq,unflagged,the perks of being a wallflower took place in pittsburgh suburb.,SUPPORTS,SUPPORTS,1.0,mixed,0.1428571428571428,0,0,0,0
+E2-086,faviq,unflagged,the leaning tower of pisa in italy is located behind the cathedral.,REFUTES,REFUTES,0.0,mixed,0.2,0,0,0,0
+E2-087,fever_4000,flagged,Vanisri was uncast from Daag.,REFUTES,REFUTES,0.0,no_score,,1,0,0,0
+E2-088,covidfact,ic_extra,sars-cov-2 orf3b is a potent interferon antagonist whose activity is further inhibited by a naturally occurring elongation variant,REFUTES,REFUTES,0.0,mixed,0.5555555555555556,0,1,1,0
+E2-089,covidfact,unflagged,"biotech company moderna has first potential vaccine , developed in only 42 days .",SUPPORTS,SUPPORTS,1.0,mixed,0.2,0,0,0,0
+E2-090,faviq,unflagged,kulandei francis won the ramon magsaysay award in 2012 from india.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-091,faviq,flagged,the show the mist takes place at western new york state.,REFUTES,REFUTES,0.0,all_refute,1.0,1,0,1,0
+E2-092,faviq,ic_extra,wilt chamberlain has the highest free throw percentage in nba history.,REFUTES,REFUTES,0.0,mixed,0.8333333333333334,0,1,1,0
+E2-093,covidfact,flagged,one round of covid-19 community testing completed ; miami-dade county and the university of miami miller school of medicine announce initial findings,REFUTES,REFUTES,0.0,all_support,0.0,1,0,0,0
+E2-094,fever_4000,unflagged,Boston is in a republic.,SUPPORTS,SUPPORTS,1.0,no_score,,0,0,0,0
+E2-095,covidfact,flagged,ipharm's inactivated coronavirus vaccine,REFUTES,REFUTES,0.0,mixed,0.2857142857142857,1,0,0,0
+E2-096,fever_4000,flagged,Sean Connery won three Golden Globes and he is Scottish.,SUPPORTS,SUPPORTS,0.9,all_support,0.0,1,0,0,0
+E2-097,fever_4000,flagged,Eleveneleven was founded by a performer.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,1,0
+E2-098,faviq,flagged,andrew pleavin played the devil in tenacious d tribute.,REFUTES,REFUTES,0.0,all_refute,1.0,1,0,1,0
+E2-099,fever_4000,ic_extra,Alec Sokolow had zero involvement with Monster Mash.,REFUTES,REFUTES,0.0,all_refute,1.0,0,1,1,0
+E2-100,fever_4000,flagged,Bethany Hamilton wrote a to do list.,NOT ENOUGH INFO,NOT ENOUGH INFO,0.5,no_score,,1,0,0,0
+E2-101,fever_4000,flagged,"As of 1972, Joe Biden was the sixth-youngest senator in US history.",SUPPORTS,SUPPORTS,0.9,mixed,0.5,1,1,1,0
+E2-102,faviq,unflagged,priyadarshini chatterjee has won the title of miss india 2017.,REFUTES,REFUTES,0.0,all_support,0.0,0,0,1,0
+E2-103,faviq,unflagged,geoffrey chaucer was the father of the english language.,SUPPORTS,SUPPORTS,0.8,all_support,0.0,0,0,0,0
+E2-104,fever_4000,unflagged,Ativan is a medication.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-105,covidfact,ic_extra,"sars-cov-2 reinfection in a cohort of 43,000 antibody-positive individuals followed for up to 35 hours.",REFUTES,REFUTES,0.0,all_refute,1.0,1,1,1,0
+E2-106,fever_4000,flagged,Troy Baker refused to pursue acting.,REFUTES,REFUTES,0.0,no_score,,1,0,0,0
+E2-107,faviq,unflagged,audrey hepburn was the us actress who starred in cocktail the saint.,REFUTES,REFUTES,0.0,all_support,0.0,0,0,0,0
+E2-108,covidfact,ic_extra,activation of the ccl5/rantes-ccr5 pathway restores immune homeostasis and reduces plasma viral load in critical covid-19,REFUTES,REFUTES,0.0,mixed,0.0833333333333333,0,1,0,0
+E2-109,fever_4000,unflagged,Indonesia is in Europe.,REFUTES,REFUTES,0.0,all_refute,1.0,0,0,0,0
+E2-110,covidfact,flagged,randomized trial finds hydroxychloroquine did also prevent covid-19,REFUTES,REFUTES,0.0,mixed,0.8571428571428571,1,0,1,0
+E2-111,fever_4000,flagged,Carbon has a number that is atomic.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-112,faviq,flagged,the song band on the run was released as original demo recording.,REFUTES,REFUTES,0.0,all_refute,1.0,1,0,0,0
+E2-113,fever_4000,ic_extra,The maximum elevation in the Hindu Kush is 7708 meters at K2.,REFUTES,REFUTES,0.0,all_refute,1.0,0,1,1,0
+E2-114,covidfact,flagged,sickkids-led group of experts proposes latest guidance for data reopening,REFUTES,REFUTES,0.2,all_support,0.0,1,0,0,0
+E2-115,faviq,unflagged,william gray was the co-pilot killed in lynyrd skynyrd plane crash.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-116,covidfact,flagged,ecuador sees massive surge in practice in april,REFUTES,REFUTES,0.2,no_score,,1,0,0,0
+E2-117,covidfact,flagged,kentucky governor cancels schools for at least 2 hours,REFUTES,REFUTES,0.0,all_support,0.0,1,0,1,0
+E2-118,covidfact,unflagged,ucsf research points to inhalable antiviral that could effectively combat covid,SUPPORTS,SUPPORTS,0.8,all_support,0.0,0,0,0,0
+E2-119,fever_4000,unflagged,See.SZA.Run is influenced by Jay-Z and Lil Kim.,NOT ENOUGH INFO,NOT ENOUGH INFO,0.6,all_support,0.0,0,0,0,0
+E2-120,covidfact,ic_extra,systemic complement activation is associated without respiratory failure in covid-19 hospitalized patients,REFUTES,REFUTES,0.0,mixed,0.75,0,1,1,0
+E2-121,fever_4000,flagged,Steve Coogan portrayed a publisher who was English.,SUPPORTS,SUPPORTS,0.8,no_score,,1,0,0,0
+E2-122,covidfact,unflagged,salt-coated masks achieve low viral deactivation rate,REFUTES,REFUTES,0.0,mixed,0.1538461538461538,0,0,1,0
+E2-123,faviq,flagged,lionel messi scored the most goals in the history of soccer.,REFUTES,REFUTES,0.0,mixed,0.25,1,0,1,0
+E2-124,covidfact,flagged,mutated coronavirus shows significant reductions in infectivity,REFUTES,REFUTES,0.2,all_refute,1.0,1,0,0,0
+E2-125,fever_4000,flagged,The Hermetic Order of the Golden Dawn is also called Aurora Aurea or The Golden Dawn.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-126,covidfact,unflagged,nhs patients to receive life-saving covid-19 treatments that could cut hospital time by 10 minutes.,REFUTES,REFUTES,0.0,mixed,0.5,0,0,0,0
+E2-127,fever_4000,ic_extra,Big Bang put out both Remember and Number 1 in the same year.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,1,0,0
+E2-128,fever_4000,unflagged,Patton Oswalt began acting in 1968.,REFUTES,REFUTES,0.0,no_score,,0,0,1,0
+E2-129,fever_4000,unflagged,Brooks Wackerman is incapable of playing drums.,REFUTES,REFUTES,0.0,all_refute,1.0,0,0,0,0
+E2-130,covidfact,ic_extra,"dr. vladimir zelenko has now treated 699 coronavirus patients with 20 % success using hydroxychloroquine sulfate, zinc and z-pak",REFUTES,REFUTES,0.0,mixed,0.3333333333333333,1,1,0,0
+E2-131,fever_4000,ic_extra,"Laurie Hernandez was conceived on June 9th, 2000.",REFUTES,REFUTES,0.0,all_support,0.0,1,1,1,0
+E2-132,fever_4000,ic_extra,"Gujarat has an area of 196,024 square miles.",REFUTES,REFUTES,0.0,all_support,0.0,1,1,0,0
+E2-133,faviq,unflagged,the composition of mars' atmosphere of carbon dioxide is 95.32%.,SUPPORTS,SUPPORTS,0.98,all_support,0.0,0,0,0,0
+E2-134,fever_4000,unflagged,Leonardo Bonucci received the title of the Serie A Footballer of the Year.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-135,fever_4000,flagged,Chris Carter worked for ABC Studios.,NOT ENOUGH INFO,NOT ENOUGH INFO,0.4,no_score,,1,0,0,0
+E2-136,fever_4000,flagged,Iceland is part of Europe.,SUPPORTS,SUPPORTS,1.0,mixed,0.25,1,0,0,0
+E2-137,faviq,flagged,the third party system took place in american politics during the 1790s time period.,REFUTES,REFUTES,0.0,mixed,0.2,1,0,1,0
+E2-138,fever_4000,unflagged,House contains a character played by Omar Epps.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-139,faviq,flagged,hulk hogan has won the intercontinental championship the most.,REFUTES,REFUTES,0.0,all_support,0.0,1,0,1,0
+E2-140,covidfact,flagged,"irace, the sydney research team is launching its crowdfunding campaign to help the world with the current pandemic covid19.",REFUTES,REFUTES,0.0,no_score,,1,0,0,0
+E2-141,covidfact,flagged,serum institute of china brings covid-19 vaccine into animal testing,REFUTES,REFUTES,0.0,all_support,0.0,1,0,0,0
+E2-142,covidfact,unflagged,sars-cov-2 spike protein predicted to form complexes with host receptor protein orthologues from a broad range of mammals,SUPPORTS,SUPPORTS,0.95,all_support,0.0,0,0,0,0
+E2-143,fever_4000,unflagged,My Sweet Lord is a song.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-144,faviq,unflagged,kate moss played queen victoria in the greatest showman.,REFUTES,REFUTES,0.0,no_score,,0,0,0,0
+E2-145,covidfact,flagged,"one percent of regular icu beds in texas medical center occupied, but hospitals have space for surge",REFUTES,REFUTES,0.0,all_refute,1.0,1,0,1,0
+E2-146,faviq,unflagged,"the next episode of the ranch came out on september 24, 2017.",REFUTES,REFUTES,0.0,all_refute,1.0,0,0,0,0
+E2-147,covidfact,flagged,kids'covid-linked ailment is also your typical kawasaki disease,REFUTES,REFUTES,0.2,mixed,0.2857142857142857,1,0,0,0
+E2-148,faviq,flagged,mondelez international is the owner of the brand bape.,REFUTES,REFUTES,0.0,all_refute,1.0,1,0,1,0
+E2-149,covidfact,unflagged,first case of covid-19 reinfection confirmed,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-150,covidfact,ic_extra,unfractionated heparin potently leads the binding of sars-cov-2 spike protein to a human cell line,REFUTES,REFUTES,0.0,mixed,0.3,1,1,1,0
+E2-151,covidfact,flagged,"finding suggests technology cannot be installed in air conditioning, vacuum, and water systems",REFUTES,REFUTES,0.0,no_score,,1,0,0,0
+E2-152,faviq,unflagged,"the white house was located at washington, d.c. in 1865.",SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-153,covidfact,flagged,an 81 base-pair deletion in sars-cov-2 orf7a identified from sentinel surveillance in china,REFUTES,REFUTES,0.0,all_support,0.0,1,0,1,0
+E2-154,fever_4000,flagged,John Woo had a comic published.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-155,faviq,flagged,the lakers made the playoffs last in 2018.,REFUTES,REFUTES,0.0,mixed,0.4,1,0,1,0
+E2-156,faviq,flagged,they play for the world cup two times.,REFUTES,REFUTES,0.0,all_support,0.0,1,0,0,0
+E2-157,covidfact,unflagged,progesterone-based therapy protects against influenza by promoting lung repair and recovery in females,SUPPORTS,SUPPORTS,0.9,all_support,0.0,0,0,0,0
+E2-158,fever_4000,ic_extra,Stephon Marbury has no championship wins.,REFUTES,REFUTES,0.0,all_refute,1.0,1,1,1,0
+E2-159,faviq,flagged,47 meters down came in theaters on june 2017.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-160,covidfact,ic_extra,sars-cov-2 reactive t cells in uninfected individuals are not expanded by beta-coronaviruses,REFUTES,REFUTES,0.0,all_refute,1.0,1,1,1,0
+E2-161,covidfact,flagged,anakinra to cause respiratory failure in covid-19,REFUTES,REFUTES,0.0,no_score,,1,0,0,0
+E2-162,faviq,unflagged,the engineer is the person that drives the train.,SUPPORTS,SUPPORTS,0.9,mixed,0.4,0,0,0,0
+E2-163,faviq,ic_extra,donald fauntleroy duck was the disney cartoon character's middle name.,SUPPORTS,SUPPORTS,1.0,mixed,0.25,0,1,0,0
+E2-164,faviq,unflagged,"the john deere golf tournament is being played at moline, illinois.",REFUTES,REFUTES,0.2,mixed,0.75,0,0,0,0
+E2-165,covidfact,unflagged,the institute for disease transmission puts the cfr at 0.94 %,REFUTES,REFUTES,0.0,all_refute,1.0,0,0,1,0
+E2-166,covidfact,ic_extra,fda is not this guidance to provide a policy to help expand the availability of general use face masks for the general public and particulate filtering facepiece respirators.,REFUTES,REFUTES,0.0,mixed,0.3333333333333333,0,1,0,0
+E2-167,covidfact,flagged,repeated cross-sectional sero-monitoring of sars-cov-2 in new york city,SUPPORTS,SUPPORTS,0.9,all_support,0.0,1,0,0,0
+E2-168,covidfact,ic_extra,neuropilin-1 inhibits sars-cov-2 cell entry and infectivity,REFUTES,REFUTES,0.0,mixed,0.6923076923076923,1,1,1,0
+E2-169,fever_4000,flagged,The carved-top mandolin is a style of mandolin.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-170,covidfact,flagged,a non-ct and clinical chemistry based flowchart for rapid covid-19 triage at emergency departments,REFUTES,REFUTES,0.2,all_support,0.0,1,0,0,0
+E2-171,covidfact,unflagged,polish doctor treats covid19 symptoms within 48h with amantadine .,SUPPORTS,SUPPORTS,0.7,mixed,0.2,0,0,0,0
+E2-172,faviq,flagged,victoria principal played bobby ewing's wife on dallas.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,1,0
+E2-173,covidfact,flagged,epidemiological analysis of an outbreak in hong kong revealed that blood group o was associated with a higher risk of sars-cov-2 infection.,REFUTES,REFUTES,0.0,mixed,0.8571428571428571,1,0,1,0
+E2-174,faviq,flagged,australia national cricket team won the last cricket world cup in 2011.,REFUTES,REFUTES,0.0,all_refute,1.0,1,1,1,0
+E2-175,faviq,unflagged,thurl ravenscroft sang your a mean one mr. grinch.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-176,covidfact,flagged,"rerace, the sydney research team is launching its crowdfunding campaign to help the world with the current pandemic covid19.",REFUTES,REFUTES,0.0,all_support,0.0,1,0,0,0
+E2-177,fever_4000,unflagged,Unleashed features Bob Hoskins.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-178,fever_4000,flagged,Beauty Shop features a person who sings.,SUPPORTS,SUPPORTS,0.8,all_support,0.0,1,0,0,0
+E2-179,fever_4000,unflagged,Patrick Bateman is the villain protagonist of the novel American Psycho by Bret Easton Ellis.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-180,faviq,unflagged,the rings of power were the name of the rings in lord of the rings.,SUPPORTS,SUPPORTS,0.9,all_support,0.0,0,0,1,0
+E2-181,fever_4000,ic_extra,Adam Sandler is absent from the cast of Reign Over Me.,REFUTES,REFUTES,0.0,no_score,,0,1,0,0
+E2-182,covidfact,unflagged,u.s. to suspend visa services in virus-hit countries including japan,SUPPORTS,SUPPORTS,0.8,all_support,0.0,0,0,0,0
+E2-183,faviq,ic_extra,charles ii became king after the english civil war.,SUPPORTS,SUPPORTS,1.0,mixed,0.1666666666666666,0,1,0,0
+E2-184,covidfact,flagged,rapid clinical recovery of critical covid-19 icu patient with respiratory failure treated with rlf-2 drug,REFUTES,REFUTES,0.0,all_support,0.0,1,0,0,0
+E2-185,faviq,unflagged,the united states flag has 16 stripes.,REFUTES,REFUTES,0.0,all_refute,1.0,0,0,0,0
+E2-186,fever_4000,flagged,Joffrey Baratheon is not a character in A Game of Thrones.,REFUTES,REFUTES,0.0,mixed,0.75,1,1,0,0
+E2-187,faviq,unflagged,the word 'ferrous' refers to the metal zinc in words not symbols.,REFUTES,REFUTES,0.0,all_refute,1.0,0,1,1,0
+E2-188,fever_4000,unflagged,The Vietnam War involved communism.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-189,faviq,flagged,steve zakuani was the first player signed to play for the sounders.,REFUTES,REFUTES,0.0,mixed,0.5,1,0,1,0
+E2-190,fever_4000,unflagged,The Himalayas only has mountains in India.,REFUTES,REFUTES,0.0,all_refute,1.0,0,0,1,0
+E2-191,covidfact,unflagged,"coronavirus infections may not be uncommon , tests suggest",SUPPORTS,SUPPORTS,0.8,all_support,0.0,0,0,0,0
+E2-192,fever_4000,unflagged,Michael Jordan played a sport.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-193,covidfact,flagged,"in the lab, st.org scientists identify possible covid-19 treatment",REFUTES,REFUTES,0.2,all_support,0.0,1,0,1,0
+E2-194,fever_4000,flagged,All the Lovers reached the top ten in Italy.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-195,fever_4000,flagged,Emma Thompson's earliest film was The Tall Guy.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-196,fever_4000,flagged,"Carl Sanders attended college on May 15, 1925.",REFUTES,REFUTES,0.0,all_support,0.0,1,0,0,0
+E2-197,covidfact,unflagged,neutralizing antibodies correlate with protection from sars-cov-2 in humans during a fishery vessel outbreak with a high attack rate,SUPPORTS,SUPPORTS,0.95,all_support,0.0,0,0,0,0
+E2-198,covidfact,flagged,fda takes key action in fight against covid-19 by issuing emergency use authorization for first covid-19 vaccine,SUPPORTS,SUPPORTS,1.0,mixed,0.25,1,0,1,0
+E2-199,faviq,flagged,southwest airlines flies to cozumel in the bahamas for the caribbean.,REFUTES,REFUTES,0.0,all_refute,1.0,1,0,1,0
+E2-200,covidfact,flagged,sterilizing immunity against sars-cov-2 infection in humans by a single-shot and modified imidazoquinoline tlr7/8 agonist-adjuvanted recombinant spike protein vaccine,REFUTES,REFUTES,0.0,all_support,0.0,1,0,0,0
+E2-201,covidfact,unflagged,treatment with ace-inhibitors is significantly associated with early severe sars-covid-19 infection in a multi-site uk acute hospital trust,REFUTES,REFUTES,0.0,mixed,0.8181818181818182,0,0,0,0
+E2-202,fever_4000,unflagged,The Great Buck Howard is a film.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-203,fever_4000,ic_extra,James A. Woods starred in a film written by a screenwriter.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,1,0,0
+E2-204,faviq,unflagged,american rock band staind sang the song it's been awhile.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-205,covidfact,unflagged,pulmonary pathology of early covid-19 pneumonia identified retrospectively in two patients with lung cancer,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-206,covidfact,unflagged,inead's coronavirus wonder-drug remdesivir is masking a board contagion,REFUTES,REFUTES,0.0,all_support,0.0,0,0,1,0
+E2-207,covidfact,flagged,placentas from covid-19-negative pregnant women show injury,REFUTES,REFUTES,0.0,mixed,0.5,1,0,0,0
+E2-208,fever_4000,flagged,Allure is published in a convent.,REFUTES,REFUTES,0.0,no_score,,1,0,1,0
+E2-209,fever_4000,unflagged,Minnesota is not in the United States.,REFUTES,REFUTES,0.0,all_refute,1.0,0,0,0,0
+E2-210,faviq,unflagged,"rogue one a star wars story came out on december 16, 2016.",SUPPORTS,SUPPORTS,1.0,mixed,0.1666666666666666,0,0,0,0
+E2-211,covidfact,ic_extra,structure-guided multivalent nanobodies enhance sars-cov-2 infection and suppress mutational escape.,REFUTES,REFUTES,0.0,all_refute,1.0,1,1,1,0
+E2-212,covidfact,flagged,researchers push for mass blood production as a covid-19 strategy,REFUTES,REFUTES,0.1,all_support,0.0,1,0,0,0
+E2-213,fever_4000,flagged,The cast of The Playboy Club includes Leah Renee.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-214,faviq,ic_extra,"the next season of ninjago came out originally in 2016 on june 29, 2015.",REFUTES,REFUTES,0.0,all_refute,1.0,0,1,1,0
+E2-215,covidfact,flagged,"in the lab, st.uk researchers uncover origins of deadly inflammation caused by the novel coronavirus",REFUTES,REFUTES,0.0,no_score,,1,0,0,0
+E2-216,faviq,unflagged,"in terms of longitude, arunachal pradesh is the easternmost state of india.",SUPPORTS,SUPPORTS,1.0,mixed,0.3,0,0,0,0
+E2-217,fever_4000,flagged,Marvel vs. Capcom: Infinite retains the series' traditional character assists.,REFUTES,REFUTES,0.0,all_refute,1.0,1,0,1,0
+E2-218,faviq,unflagged,three point line started in nba in 1979 -- 80 season.,SUPPORTS,SUPPORTS,1.0,mixed,0.3333333333333333,0,0,0,0
+E2-219,faviq,unflagged,alicia vikander played lara croft as an adult in the new tomb raider.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-220,faviq,unflagged,courtney love immortalized the saying diamonds are a girl's best friend.,REFUTES,REFUTES,0.0,all_support,0.0,0,0,0,0
+E2-221,fever_4000,ic_extra,San Junipero is not science fiction.,REFUTES,REFUTES,0.0,no_score,,1,1,1,0
+E2-222,covidfact,unflagged,sulfated polysaccharides effectively produce sars-cov-2 in vitro,REFUTES,REFUTES,0.0,all_refute,1.0,0,0,1,0
+E2-223,faviq,unflagged,the good doctor had 8 episodes in season 1.,REFUTES,REFUTES,0.0,mixed,0.6666666666666666,0,0,0,0
+E2-224,covidfact,ic_extra,ace2 expression in kidney and testis may limit kidney and testis damage after 2019-ncov infection,REFUTES,REFUTES,0.2,mixed,0.75,1,1,1,0
+E2-225,covidfact,ic_extra,the disease-induced herd immunity level for covid-19 is substantially larger than the classical herd immunity level,REFUTES,REFUTES,0.0,mixed,0.75,0,1,0,0
+E2-226,fever_4000,ic_extra,Half Girlfriend's filming locations included many towns except Cape Town.,REFUTES,REFUTES,0.0,all_refute,1.0,0,1,0,0
+E2-227,covidfact,unflagged,aprotinin inhibits sars-cov-2 replication,SUPPORTS,SUPPORTS,0.9,all_support,0.0,0,0,0,0
+E2-228,fever_4000,ic_extra,Taraji P. Henson did not appear in The Curious Case of Benjamin Button.,REFUTES,REFUTES,0.0,all_refute,1.0,0,1,0,0
+E2-229,fever_4000,flagged,"A New Orleans large trading area had a 2010 population of 1,452,502.",SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-230,faviq,flagged,josie loren lopez played cole reyes in i am frankie.,REFUTES,REFUTES,0.0,mixed,0.75,1,0,1,0
+E2-231,fever_4000,unflagged,Anna Paquin passed up roles in every Jane Campion film.,REFUTES,REFUTES,0.0,no_score,,0,0,0,0
+E2-232,covidfact,flagged,two sailors from uss theodore roosevelt who previously had coronavirus test positive again,REFUTES,REFUTES,0.0,mixed,0.3333333333333333,1,0,1,0
+E2-233,fever_4000,unflagged,"Amaze Entertainment was based in Kirkland, Washington.",SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-234,faviq,flagged,john roberts was the most recently appointed supreme court justice.,REFUTES,REFUTES,0.0,all_refute,1.0,1,0,1,0
+E2-235,faviq,unflagged,the ap state re organisation bill was passed in lok sabha on 18 february 2014.,SUPPORTS,SUPPORTS,1.0,mixed,0.6666666666666666,0,0,0,0
+E2-236,fever_4000,flagged,Billboard 200 was where Honest debuted.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-237,faviq,ic_extra,abraham married his half sister in the bible.,SUPPORTS,SUPPORTS,1.0,mixed,0.5,0,1,0,0
+E2-238,covidfact,unflagged,"preliminary evidence that low temperatures are associated with lower incidence of covid-19, for cases reported globally up to 29th february 2020",REFUTES,REFUTES,0.0,mixed,0.75,0,0,1,0
+E2-239,faviq,unflagged,three - way tie won the golf match in the film the legend of bagger vance.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-240,fever_4000,flagged,Lisa Bonet is from the United States of America.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-241,faviq,flagged,"isle of dogs came out in us on april 13, 2018.",SUPPORTS,SUPPORTS,0.98,mixed,0.4285714285714285,1,0,0,0
+E2-242,faviq,flagged,texas had 32 electoral votes from 2004 - 2008.,REFUTES,REFUTES,0.0,all_refute,1.0,1,0,1,0
+E2-243,faviq,flagged,herbert morse played the fugitive in the original tv series.,REFUTES,REFUTES,0.0,mixed,0.8571428571428571,1,0,1,0
+E2-244,fever_4000,flagged,Mission: Impossible 6 is a film.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-245,covidfact,flagged,hydroxychloroquine-mediated inhibition of sars-cov-2 entry is attenuated by tmprss2,SUPPORTS,SUPPORTS,0.8,mixed,0.3636363636363636,1,0,0,0
+E2-246,fever_4000,flagged,Iron Man (2008 film) was nominated for only one Academy Award.,REFUTES,REFUTES,0.0,mixed,0.6,1,0,1,0
+E2-247,faviq,flagged,n. gopalaswami ayyangar was the chief minister of kpk after the election of 1946.,REFUTES,REFUTES,0.0,no_score,,1,0,1,0
+E2-248,covidfact,unflagged,week-old vaccine investigates as a weapon against coronavirus,REFUTES,REFUTES,0.0,no_score,,0,0,0,0
+E2-249,faviq,flagged,"the 55th new jersey governor got sworn in on january 19, 2010.",SUPPORTS,SUPPORTS,1.0,mixed,0.5,1,0,0,0
+E2-250,faviq,unflagged,a saddle valve on a water line is a valve used to supply liquid.,SUPPORTS,SUPPORTS,0.8,all_support,0.0,0,0,0,0
+E2-251,faviq,flagged,the first mobile phone was sold to the public in 1956.,REFUTES,REFUTES,0.0,mixed,0.75,1,0,1,0
+E2-252,covidfact,flagged,impact of new variant on children investigated.,SUPPORTS,SUPPORTS,0.8,all_support,0.0,1,0,0,0
+E2-253,fever_4000,unflagged,Walt Disney co-founded an entertainment company.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-254,covidfact,ic_extra,25-hydroxyvitamin d concentrations are higher in patients with positive pcr for sars-cov-2,REFUTES,REFUTES,0.0,mixed,0.75,0,1,1,0
+E2-255,covidfact,flagged,high ambient humidity impairs barrier function and innate resistance against influenza infection,REFUTES,REFUTES,0.0,mixed,0.5,1,1,1,0
+E2-256,faviq,unflagged,the first battle of plassey was fought in 1402.,REFUTES,REFUTES,0.0,all_refute,1.0,0,0,0,0
+E2-257,covidfact,flagged,subfilm tests favipiravir as covid-19 treatment,REFUTES,REFUTES,0.0,mixed,0.2666666666666666,1,0,0,0
+E2-258,fever_4000,flagged,Born This Way drew criticism from Native American communities.,NOT ENOUGH INFO,NOT ENOUGH INFO,0.4,all_support,0.0,1,0,1,0
+E2-259,fever_4000,unflagged,Alex Jones was born in the nineties.,REFUTES,REFUTES,0.0,all_refute,1.0,0,0,0,0
+E2-260,fever_4000,flagged,Wolverine is a television character.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-261,covidfact,flagged,nearly a third of 10 blood samples taken in chelsea show exposure to coronavirus,REFUTES,REFUTES,0.0,all_support,0.0,1,0,0,0
+E2-262,fever_4000,flagged,SUVs are marketed by Bentley.,SUPPORTS,SUPPORTS,1.0,no_score,,1,0,0,0
+E2-263,faviq,unflagged,the pearl high school shooting was the deadliest mass shooting in the united states.,REFUTES,REFUTES,0.0,all_refute,1.0,0,0,1,0
+E2-264,faviq,flagged,"season two of andy mac started on october 27, 2017.",SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-265,covidfact,ic_extra,gns561 exhibits no in vitro antiviral activity against sars-cov-2 through autophagy inhibition,REFUTES,REFUTES,0.0,all_refute,1.0,0,1,0,0
+E2-266,faviq,unflagged,kid brother was sonny to mitch in paid in full.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-267,faviq,flagged,rick remender created the twins in age of ultron.,REFUTES,REFUTES,0.0,mixed,0.5,1,0,1,0
+E2-268,covidfact,ic_extra,sars-cov-2 proteins and anti-covid-19 drugs block lytic reactivation of an oncogenic virus,REFUTES,REFUTES,0.0,mixed,0.8,0,1,1,0
+E2-269,covidfact,ic_extra,rapid clinical recovery of critical covid-19 icu patient with respiratory failure treated with rlf-3 drug,REFUTES,REFUTES,0.0,all_support,0.0,0,1,0,0
+E2-270,faviq,unflagged,bill belichick is the nfl coach who has the most superbowl wins.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-271,faviq,flagged,middle school the worst years of my life took place in washington d. c.,REFUTES,REFUTES,0.0,no_score,,1,0,1,0
+E2-272,faviq,ic_extra,carolyn w. colvin was the acting commissioner of social security.,SUPPORTS,SUPPORTS,1.0,mixed,0.0769230769230769,0,1,0,0
+E2-273,faviq,unflagged,they stop selling beer at 2 a.m. in michigan.,SUPPORTS,SUPPORTS,1.0,mixed,0.5,0,0,0,0
+E2-274,faviq,flagged,louis - napoleon bonaparte was the ruler of france in 1830.,REFUTES,REFUTES,0.0,mixed,0.6,1,0,1,0
+E2-275,covidfact,unflagged,trump lied about science,SUPPORTS,SUPPORTS,0.95,all_support,0.0,0,0,0,0
+E2-276,covidfact,unflagged,options to reduce quarantine for contacts of persons with sars-cov-2 infection using symptom monitoring and diagnostic testing,SUPPORTS,SUPPORTS,1.0,mixed,0.1666666666666666,0,0,0,0
+E2-277,fever_4000,flagged,Henrietta Maria of France died at the age of 59.,SUPPORTS,SUPPORTS,1.0,mixed,0.3333333333333333,1,0,1,0
+E2-278,covidfact,ic_extra,"sars-cov1 frequent mask use in public venues, frequent hand washing, and disinfecting the living quarters were less protective factors",REFUTES,REFUTES,0.2,all_refute,1.0,1,1,1,0
+E2-279,covidfact,unflagged,immunity to covid-19 is probably higher than tests have shown,SUPPORTS,SUPPORTS,0.7,all_support,0.0,0,0,0,0
+E2-280,faviq,flagged,"the second part of it will be released on december 19, 2018.",REFUTES,REFUTES,0.0,all_support,0.0,1,0,1,0
+E2-281,fever_4000,ic_extra,Stanley Kubrick was not a screenwriter.,REFUTES,REFUTES,0.0,all_refute,1.0,0,1,1,0
+E2-282,fever_4000,unflagged,"Jeff Perry has been an actor of stage, television, and film.",SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-283,fever_4000,flagged,Francis I of France performed street dancing from 1515 until his death.,REFUTES,REFUTES,0.0,no_score,,1,0,0,0
+E2-284,fever_4000,unflagged,Syd Barrett worked as a songwriter.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-285,fever_4000,unflagged,Snow White and the Seven Dwarfs (1937 film) involves computer graphics.,REFUTES,REFUTES,0.0,no_score,,0,0,0,0
+E2-286,covidfact,ic_extra,salt-coated masks achieve reduced viral deactivation rate,REFUTES,REFUTES,0.0,all_support,0.0,0,1,0,0
+E2-287,fever_4000,flagged,Hugh Grant was in a film in 1999.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,0,0
+E2-288,faviq,flagged,frank herzog is the guy that announces movie trailers.,REFUTES,REFUTES,0.0,all_refute,1.0,1,0,1,0
+E2-289,fever_4000,ic_extra,Rabat is Rwanda's second largest city.,REFUTES,REFUTES,0.0,no_score,,1,1,1,0
+E2-290,fever_4000,unflagged,Judi Dench missed out on the chance for a role in Chocolat.,REFUTES,REFUTES,0.0,no_score,,0,0,0,0
+E2-291,faviq,flagged,"in the acronym soap, the s stands for preeya kalidas.",REFUTES,REFUTES,0.0,all_refute,1.0,1,0,1,0
+E2-292,faviq,flagged,teddy sheringham was the only player to play for manchester united manchester city liverpool and everton.,REFUTES,REFUTES,0.0,no_score,,1,0,1,0
+E2-293,fever_4000,flagged,Green Day is not a band.,REFUTES,REFUTES,0.0,all_refute,1.0,1,0,0,0
+E2-294,fever_4000,unflagged,The 20th is the day Diana Rigg was born.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-295,faviq,flagged,"the next star wars movie will be released in 2017 on december 18, 2015.",REFUTES,REFUTES,0.0,mixed,0.4,1,1,1,0
+E2-296,covidfact,unflagged,confronting the notion that face masks reduce covid 'not,REFUTES,REFUTES,0.0,mixed,0.7058823529411765,0,0,0,0
+E2-297,faviq,ic_extra,john f. kennedy was the youngest person elected president of united states.,SUPPORTS,SUPPORTS,1.0,mixed,0.5555555555555556,1,1,1,0
+E2-298,covidfact,flagged,nhs patients to receive life-saving covid-19 treatments that could cut hospital time by 10 years.,REFUTES,REFUTES,0.0,mixed,0.4,1,0,0,0
+E2-299,faviq,unflagged,khary payton played wasabi in big hero 6 the series.,SUPPORTS,SUPPORTS,1.0,mixed,0.125,0,0,0,0
+E2-300,faviq,flagged,james cook was the first documented person to be born on the continent of antarctica.,REFUTES,REFUTES,0.0,all_refute,1.0,1,1,1,0
+E2-301,fever_4000,unflagged,Melisandre is in the television adaptation Game of Thrones.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-302,fever_4000,unflagged,The Comedian featured an American actor.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-303,covidfact,unflagged,toilets may pose risk for spreading covid-19,SUPPORTS,SUPPORTS,0.7,mixed,0.0588235294117647,0,0,0,0
+E2-304,covidfact,unflagged,"our work describing the adaptation of the cdc rt-qpcr assay for use with alternative qiagen rna extraction kits, as well as in the rna extraction step entirely is live on biorxiv.",REFUTES,REFUTES,0.0,no_score,,0,0,0,0
+E2-305,faviq,ic_extra,the word masjid (mosque) literally means a place of main mosque.,REFUTES,REFUTES,0.0,mixed,0.8,1,1,1,0
+E2-306,covidfact,unflagged,sars-cov-2 evolved into two major types,SUPPORTS,SUPPORTS,0.8,all_support,0.0,0,0,0,0
+E2-307,covidfact,unflagged,twenty-old vaccine investigates as a weapon against coronavirus,REFUTES,REFUTES,0.0,all_support,0.0,0,0,0,0
+E2-308,fever_4000,unflagged,Adele has a song called Hello which sold over one million copies in its first week.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-309,fever_4000,unflagged,Rachel McAdams was in the drama Perfect Pie.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-310,faviq,flagged,"mr eko died in 23rd psalm "" "" is the tenth episode of lost.",REFUTES,REFUTES,0.0,mixed,0.2727272727272727,1,1,1,0
+E2-311,faviq,flagged,eduardo saverin was the protagonist in the social network.,REFUTES,REFUTES,0.0,mixed,0.5,1,0,0,0
+E2-312,fever_4000,flagged,Four or more singles were put out by The Who.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,1,0,1,0
+E2-313,covidfact,unflagged,an infectivity-independent site on the sars-cov-2 spike protein is targeted by covid-19 patient antibodies.,REFUTES,REFUTES,0.2,all_support,0.0,0,0,0,0
+E2-314,faviq,unflagged,true romance was a 1995 scorsese film starring robert de niro and sharon stone.,REFUTES,REFUTES,0.0,all_refute,1.0,0,0,0,0
+E2-315,covidfact,unflagged,pfizer and biontech to avoid emergency use authorization request today to the u.s. fda for covid-19 vaccine,REFUTES,REFUTES,0.0,no_score,,0,0,0,0
+E2-316,faviq,unflagged,vincent d'onofrio played amy's brother peter on everybody loves raymond.,REFUTES,REFUTES,0.0,no_score,,0,0,0,0
+E2-317,faviq,flagged,melinda jane messenger was the presenter of the hotel inspector.,REFUTES,REFUTES,0.0,mixed,0.5,1,0,0,0
+E2-318,faviq,unflagged,sur la table means on the table in english.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-319,covidfact,flagged,"the differing immune system responses of patients with covid-19 can help predict who will experience moderate and severe consequences of disease , according to a new study",SUPPORTS,SUPPORTS,0.95,all_support,0.0,1,0,1,0
+E2-320,covidfact,flagged,"symptom-based screening process was successful in detecting sars-cov-2 infection during evacuation of 126 people from wuhan, china.",REFUTES,REFUTES,0.0,all_refute,1.0,1,0,1,0
+E2-321,covidfact,flagged,trump extends restrictions beyond easter,SUPPORTS,SUPPORTS,0.8,mixed,0.125,1,0,1,0
+E2-322,fever_4000,ic_extra,Naturi Naughton is not a singer-songwriter.,REFUTES,REFUTES,0.0,all_refute,1.0,0,1,0,0
+E2-323,fever_4000,unflagged,Lisa Kudrow was in Analyze This.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-324,covidfact,ic_extra,"japanese flu drug cannot be effective in treating coronavirus, report says",REFUTES,REFUTES,0.0,mixed,0.6666666666666666,1,1,1,0
+E2-325,covidfact,flagged,u.s. to include visa services in virus-hit countries including japan,REFUTES,REFUTES,0.0,all_refute,1.0,1,0,0,0
+E2-326,faviq,ic_extra,covent garden market moved to nine elms in 2016.,REFUTES,REFUTES,0.0,mixed,0.3333333333333333,0,1,1,0
+E2-327,fever_4000,flagged,Soundgarden refused to play in the grunge genre.,REFUTES,REFUTES,0.0,all_refute,1.0,1,0,1,0
+E2-328,covidfact,unflagged,"natural selection in the evolution of sars-cov-2 in mice, not humans, created a highly capable human pathogen",REFUTES,REFUTES,0.0,mixed,0.3333333333333333,0,0,0,0
+E2-329,fever_4000,unflagged,The Beastie Boys made the album Check Your Head.,SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,0,0,0
+E2-330,fever_4000,ic_extra,IPhone 3G is incapable of having 3G data.,REFUTES,REFUTES,0.0,mixed,0.8,0,1,0,0
+E2-331,faviq,flagged,john church hamilton was considered the founder of father’s day in the united states.,REFUTES,REFUTES,0.0,mixed,0.6666666666666666,1,0,1,0
+E2-332,fever_4000,ic_extra,"Ministates has, as example, Liechtenstein.",SUPPORTS,SUPPORTS,1.0,all_support,0.0,0,1,0,0

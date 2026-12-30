@@ -1,0 +1,4 @@
+dataset,n_correct_with_output,p_evidence_reasoning_failure,p_internal_contradiction,p_temporal_reasoning_failure
+fever_4000,2696,0.09495548961424333,0.02188427299703264,0.103486646884273
+covidfact,2160,0.21944444444444444,0.04212962962962963,0.22037037037037038
+faviq,800,0.1975,0.02125,0.3425

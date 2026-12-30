@@ -100,6 +100,10 @@ def inter_rater_kappa(ratings: dict[str, pd.DataFrame], q: str) -> float:
 
 
 def estimate(key: pd.DataFrame, human: pd.Series, flag: str, p_flag: float, rng: np.random.Generator, boot: int) -> dict:
+    # the "ic_extra" stratum was selected on the internal-contradiction flag: it is used for that
+    # flag only; evidence-reasoning and temporal estimates use the two ER-stratified cells.
+    if flag != "internal_contradiction" and "stratum" in key:
+        key = key[key["stratum"].isin(["flagged", "unflagged"])]
     d = key.join(human.rename("human"), how="inner")
     fl, un = d[d[flag] == 1], d[d[flag] == 0]
     prec, pl, ph = wilson(int(fl["human"].sum()), len(fl))
