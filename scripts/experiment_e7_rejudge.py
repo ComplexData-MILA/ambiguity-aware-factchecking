@@ -6,7 +6,8 @@ that Table 5 validated.
 Why
 ---
 The prompt-sensitivity study (Table 5) tests prompts whose baseline ("v1") is the production
-criteria PLUS few-shot worked examples, with evidence capped at 5 items. The production judges
+criteria PLUS few-shot worked examples, with the evidence formatted as in the Table-5 samples (COVIDFact: first 5 items with source host;
+FEVER: all items, bare snippets). The production judges
 in src/output_layer/reasoning/ have no worked examples and see all retrieved items. On the same
 100 outputs the two configurations disagree strongly for evidence-reasoning failure
 (COVIDFact: 91% vs 30% flagged, kappa 0.05). This script re-scores every audited output with
@@ -74,20 +75,28 @@ def source_name_from_url(url: str) -> str:
     return host[4:] if host.startswith("www.") else host
 
 
-def evidence_items(raw: str, cap: int) -> list[dict[str, str]]:
-    """Same formatting as the Table-5 samples (scripts/prepare_covidfact_judge_sample.py):
-    first `cap` items (0 = all), text = snippet + ' (host)'."""
+# Evidence formatting used by the Table-5 samples differs between datasets:
+#   covid : data/sample_100.csv        -> first 5 items, id "e<i>", text = snippet + " (host)"
+#   fever : data/sample_fever_100.csv  -> all items, id = url, text = bare snippet (same as production)
+# FaVIQ and SciNLP were not in Table 5; they use the fever/production format.
+EVIDENCE_FORMAT_DEFAULT = {"covidfact": "covid", "fever_4000": "fever", "faviq": "fever", "scinlp": "fever"}
+
+
+def evidence_items(raw: str, fmt: str) -> list[dict[str, str]]:
     try:
         d = json.loads(raw) if isinstance(raw, str) and raw.strip() else {}
     except Exception:
         d = {}
     items = []
     for idx, (url, text) in enumerate(d.items()):
-        if cap and idx >= cap:
-            break
         snippet = str(text or "").strip() or str(url)
-        host = source_name_from_url(str(url))
-        items.append({"id": f"e{idx}", "text": f"{snippet} ({host})" if host else snippet})
+        if fmt == "covid":
+            if idx >= 5:
+                break
+            host = source_name_from_url(str(url))
+            items.append({"id": f"e{idx}", "text": f"{snippet} ({host})" if host else snippet})
+        else:
+            items.append({"id": str(url), "text": snippet})
     return items
 
 
@@ -138,7 +147,8 @@ def cmd_run(args: argparse.Namespace) -> None:
         df = load_outputs(ds)
         if args.limit:
             df = df.head(args.limit)
-        print(f"\n===== {ds}: {len(df)} outputs x {len(metrics)} metrics (model={model}, evidence cap={args.evidence_cap}) =====", flush=True)
+        fmt = args.evidence_format or EVIDENCE_FORMAT_DEFAULT[ds]
+        print(f"\n===== {ds}: {len(df)} outputs x {len(metrics)} metrics (model={model}, evidence format={fmt}) =====", flush=True)
         for metric in metrics:
             path = checkpoint_path(ds, metric)
             done = read_done(path)
@@ -146,7 +156,7 @@ def cmd_run(args: argparse.Namespace) -> None:
             print(f"-- {metric}: {len(done)} done, {len(todo)} to do -> {path.relative_to(REPO)}", flush=True)
             if args.dry_run:
                 row = todo.iloc[0] if len(todo) else df.iloc[0]
-                ev = evidence_items(row["evidence"], args.evidence_cap)
+                ev = evidence_items(row["evidence"], fmt)
                 print(f"   example: {len(ev)} evidence items; first item: {ev[0]['text'][:120] if ev else '(none)'}")
                 continue
             lock = threading.Lock()
@@ -155,8 +165,10 @@ def cmd_run(args: argparse.Namespace) -> None:
             module = modules[metric]
 
             def work(row: pd.Series) -> dict:
-                rec = {"claim": row["claim"], "analysis_text": row["analysis_text"], "veracity_score": row["veracity_score"]}
-                ev = evidence_items(row["evidence"], args.evidence_cap)
+                # veracity_score as a string: the Table-5 runs read it from CSV as text, and the
+                # internal-contradiction judge does `row.get("veracity_score") or ""` (float 0.0 would vanish)
+                rec = {"claim": row["claim"], "analysis_text": row["analysis_text"], "veracity_score": str(row["veracity_score"])}
+                ev = evidence_items(row["evidence"], fmt)
                 res = module.run_variant(rec, ev, VARIANT_V1, model=model, base_url=args.base_url, timeout_s=args.timeout, attempts=3)
                 val = res.get(field)
                 try:
@@ -197,15 +209,17 @@ def cmd_diagnose(args: argparse.Namespace) -> None:
         s = pd.read_csv(sample_file); m = pd.read_csv(merged)
         src = load_outputs(ds)
         s["claim_l"] = s["claim"].str.strip().str.lower(); m["claim_l"] = m["claim"].str.strip().str.lower(); src["claim_l"] = src["claim"].str.strip().str.lower()
-        j = s.merge(m[["claim_l", "evidence_reasoning_failure"]], on="claim_l").merge(src[["claim_l", "evidence", "analysis_text", "veracity_score"]].rename(columns={"analysis_text": "analysis_full"}), on="claim_l")
+        s = s.drop(columns=[c for c in ("veracity_score", "analysis_text", "evidence") if c in s.columns])
+        j = s.merge(m[["claim_l", "evidence_reasoning_failure"]], on="claim_l").merge(
+            src[["claim_l", "evidence", "analysis_text", "veracity_score"]].rename(columns={"analysis_text": "analysis_full"}), on="claim_l")
         if args.limit:
             j = j.head(args.limit)
         print(f"\n===== diagnose {ds}: {len(j)} outputs =====", flush=True)
-        for cap in (5, 0):
+        for fmt in ("covid", "fever"):
             for prompt in ("production", "fewshot"):
                 vals = []
                 for _, r in j.iterrows():
-                    ev = evidence_items(r["evidence"], cap)
+                    ev = evidence_items(r["evidence"], fmt)
                     if prompt == "production":
                         ev_prod = [{"id": e["id"], "text": e["text"]} for e in ev]
                         try:
@@ -214,17 +228,18 @@ def cmd_diagnose(args: argparse.Namespace) -> None:
                         except Exception:
                             v = None
                     else:
-                        rec = {"claim": r["claim"], "analysis_text": r["analysis_full"], "veracity_score": r["veracity_score"]}
+                        rec = {"claim": r["claim"], "analysis_text": r["analysis_full"], "veracity_score": str(r["veracity_score"])}
                         res = fewshot.run_variant(rec, ev, VARIANT_V1, model=model, base_url=args.base_url, timeout_s=args.timeout)
                         try:
                             v = int(res.get("phi_er"))
                         except Exception:
                             v = None
                     vals.append(v)
-                j[f"er_{prompt}_cap{cap}"] = vals
-                ok = j[f"er_{prompt}_cap{cap}"].notna()
-                a = j.loc[ok, "evidence_reasoning_failure"].astype(int); b = j.loc[ok, f"er_{prompt}_cap{cap}"].astype(int)
-                rows.append({"dataset": ds, "prompt": prompt, "evidence": "first 5" if cap else "all", "n": int(ok.sum()),
+                col = f"er_{prompt}_{fmt}"
+                j[col] = vals
+                ok = j[col].notna()
+                a = j.loc[ok, "evidence_reasoning_failure"].astype(int); b = j.loc[ok, col].astype(int)
+                rows.append({"dataset": ds, "prompt": prompt, "evidence": "first 5 + host (covid format)" if fmt == "covid" else "all items, bare (fever format)", "n": int(ok.sum()),
                              "flag_rate": b.mean(), "production_flag_rate": a.mean(), "agreement_with_production": (a == b).mean(), "kappa_vs_production": kappa(a, b)})
                 print(rows[-1], flush=True)
         j.to_csv(out_dir / f"diagnose_{ds}.csv", index=False)
@@ -288,7 +303,8 @@ def main() -> None:
         p.add_argument("--dataset", default="all", choices=["all"] + list(SOURCES))
         p.add_argument("--metrics", default="all", help="comma-separated subset of: " + ",".join(METRICS))
         p.add_argument("--workers", type=int, default=4)
-        p.add_argument("--evidence-cap", type=int, default=5, help="evidence items shown to the judge (Table-5 setup = 5; 0 = all)")
+        p.add_argument("--evidence-format", default=None, choices=["covid", "fever"],
+                       help="override the per-dataset default (covidfact: covid = first 5 items + host; others: fever = all items, bare)")
         p.add_argument("--model", default=None)
         p.add_argument("--base-url", default=None)
         p.add_argument("--timeout", type=float, default=120.0)
