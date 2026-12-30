@@ -44,25 +44,25 @@ Label × published evidence_stratum (unknown excluded):
 | outcome                                  |   All support (n=2341) |   Mixed (n=440) |   All refute (n=597) |
 |:-----------------------------------------|-----------------------:|----------------:|---------------------:|
 | Abstention proxy                         |                    2.5 |             4.5 |                  0.5 |
-| Evidence-reasoning failure               |                   68.8 |            74.3 |                 78.1 |
+| Evidence-reasoning failure               |                   12.1 |            18   |                 12.2 |
 | Gold-label accuracy (binary, S/R claims) |                   92.2 |            81   |                 90.6 |
 | Instruction non-compliance               |                   10.8 |            25.5 |                 40.4 |
-| Internal contradiction                   |                   16.1 |            40.7 |                 69.3 |
-| Temporal-reasoning failure               |                   18.3 |            45.9 |                 56.6 |
+| Internal contradiction                   |                    0.7 |             4.5 |                  5.5 |
+| Temporal-reasoning failure               |                    7   |            24.3 |                 26.8 |
 
 **Contrasts (percentage points, 95% CI, p)**
 
 | Outcome | Contrast | Δ pp | 95% CI | p |  |
 |---|---|---|---|---|---|
-| Internal contradiction | disagreement | +24.6 | [+19.8, +29.4] | <1e-16 | *** |
-| Internal contradiction | refutation | +53.2 | [+49.1, +57.1] | <1e-16 | *** |
-| Internal contradiction | published_high_minus_low | +41.1 | [+37.7, +44.4] | <1e-16 | *** |
-| Temporal-reasoning failure | disagreement | +27.6 | [+22.7, +32.5] | <1e-16 | *** |
-| Temporal-reasoning failure | refutation | +38.3 | [+34.0, +42.5] | <1e-16 | *** |
-| Temporal-reasoning failure | published_high_minus_low | +33.7 | [+30.3, +37.1] | <1e-16 | *** |
-| Evidence-reasoning failure | disagreement | +5.5 | [+0.8, +9.8] | 0.021 | * |
-| Evidence-reasoning failure | refutation | +9.2 | [+5.3, +12.9] | 9.53e-06 | *** |
-| Evidence-reasoning failure | published_high_minus_low | +7.7 | [+4.4, +10.8] | 5.91e-06 | *** |
+| Internal contradiction | disagreement | +3.8 | [+2.2, +6.2] | 1.41e-10 | *** |
+| Internal contradiction | refutation | +4.8 | [+3.2, +7.0] | 6.66e-16 | *** |
+| Internal contradiction | published_high_minus_low | +4.4 | [+3.1, +5.9] | 2.22e-16 | *** |
+| Temporal-reasoning failure | disagreement | +17.4 | [+13.4, +21.7] | <1e-16 | *** |
+| Temporal-reasoning failure | refutation | +19.8 | [+16.3, +23.7] | <1e-16 | *** |
+| Temporal-reasoning failure | published_high_minus_low | +18.8 | [+16.0, +21.7] | <1e-16 | *** |
+| Evidence-reasoning failure | disagreement | +5.9 | [+2.3, +9.9] | 7.94e-04 | *** |
+| Evidence-reasoning failure | refutation | +0.1 | [-2.6, +3.3] | 0.926 |  |
+| Evidence-reasoning failure | published_high_minus_low | +2.6 | [+0.1, +5.2] | 0.040 | * |
 | Instruction non-compliance | disagreement | +14.7 | [+10.6, +19.1] | <1e-16 | *** |
 | Instruction non-compliance | refutation | +29.6 | [+25.5, +33.8] | <1e-16 | *** |
 | Instruction non-compliance | published_high_minus_low | +23.3 | [+20.2, +26.4] | <1e-16 | *** |
@@ -112,25 +112,25 @@ Label × published evidence_stratum (unknown excluded):
 | outcome                                  |   All support (n=1831) |   Mixed (n=1483) |   All refute (n=359) |
 |:-----------------------------------------|-----------------------:|-----------------:|---------------------:|
 | Abstention proxy                         |                    9.3 |             15   |                  7.8 |
-| Evidence-reasoning failure               |                   85   |             86.1 |                 88.6 |
+| Evidence-reasoning failure               |                   16.4 |             16.8 |                 23.5 |
 | Gold-label accuracy (binary, S/R claims) |                   56.1 |             64.6 |                 85   |
 | Instruction non-compliance               |                   11.4 |             18.9 |                 36.8 |
-| Internal contradiction                   |                   19   |             39   |                 63.5 |
-| Temporal-reasoning failure               |                   33.6 |             56.2 |                 84.1 |
+| Internal contradiction                   |                    0.4 |              3.9 |                 10.1 |
+| Temporal-reasoning failure               |                   11   |             22.7 |                 39.2 |
 
 **Contrasts (percentage points, 95% CI, p)**
 
 | Outcome | Contrast | Δ pp | 95% CI | p |  |
 |---|---|---|---|---|---|
-| Internal contradiction | disagreement | +20.1 | [+17.0, +23.1] | <1e-16 | *** |
-| Internal contradiction | refutation | +44.6 | [+39.1, +49.7] | <1e-16 | *** |
-| Internal contradiction | published_high_minus_low | +34.6 | [+31.2, +37.9] | <1e-16 | *** |
-| Temporal-reasoning failure | disagreement | +22.6 | [+19.2, +25.9] | <1e-16 | *** |
-| Temporal-reasoning failure | refutation | +50.5 | [+45.8, +54.6] | <1e-16 | *** |
-| Temporal-reasoning failure | published_high_minus_low | +41.3 | [+37.9, +44.4] | <1e-16 | *** |
-| Evidence-reasoning failure | disagreement | +1.1 | [-1.3, +3.5] | 0.359 |  |
-| Evidence-reasoning failure | refutation | +3.6 | [-0.4, +7.0] | 0.076 | † |
-| Evidence-reasoning failure | published_high_minus_low | +2.5 | [+0.0, +5.0] | 0.048 | * |
+| Internal contradiction | disagreement | +3.5 | [+2.5, +4.6] | 1.80e-12 | *** |
+| Internal contradiction | refutation | +9.6 | [+6.9, +13.2] | <1e-16 | *** |
+| Internal contradiction | published_high_minus_low | +6.7 | [+5.3, +8.3] | <1e-16 | *** |
+| Temporal-reasoning failure | disagreement | +11.6 | [+9.1, +14.2] | <1e-16 | *** |
+| Temporal-reasoning failure | refutation | +28.2 | [+23.0, +33.5] | <1e-16 | *** |
+| Temporal-reasoning failure | published_high_minus_low | +22.1 | [+19.1, +25.1] | <1e-16 | *** |
+| Evidence-reasoning failure | disagreement | +0.4 | [-2.1, +3.0] | 0.749 |  |
+| Evidence-reasoning failure | refutation | +7.1 | [+2.6, +12.1] | 0.001 | ** |
+| Evidence-reasoning failure | published_high_minus_low | +5.0 | [+2.2, +7.9] | 5.01e-04 | *** |
 | Instruction non-compliance | disagreement | +7.6 | [+5.1, +10.1] | 9.10e-10 | *** |
 | Instruction non-compliance | refutation | +25.4 | [+20.3, +30.7] | <1e-16 | *** |
 | Instruction non-compliance | published_high_minus_low | +16.6 | [+13.8, +19.6] | <1e-16 | *** |
@@ -180,25 +180,25 @@ Label × published evidence_stratum (unknown excluded):
 | outcome                                  |   All support (n=416) |   Mixed (n=319) |   All refute (n=166) |
 |:-----------------------------------------|----------------------:|----------------:|---------------------:|
 | Abstention proxy                         |                   2.9 |             3.4 |                  1.8 |
-| Evidence-reasoning failure               |                  72.4 |            77.7 |                 81.3 |
+| Evidence-reasoning failure               |                  14.9 |            25.7 |                 27.1 |
 | Gold-label accuracy (binary, S/R claims) |                  82   |            82.8 |                 82.5 |
 | Instruction non-compliance               |                  13.5 |            24.8 |                 40.4 |
-| Internal contradiction                   |                  24.8 |            43.6 |                 74.1 |
-| Temporal-reasoning failure               |                  30.3 |            55.2 |                 75.9 |
+| Internal contradiction                   |                   1.2 |             5.6 |                  3   |
+| Temporal-reasoning failure               |                  19.2 |            42   |                 62.7 |
 
 **Contrasts (percentage points, 95% CI, p)**
 
 | Outcome | Contrast | Δ pp | 95% CI | p |  |
 |---|---|---|---|---|---|
-| Internal contradiction | disagreement | +18.8 | [+11.9, +25.5] | 7.47e-08 | *** |
-| Internal contradiction | refutation | +49.3 | [+41.0, +56.6] | <1e-16 | *** |
-| Internal contradiction | published_high_minus_low | +42.1 | [+35.2, +48.4] | <1e-16 | *** |
-| Temporal-reasoning failure | disagreement | +24.9 | [+17.7, +31.7] | 1.08e-11 | *** |
-| Temporal-reasoning failure | refutation | +45.6 | [+37.2, +52.8] | <1e-16 | *** |
-| Temporal-reasoning failure | published_high_minus_low | +43.5 | [+36.7, +49.7] | <1e-16 | *** |
-| Evidence-reasoning failure | disagreement | +5.4 | [-1.0, +11.5] | 0.096 | † |
-| Evidence-reasoning failure | refutation | +9.0 | [+1.2, +15.8] | 0.024 | * |
-| Evidence-reasoning failure | published_high_minus_low | +10.3 | [+4.2, +16.2] | 0.001 | ** |
+| Internal contradiction | disagreement | +4.4 | [+1.9, +7.6] | 6.10e-04 | *** |
+| Internal contradiction | refutation | +1.8 | [-0.5, +5.7] | 0.129 |  |
+| Internal contradiction | published_high_minus_low | +3.2 | [+0.8, +6.2] | 0.007 | ** |
+| Temporal-reasoning failure | disagreement | +22.8 | [+16.1, +29.3] | 1.62e-11 | *** |
+| Temporal-reasoning failure | refutation | +43.4 | [+34.8, +51.2] | <1e-16 | *** |
+| Temporal-reasoning failure | published_high_minus_low | +39.8 | [+32.9, +46.1] | <1e-16 | *** |
+| Evidence-reasoning failure | disagreement | +10.8 | [+5.0, +16.7] | 2.55e-04 | *** |
+| Evidence-reasoning failure | refutation | +12.2 | [+5.0, +20.1] | 5.99e-04 | *** |
+| Evidence-reasoning failure | published_high_minus_low | +13.8 | [+7.8, +19.9] | 5.23e-06 | *** |
 | Instruction non-compliance | disagreement | +11.3 | [+5.6, +17.1] | 8.77e-05 | *** |
 | Instruction non-compliance | refutation | +26.9 | [+18.9, +35.1] | 7.12e-13 | *** |
 | Instruction non-compliance | published_high_minus_low | +23.8 | [+17.5, +30.0] | 6.84e-14 | *** |
@@ -223,9 +223,9 @@ Label × published evidence_stratum (unknown excluded):
 
 |                                          | FEVER    | COVIDFact   | FaVIQ    |
 |:-----------------------------------------|:---------|:------------|:---------|
-| Internal contradiction                   | +24.6*** | +20.1***    | +18.8*** |
-| Temporal-reasoning failure               | +27.6*** | +22.6***    | +24.9*** |
-| Evidence-reasoning failure               | +5.5*    | +1.1        | +5.4†    |
+| Internal contradiction                   | +3.8***  | +3.5***     | +4.4***  |
+| Temporal-reasoning failure               | +17.4*** | +11.6***    | +22.8*** |
+| Evidence-reasoning failure               | +5.9***  | +0.4        | +10.8*** |
 | Instruction non-compliance               | +14.7*** | +7.6***     | +11.3*** |
 | Abstention proxy                         | +2.0*    | +5.7***     | +0.6     |
 | Gold-label accuracy (binary, S/R claims) | -11.2*** | +8.5***     | +0.8     |
@@ -234,9 +234,9 @@ Label × published evidence_stratum (unknown excluded):
 
 |                                          | FEVER    | COVIDFact   | FaVIQ    |
 |:-----------------------------------------|:---------|:------------|:---------|
-| Internal contradiction                   | +53.2*** | +44.6***    | +49.3*** |
-| Temporal-reasoning failure               | +38.3*** | +50.5***    | +45.6*** |
-| Evidence-reasoning failure               | +9.2***  | +3.6†       | +9.0*    |
+| Internal contradiction                   | +4.8***  | +9.6***     | +1.8     |
+| Temporal-reasoning failure               | +19.8*** | +28.2***    | +43.4*** |
+| Evidence-reasoning failure               | +0.1     | +7.1**      | +12.2*** |
 | Instruction non-compliance               | +29.6*** | +25.4***    | +26.9*** |
 | Abstention proxy                         | -2.0**   | -1.5        | -1.1     |
 | Gold-label accuracy (binary, S/R claims) | -1.6     | +28.8***    | +0.6     |
@@ -245,9 +245,9 @@ Label × published evidence_stratum (unknown excluded):
 
 |                                          | FEVER    | COVIDFact   | FaVIQ    |
 |:-----------------------------------------|:---------|:------------|:---------|
-| Internal contradiction                   | +41.1*** | +34.6***    | +42.1*** |
-| Temporal-reasoning failure               | +33.7*** | +41.3***    | +43.5*** |
-| Evidence-reasoning failure               | +7.7***  | +2.5*       | +10.3**  |
+| Internal contradiction                   | +4.4***  | +6.7***     | +3.2**   |
+| Temporal-reasoning failure               | +18.8*** | +22.1***    | +39.8*** |
+| Evidence-reasoning failure               | +2.6*    | +5.0***     | +13.8*** |
 | Instruction non-compliance               | +23.3*** | +16.6***    | +23.8*** |
 | Abstention proxy                         | -0.3     | +4.5***     | +0.6     |
 | Gold-label accuracy (binary, S/R claims) | -5.5***  | +17.8***    | -2.5     |

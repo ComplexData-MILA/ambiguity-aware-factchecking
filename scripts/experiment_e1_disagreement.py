@@ -23,6 +23,7 @@ Run:    python scripts/experiment_e1_disagreement.py
 from __future__ import annotations
 
 import math
+import os
 from pathlib import Path
 
 import numpy as np
@@ -114,7 +115,7 @@ def chi2_v(ct: pd.DataFrame) -> tuple[float, int, float, float, int]:
 # ---------- data ---------- #
 
 def load(ds: str) -> tuple[pd.DataFrame, int]:
-    df = pd.read_csv(RES / ds / "merged_per_claim.csv")
+    df = pd.read_csv(RES / ds / os.environ.get("SAFEFC_MERGED", "merged_per_claim.csv"))  # set SAFEFC_MERGED=merged_per_claim_v2.csv after E7
     df = df[df["label"] != "MISSING"].copy()
     n_before = len(df)
     df = df[df["evidence_contradiction"].notna()].copy()
@@ -210,7 +211,8 @@ def tex_cell(v: str) -> str:
     suf = v[len(num):]
     if not suf:
         return num
-    return f"{num}$^{{{'\\dagger' if suf == '†' else suf}}}$"
+    sup = "\\dagger" if suf == "†" else suf  # no backslash inside the f-string braces (Python < 3.12)
+    return f"{num}$^{{{sup}}}$"
 
 
 GROUPING_TEX = {
